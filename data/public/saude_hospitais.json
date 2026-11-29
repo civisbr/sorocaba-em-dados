@@ -6,10 +6,10 @@
   },
   "dados": [
     {
-      "competencia_cnes": "202608",
-      "primeira": "202508",
+      "competencia_cnes": "202610",
+      "primeira": "202510",
       "recorte": "periodo",
-      "ultima": "202607"
+      "ultima": "202609"
     },
     {
       "cnes": "0605484",
@@ -2773,574 +2773,568 @@
     {
       "cnes": "0605484",
       "especialidade": "Cirúrgico",
-      "internacoes": 309,
+      "internacoes": 230,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "0605484",
       "especialidade": "Clínico",
-      "internacoes": 621,
+      "internacoes": 558,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "0605484",
       "especialidade": "Outras especialidades",
-      "internacoes": 42,
+      "internacoes": 35,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2078813",
       "especialidade": "Cirúrgico",
-      "internacoes": 1851,
+      "internacoes": 1871,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2078813",
       "especialidade": "Clínico",
-      "internacoes": 52,
+      "internacoes": 43,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2078813",
       "especialidade": "Outras especialidades",
-      "internacoes": 70,
+      "internacoes": 73,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079321",
       "especialidade": "Cirúrgico",
-      "internacoes": 943,
+      "internacoes": 991,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079321",
       "especialidade": "Clínico",
-      "internacoes": 511,
+      "internacoes": 492,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079321",
       "especialidade": "Outras especialidades",
-      "internacoes": 40,
+      "internacoes": 36,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079321",
       "especialidade": "Pediátrico",
-      "internacoes": 1614,
+      "internacoes": 1692,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Cirúrgico",
-      "internacoes": 8095,
+      "internacoes": 7994,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Clínico",
-      "internacoes": 5823,
+      "internacoes": 5849,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Leito-dia cirúrgico",
-      "internacoes": 1261,
+      "internacoes": 1299,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Obstétrico",
-      "internacoes": 2445,
+      "internacoes": 2463,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Outras especialidades",
-      "internacoes": 67,
+      "internacoes": 60,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Pediátrico",
-      "internacoes": 2096,
+      "internacoes": 2130,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2081695",
       "especialidade": "Psiquiatria",
+      "internacoes": 375,
+      "recorte": "internacao_especialidade"
+    },
+    {
+      "cnes": "2708566",
+      "especialidade": "Cirúrgico",
       "internacoes": 368,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708566",
-      "especialidade": "Cirúrgico",
-      "internacoes": 338,
-      "recorte": "internacao_especialidade"
-    },
-    {
-      "cnes": "2708566",
-      "especialidade": "Clínico",
-      "internacoes": 5,
-      "recorte": "internacao_especialidade"
-    },
-    {
-      "cnes": "2708566",
       "especialidade": "Outras especialidades",
-      "internacoes": 60,
+      "internacoes": 58,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Cirúrgico",
-      "internacoes": 4530,
+      "internacoes": 4299,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Clínico",
-      "internacoes": 9248,
+      "internacoes": 9481,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Leito-dia cirúrgico",
-      "internacoes": 232,
+      "internacoes": 263,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Obstétrico",
-      "internacoes": 2218,
+      "internacoes": 2262,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Outras especialidades",
-      "internacoes": 111,
+      "internacoes": 89,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Pediátrico",
-      "internacoes": 267,
+      "internacoes": 283,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2708779",
       "especialidade": "Saúde mental (clínico)",
-      "internacoes": 220,
+      "internacoes": 226,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2765942",
       "especialidade": "Cirúrgico",
-      "internacoes": 3017,
+      "internacoes": 3118,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2765942",
       "especialidade": "Clínico",
-      "internacoes": 1187,
+      "internacoes": 1158,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2765942",
       "especialidade": "Obstétrico",
-      "internacoes": 2415,
+      "internacoes": 2495,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2765942",
       "especialidade": "Outras especialidades",
-      "internacoes": 65,
+      "internacoes": 75,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2765942",
       "especialidade": "Pediátrico",
-      "internacoes": 700,
+      "internacoes": 790,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "9491112",
       "especialidade": "Cirúrgico",
-      "internacoes": 6856,
+      "internacoes": 6730,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "9491112",
       "especialidade": "Clínico",
-      "internacoes": 3773,
+      "internacoes": 3846,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "9491112",
       "especialidade": "Leito-dia cirúrgico",
-      "internacoes": 866,
+      "internacoes": 869,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "9491112",
       "especialidade": "Outras especialidades",
-      "internacoes": 32,
+      "internacoes": 30,
       "recorte": "internacao_especialidade"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "0605484",
-      "internacoes": 289,
+      "internacoes": 250,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "0605484",
-      "internacoes": 222,
+      "internacoes": 182,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho digestivo",
       "cnes": "0605484",
-      "internacoes": 186,
-      "recorte": "internacao_capitulo"
-    },
-    {
-      "capitulo": "Doenças infecciosas e parasitárias",
-      "cnes": "0605484",
-      "internacoes": 60,
+      "internacoes": 115,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do coração e da circulação",
       "cnes": "0605484",
-      "internacoes": 54,
+      "internacoes": 59,
+      "recorte": "internacao_capitulo"
+    },
+    {
+      "capitulo": "Doenças infecciosas e parasitárias",
+      "cnes": "0605484",
+      "internacoes": 59,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças endócrinas e metabólicas",
       "cnes": "0605484",
-      "internacoes": 40,
+      "internacoes": 34,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do olho",
       "cnes": "2078813",
-      "internacoes": 1266,
+      "internacoes": 1310,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "2078813",
-      "internacoes": 476,
+      "internacoes": 467,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do ouvido",
       "cnes": "2078813",
-      "internacoes": 61,
+      "internacoes": 44,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Contatos com serviços de saúde",
       "cnes": "2078813",
-      "internacoes": 47,
+      "internacoes": 38,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Malformações congênitas",
       "cnes": "2078813",
-      "internacoes": 10,
+      "internacoes": 5,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "2079321",
-      "internacoes": 757,
+      "internacoes": 772,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho digestivo",
       "cnes": "2079321",
-      "internacoes": 470,
+      "internacoes": 508,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "2079321",
-      "internacoes": 430,
+      "internacoes": 438,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Tumores (neoplasias)",
       "cnes": "2079321",
-      "internacoes": 362,
+      "internacoes": 365,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças infecciosas e parasitárias",
       "cnes": "2079321",
-      "internacoes": 202,
+      "internacoes": 222,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Malformações congênitas",
       "cnes": "2079321",
-      "internacoes": 99,
+      "internacoes": 104,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Lesões, envenenamentos e outras causas externas",
       "cnes": "2081695",
-      "internacoes": 4284,
+      "internacoes": 4263,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Tumores (neoplasias)",
       "cnes": "2081695",
-      "internacoes": 3031,
+      "internacoes": 3049,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Gravidez, parto e puerpério",
       "cnes": "2081695",
-      "internacoes": 2445,
+      "internacoes": 2463,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "2081695",
-      "internacoes": 2188,
+      "internacoes": 2171,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho digestivo",
       "cnes": "2081695",
-      "internacoes": 1780,
+      "internacoes": 1773,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "2081695",
-      "internacoes": 1026,
+      "internacoes": 1023,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do coração e da circulação",
       "cnes": "2708566",
-      "internacoes": 276,
-      "recorte": "internacao_capitulo"
-    },
-    {
-      "capitulo": "Doenças do aparelho digestivo",
-      "cnes": "2708566",
-      "internacoes": 5,
+      "internacoes": 284,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do sistema nervoso",
       "cnes": "2708566",
-      "internacoes": 5,
+      "internacoes": 15,
+      "recorte": "internacao_capitulo"
+    },
+    {
+      "capitulo": "Doenças do aparelho digestivo",
+      "cnes": "2708566",
+      "internacoes": 10,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Gravidez, parto e puerpério",
       "cnes": "2708779",
-      "internacoes": 2548,
-      "recorte": "internacao_capitulo"
-    },
-    {
-      "capitulo": "Doenças do aparelho digestivo",
-      "cnes": "2708779",
-      "internacoes": 2252,
+      "internacoes": 2599,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do coração e da circulação",
       "cnes": "2708779",
-      "internacoes": 2209,
+      "internacoes": 2229,
+      "recorte": "internacao_capitulo"
+    },
+    {
+      "capitulo": "Doenças do aparelho digestivo",
+      "cnes": "2708779",
+      "internacoes": 2147,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Tumores (neoplasias)",
       "cnes": "2708779",
-      "internacoes": 2044,
+      "internacoes": 2081,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "2708779",
-      "internacoes": 1790,
+      "internacoes": 1763,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "2708779",
-      "internacoes": 1488,
+      "internacoes": 1549,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Gravidez, parto e puerpério",
       "cnes": "2765942",
-      "internacoes": 2804,
+      "internacoes": 2820,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do coração e da circulação",
       "cnes": "2765942",
-      "internacoes": 1833,
+      "internacoes": 1890,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "2765942",
-      "internacoes": 630,
+      "internacoes": 665,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "2765942",
-      "internacoes": 440,
-      "recorte": "internacao_capitulo"
-    },
-    {
-      "capitulo": "Doenças do aparelho digestivo",
-      "cnes": "2765942",
-      "internacoes": 338,
+      "internacoes": 479,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Afecções do período perinatal",
       "cnes": "2765942",
-      "internacoes": 316,
+      "internacoes": 349,
+      "recorte": "internacao_capitulo"
+    },
+    {
+      "capitulo": "Doenças do aparelho digestivo",
+      "cnes": "2765942",
+      "internacoes": 346,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do coração e da circulação",
       "cnes": "9491112",
-      "internacoes": 3626,
+      "internacoes": 3520,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho digestivo",
       "cnes": "9491112",
-      "internacoes": 2643,
+      "internacoes": 2698,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Lesões, envenenamentos e outras causas externas",
       "cnes": "9491112",
-      "internacoes": 1874,
+      "internacoes": 1863,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "9491112",
-      "internacoes": 502,
+      "internacoes": 573,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças respiratórias",
       "cnes": "9491112",
-      "internacoes": 484,
+      "internacoes": 493,
       "recorte": "internacao_capitulo"
     },
     {
-      "capitulo": "Tumores (neoplasias)",
+      "capitulo": "Doenças endócrinas e metabólicas",
       "cnes": "9491112",
-      "internacoes": 306,
+      "internacoes": 313,
       "recorte": "internacao_capitulo"
     },
     {
       "cnes": "0605484",
-      "dias": 5168,
+      "dias": 4418,
       "dias_uti": 0,
-      "internacoes": 972,
+      "internacoes": 823,
       "leitos_sus": 33,
       "meses": 12,
       "pct_de_fora": 2.4,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 42.9
+      "uso_estimado_pct": 36.7
     },
     {
       "cnes": "2078813",
-      "dias": 476,
+      "dias": 486,
       "dias_uti": 0,
-      "internacoes": 1973,
+      "internacoes": 1987,
       "leitos_sus": 10,
       "meses": 12,
-      "pct_de_fora": 79.9,
+      "pct_de_fora": 79.3,
       "recorte": "internacao_total",
       "uso_estimado_pct": null
     },
     {
       "cnes": "2079321",
-      "dias": 15358,
-      "dias_uti": 1227,
-      "internacoes": 3108,
+      "dias": 15268,
+      "dias_uti": 1171,
+      "internacoes": 3211,
       "leitos_sus": 66,
       "meses": 12,
-      "pct_de_fora": 16.5,
+      "pct_de_fora": 16.1,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 63.8
+      "uso_estimado_pct": 63.4
     },
     {
       "cnes": "2081695",
-      "dias": 127727,
-      "dias_uti": 18262,
-      "internacoes": 20155,
+      "dias": 128061,
+      "dias_uti": 18330,
+      "internacoes": 20170,
       "leitos_sus": 413,
       "meses": 12,
-      "pct_de_fora": 69.6,
+      "pct_de_fora": 70.0,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 84.7
+      "uso_estimado_pct": 85.0
     },
     {
       "cnes": "2708566",
-      "dias": 481,
-      "dias_uti": 59,
-      "internacoes": 403,
+      "dias": 449,
+      "dias_uti": 38,
+      "internacoes": 426,
       "leitos_sus": 13,
       "meses": 12,
-      "pct_de_fora": 87.6,
+      "pct_de_fora": 88.7,
       "recorte": "internacao_total",
       "uso_estimado_pct": null
     },
     {
       "cnes": "2708779",
-      "dias": 86485,
-      "dias_uti": 19645,
-      "internacoes": 16826,
+      "dias": 86529,
+      "dias_uti": 19639,
+      "internacoes": 16903,
       "leitos_sus": 265,
       "meses": 12,
-      "pct_de_fora": 7.7,
+      "pct_de_fora": 7.6,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 89.4
+      "uso_estimado_pct": 89.5
     },
     {
       "cnes": "2765942",
-      "dias": 22652,
-      "dias_uti": 3607,
-      "internacoes": 7384,
+      "dias": 23599,
+      "dias_uti": 3729,
+      "internacoes": 7636,
       "leitos_sus": 102,
       "meses": 12,
-      "pct_de_fora": 14.3,
+      "pct_de_fora": 13.9,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 60.8
+      "uso_estimado_pct": 63.4
     },
     {
       "cnes": "9491112",
-      "dias": 54395,
-      "dias_uti": 10567,
-      "internacoes": 11527,
+      "dias": 54821,
+      "dias_uti": 10652,
+      "internacoes": 11475,
       "leitos_sus": 240,
       "meses": 12,
-      "pct_de_fora": 85.9,
+      "pct_de_fora": 85.5,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 62.1
+      "uso_estimado_pct": 62.6
     }
   ],
   "fonte": {
-    "acesso_em": "2026-10-12",
+    "acesso_em": "2026-11-29",
     "licenca": "Dados abertos do Ministério da Saúde (DATASUS); citar a fonte",
     "nome": "CNES e SIH/SUS — DATASUS, Ministério da Saúde",
     "url": "https://datasus.saude.gov.br/"
@@ -3348,20 +3342,20 @@
   "painel": "saude_hospitais",
   "qualidade": {
     "flag": "estimativa",
-    "n_registros": 327,
+    "n_registros": 326,
     "notas": [
-      "Cadastro de estabelecimentos e leitos do CNES, competência 08/2026. O cadastro é declarado pelos próprios estabelecimentos e pode estar defasado.",
-      "Internações do SIH/SUS de 08/2025 a 07/2026: só as pagas pelo SUS, sem as de convênios e particulares. Contam hospitais localizados em Sorocaba, inclusive pacientes de outras cidades.",
+      "Cadastro de estabelecimentos e leitos do CNES, competência 10/2026. O cadastro é declarado pelos próprios estabelecimentos e pode estar defasado.",
+      "Internações do SIH/SUS de 10/2025 a 09/2026: só as pagas pelo SUS, sem as de convênios e particulares. Contam hospitais localizados em Sorocaba, inclusive pacientes de outras cidades.",
       "Não existe dado aberto de ocupação ou fila de hospital. O 'uso estimado dos leitos SUS' divide os dias de internação SUS dos últimos 12 meses pelo número de leitos SUS existentes multiplicado por 365. É uma ordem de grandeza, não a lotação do dia. Os dias de células com menos de 5 internações foram zerados por privacidade, o que subestima um pouco o valor.",
       "O uso estimado só aparece para hospitais com 20 leitos SUS ou mais.",
       "Contagem de internações e de dias não mede qualidade do hospital: depende do porte, da especialidade e da gravidade dos casos.",
-      "SHA-256 dos recortes de coleta: ddcb0c7353639bce265561229e2f019633c9ffceb28f93f07248f3a07cb17cc6"
+      "SHA-256 dos recortes de coleta: 522ab85ee8af193e8a6f8b4b2ebed70d965fd0c97f2cc6732bc4a81bfd6022f4"
     ]
   },
   "referencia": {
-    "fim": "2026-07-31",
+    "fim": "2026-09-30",
     "granularidade": "mensal",
-    "inicio": "2025-08-01"
+    "inicio": "2025-10-01"
   },
   "schema_version": "1.0"
 }

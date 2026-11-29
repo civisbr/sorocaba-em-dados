@@ -1,395 +1,4 @@
 competencia;cnes;espec;capitulo;residente;internacoes;dias;dias_uti
-202508;0605484;01;Doenças do aparelho digestivo;1;28;56;0
-202508;0605484;01;Doenças do aparelho urinário e genital;1;10;20;0
-202508;0605484;03;Doenças do aparelho urinário e genital;1;13;106;0
-202508;0605484;03;Doenças infecciosas e parasitárias;1;6;25;0
-202508;0605484;03;Doenças respiratórias;1;29;276;0
-202508;0605484;99;Outros capítulos;0;1;0;0
-202508;0605484;99;Outros capítulos;1;7;56;0
-202508;2078813;01;Doenças do olho;0;80;6;0
-202508;2078813;01;Doenças do olho;1;20;2;0
-202508;2078813;01;Doenças do ouvido;0;10;4;0
-202508;2078813;01;Doenças respiratórias;0;41;21;0
-202508;2078813;99;Outros capítulos;0;5;0;0
-202508;2078813;99;Outros capítulos;1;2;0;0
-202508;2079321;01;Doenças do aparelho digestivo;1;18;34;0
-202508;2079321;01;Doenças do aparelho urinário e genital;1;27;23;0
-202508;2079321;01;Malformações congênitas;1;8;42;10
-202508;2079321;01;Outros capítulos;1;12;38;5
-202508;2079321;01;Tumores (neoplasias);0;7;29;8
-202508;2079321;03;Doenças do aparelho digestivo;1;5;7;0
-202508;2079321;03;Doenças do sangue e do sistema imunológico;1;6;23;0
-202508;2079321;03;Doenças respiratórias;1;8;72;0
-202508;2079321;03;Outros capítulos;1;11;73;0
-202508;2079321;03;Tumores (neoplasias);0;14;57;4
-202508;2079321;07;Doenças do aparelho digestivo;1;15;113;0
-202508;2079321;07;Doenças do aparelho urinário e genital;1;8;40;2
-202508;2079321;07;Doenças infecciosas e parasitárias;1;15;145;17
-202508;2079321;07;Doenças respiratórias;1;61;339;26
-202508;2079321;07;Outros capítulos;0;5;39;9
-202508;2079321;07;Outros capítulos;1;17;83;1
-202508;2079321;07;Tumores (neoplasias);0;5;47;0
-202508;2079321;99;Outros capítulos;0;7;45;6
-202508;2081695;01;Contatos com serviços de saúde;0;7;7;1
-202508;2081695;01;Contatos com serviços de saúde;1;12;17;0
-202508;2081695;01;Doenças da pele;0;6;57;6
-202508;2081695;01;Doenças do aparelho digestivo;0;56;273;55
-202508;2081695;01;Doenças do aparelho digestivo;1;7;29;0
-202508;2081695;01;Doenças do aparelho urinário e genital;0;103;320;16
-202508;2081695;01;Doenças do aparelho urinário e genital;1;12;20;0
-202508;2081695;01;Doenças do sistema nervoso;0;19;286;194
-202508;2081695;01;Doenças dos ossos, músculos e articulações;0;58;151;5
-202508;2081695;01;Doenças dos ossos, músculos e articulações;1;11;15;0
-202508;2081695;01;Doenças endócrinas e metabólicas;0;5;36;0
-202508;2081695;01;Doenças respiratórias;0;17;260;55
-202508;2081695;01;Lesões, envenenamentos e outras causas externas;0;144;855;106
-202508;2081695;01;Lesões, envenenamentos e outras causas externas;1;104;627;46
-202508;2081695;01;Malformações congênitas;0;7;9;0
-202508;2081695;01;Outros capítulos;0;5;44;21
-202508;2081695;01;Outros capítulos;1;15;109;65
-202508;2081695;01;Sintomas e sinais não classificados;0;7;28;6
-202508;2081695;01;Tumores (neoplasias);0;84;384;74
-202508;2081695;01;Tumores (neoplasias);1;42;164;9
-202508;2081695;02;Gravidez, parto e puerpério;0;121;524;10
-202508;2081695;02;Gravidez, parto e puerpério;1;88;305;11
-202508;2081695;03;Doenças da pele;0;6;24;0
-202508;2081695;03;Doenças do aparelho digestivo;0;80;366;16
-202508;2081695;03;Doenças do aparelho digestivo;1;6;31;0
-202508;2081695;03;Doenças do aparelho urinário e genital;0;46;458;41
-202508;2081695;03;Doenças do aparelho urinário e genital;1;22;236;29
-202508;2081695;03;Doenças do coração e da circulação;0;34;326;64
-202508;2081695;03;Doenças do coração e da circulação;1;14;115;1
-202508;2081695;03;Doenças do sangue e do sistema imunológico;0;13;166;10
-202508;2081695;03;Doenças do sistema nervoso;0;5;110;18
-202508;2081695;03;Doenças infecciosas e parasitárias;0;22;241;62
-202508;2081695;03;Doenças infecciosas e parasitárias;1;6;56;24
-202508;2081695;03;Doenças respiratórias;0;34;514;158
-202508;2081695;03;Doenças respiratórias;1;14;134;7
-202508;2081695;03;Lesões, envenenamentos e outras causas externas;0;37;206;22
-202508;2081695;03;Lesões, envenenamentos e outras causas externas;1;35;271;24
-202508;2081695;03;Outros capítulos;0;6;66;0
-202508;2081695;03;Outros capítulos;1;13;105;16
-202508;2081695;03;Sintomas e sinais não classificados;0;7;19;0
-202508;2081695;03;Tumores (neoplasias);0;78;665;92
-202508;2081695;03;Tumores (neoplasias);1;48;356;16
-202508;2081695;05;Transtornos mentais e comportamentais;0;29;405;0
-202508;2081695;07;Afecções do período perinatal;0;51;734;149
-202508;2081695;07;Afecções do período perinatal;1;24;144;5
-202508;2081695;07;Doenças do aparelho digestivo;0;7;68;0
-202508;2081695;07;Doenças do sistema nervoso;0;6;40;0
-202508;2081695;07;Doenças endócrinas e metabólicas;0;5;33;0
-202508;2081695;07;Doenças respiratórias;0;37;305;73
-202508;2081695;07;Outros capítulos;0;19;213;62
-202508;2081695;07;Outros capítulos;1;5;21;0
-202508;2081695;09;Doenças da pele;0;33;0;0
-202508;2081695;09;Doenças da pele;1;16;0;0
-202508;2081695;09;Lesões, envenenamentos e outras causas externas;0;17;0;0
-202508;2081695;09;Outros capítulos;0;8;0;0
-202508;2081695;09;Tumores (neoplasias);0;10;0;0
-202508;2081695;09;Tumores (neoplasias);1;10;0;0
-202508;2081695;99;Outros capítulos;1;5;2;0
-202508;2708566;01;Doenças do coração e da circulação;0;24;0;1
-202508;2708566;99;Outros capítulos;0;4;0;0
-202508;2708566;99;Outros capítulos;1;2;0;0
-202508;2708779;01;Doenças da pele;1;7;62;0
-202508;2708779;01;Doenças do aparelho digestivo;1;109;425;128
-202508;2708779;01;Doenças do aparelho urinário e genital;1;50;161;0
-202508;2708779;01;Doenças do coração e da circulação;1;13;182;15
-202508;2708779;01;Doenças dos ossos, músculos e articulações;1;13;43;8
-202508;2708779;01;Doenças respiratórias;1;9;82;38
-202508;2708779;01;Gravidez, parto e puerpério;1;11;22;4
-202508;2708779;01;Lesões, envenenamentos e outras causas externas;0;5;21;7
-202508;2708779;01;Lesões, envenenamentos e outras causas externas;1;113;394;54
-202508;2708779;01;Outros capítulos;1;6;41;24
-202508;2708779;01;Tumores (neoplasias);0;45;138;55
-202508;2708779;01;Tumores (neoplasias);1;43;154;46
-202508;2708779;02;Contatos com serviços de saúde;1;9;14;0
-202508;2708779;02;Gravidez, parto e puerpério;1;141;398;0
-202508;2708779;03;Contatos com serviços de saúde;1;6;6;0
-202508;2708779;03;Doenças da pele;1;24;180;11
-202508;2708779;03;Doenças do aparelho digestivo;0;5;35;3
-202508;2708779;03;Doenças do aparelho digestivo;1;91;453;120
-202508;2708779;03;Doenças do aparelho urinário e genital;1;78;366;31
-202508;2708779;03;Doenças do coração e da circulação;0;7;46;31
-202508;2708779;03;Doenças do coração e da circulação;1;146;1012;361
-202508;2708779;03;Doenças do sangue e do sistema imunológico;1;25;194;1
-202508;2708779;03;Doenças do sistema nervoso;1;12;80;24
-202508;2708779;03;Doenças dos ossos, músculos e articulações;1;5;11;0
-202508;2708779;03;Doenças endócrinas e metabólicas;1;23;188;59
-202508;2708779;03;Doenças infecciosas e parasitárias;1;13;97;19
-202508;2708779;03;Doenças respiratórias;1;118;1341;339
-202508;2708779;03;Gravidez, parto e puerpério;1;26;107;0
-202508;2708779;03;Lesões, envenenamentos e outras causas externas;1;17;38;3
-202508;2708779;03;Outros capítulos;0;9;50;21
-202508;2708779;03;Sintomas e sinais não classificados;1;23;31;4
-202508;2708779;03;Tumores (neoplasias);0;19;68;0
-202508;2708779;03;Tumores (neoplasias);1;38;228;47
-202508;2708779;07;Afecções do período perinatal;1;13;124;100
-202508;2708779;09;Outros capítulos;1;9;1;0
-202508;2708779;09;Tumores (neoplasias);0;8;0;0
-202508;2708779;87;Transtornos mentais e comportamentais;1;17;308;0
-202508;2708779;99;Outros capítulos;0;9;70;26
-202508;2708779;99;Outros capítulos;1;6;51;35
-202508;2765942;01;Doenças do aparelho digestivo;1;50;95;39
-202508;2765942;01;Doenças do aparelho urinário e genital;1;58;103;3
-202508;2765942;01;Doenças do coração e da circulação;0;45;129;31
-202508;2765942;01;Doenças do coração e da circulação;1;47;201;89
-202508;2765942;01;Doenças do ouvido;1;7;4;0
-202508;2765942;01;Doenças do sistema nervoso;1;6;5;0
-202508;2765942;01;Doenças dos ossos, músculos e articulações;1;38;81;1
-202508;2765942;01;Doenças respiratórias;1;20;29;7
-202508;2765942;01;Gravidez, parto e puerpério;1;5;15;0
-202508;2765942;01;Outros capítulos;1;11;12;8
-202508;2765942;01;Tumores (neoplasias);1;26;40;1
-202508;2765942;02;Gravidez, parto e puerpério;1;239;701;5
-202508;2765942;03;Doenças do coração e da circulação;0;21;110;16
-202508;2765942;03;Doenças do coração e da circulação;1;31;270;22
-202508;2765942;03;Gravidez, parto e puerpério;1;60;47;0
-202508;2765942;03;Outros capítulos;1;6;22;5
-202508;2765942;07;Afecções do período perinatal;1;14;98;61
-202508;2765942;07;Doenças endócrinas e metabólicas;1;5;81;2
-202508;2765942;07;Doenças infecciosas e parasitárias;1;5;62;39
-202508;2765942;07;Doenças respiratórias;1;11;44;0
-202508;2765942;07;Outros capítulos;1;10;79;54
-202508;2765942;99;Outros capítulos;0;7;22;0
-202508;7496117;09;Doenças do coração e da circulação;0;6;0;0
-202508;7496117;09;Outros capítulos;0;5;0;0
-202508;7496117;09;Tumores (neoplasias);0;9;0;0
-202508;7496117;99;Outros capítulos;1;1;0;0
-202508;9491112;01;Contatos com serviços de saúde;0;19;7;1
-202508;9491112;01;Doenças da pele;0;8;3;0
-202508;9491112;01;Doenças do aparelho digestivo;0;150;593;107
-202508;9491112;01;Doenças do aparelho digestivo;1;25;41;6
-202508;9491112;01;Doenças do aparelho urinário e genital;0;21;1;0
-202508;9491112;01;Doenças do coração e da circulação;0;62;258;69
-202508;9491112;01;Doenças do coração e da circulação;1;13;87;19
-202508;9491112;01;Doenças do sistema nervoso;0;5;9;4
-202508;9491112;01;Doenças dos ossos, músculos e articulações;0;31;62;0
-202508;9491112;01;Doenças endócrinas e metabólicas;0;22;71;4
-202508;9491112;01;Doenças respiratórias;0;17;108;63
-202508;9491112;01;Doenças respiratórias;1;7;16;7
-202508;9491112;01;Lesões, envenenamentos e outras causas externas;0;128;423;93
-202508;9491112;01;Lesões, envenenamentos e outras causas externas;1;8;19;2
-202508;9491112;01;Malformações congênitas;0;16;21;5
-202508;9491112;01;Outros capítulos;1;22;118;55
-202508;9491112;01;Sintomas e sinais não classificados;0;15;80;11
-202508;9491112;01;Tumores (neoplasias);0;17;66;5
-202508;9491112;01;Tumores (neoplasias);1;9;32;12
-202508;9491112;03;Doenças do aparelho digestivo;0;30;234;0
-202508;9491112;03;Doenças do coração e da circulação;0;210;1459;221
-202508;9491112;03;Doenças do coração e da circulação;1;20;158;40
-202508;9491112;03;Doenças infecciosas e parasitárias;0;6;47;7
-202508;9491112;03;Lesões, envenenamentos e outras causas externas;0;12;93;35
-202508;9491112;03;Lesões, envenenamentos e outras causas externas;1;8;37;0
-202508;9491112;03;Outros capítulos;0;31;289;89
-202508;9491112;03;Outros capítulos;1;5;34;0
-202508;9491112;09;Doenças da pele;0;13;0;0
-202508;9491112;09;Doenças do aparelho digestivo;0;8;0;0
-202508;9491112;09;Doenças do aparelho digestivo;1;5;0;0
-202508;9491112;09;Doenças do aparelho urinário e genital;0;6;0;0
-202508;9491112;09;Doenças respiratórias;0;17;0;0
-202508;9491112;09;Outros capítulos;0;8;0;0
-202508;9491112;09;Tumores (neoplasias);0;12;0;0
-202508;9491112;99;Outros capítulos;0;1;0;0
-202508;9491112;99;Outros capítulos;1;4;0;0
-202509;0605484;01;Doenças do aparelho digestivo;1;43;86;0
-202509;0605484;01;Doenças do aparelho urinário e genital;1;15;30;0
-202509;0605484;03;Doenças do aparelho urinário e genital;1;9;67;0
-202509;0605484;03;Doenças do coração e da circulação;1;6;58;0
-202509;0605484;03;Doenças endócrinas e metabólicas;1;6;28;0
-202509;0605484;03;Doenças respiratórias;1;22;176;0
-202509;0605484;03;Outros capítulos;1;7;51;0
-202509;0605484;99;Outros capítulos;0;2;0;0
-202509;2078813;01;Doenças do olho;0;62;5;0
-202509;2078813;01;Doenças do olho;1;21;2;0
-202509;2078813;01;Doenças do ouvido;0;7;2;0
-202509;2078813;01;Doenças respiratórias;0;43;25;0
-202509;2078813;01;Malformações congênitas;0;5;2;0
-202509;2078813;03;Contatos com serviços de saúde;0;9;1;0
-202509;2078813;99;Outros capítulos;0;3;0;0
-202509;2078813;99;Outros capítulos;1;3;0;0
-202509;2079321;01;Doenças do aparelho digestivo;1;19;29;2
-202509;2079321;01;Doenças do aparelho urinário e genital;1;19;8;0
-202509;2079321;01;Malformações congênitas;1;10;19;0
-202509;2079321;01;Outros capítulos;0;5;38;0
-202509;2079321;01;Outros capítulos;1;9;72;4
-202509;2079321;01;Tumores (neoplasias);0;6;27;3
-202509;2079321;03;Doenças respiratórias;1;7;85;0
-202509;2079321;03;Outros capítulos;1;16;80;16
-202509;2079321;03;Tumores (neoplasias);0;8;27;0
-202509;2079321;07;Doenças do aparelho digestivo;1;22;102;8
-202509;2079321;07;Doenças do aparelho urinário e genital;1;8;61;0
-202509;2079321;07;Doenças do sangue e do sistema imunológico;1;6;27;2
-202509;2079321;07;Doenças do sistema nervoso;1;5;31;0
-202509;2079321;07;Doenças infecciosas e parasitárias;1;14;174;19
-202509;2079321;07;Doenças respiratórias;1;45;407;80
-202509;2079321;07;Outros capítulos;0;7;76;11
-202509;2079321;07;Outros capítulos;1;13;49;4
-202509;2079321;07;Tumores (neoplasias);0;9;85;11
-202509;2079321;99;Outros capítulos;0;4;0;0
-202509;2081695;01;Contatos com serviços de saúde;0;8;10;0
-202509;2081695;01;Doenças da pele;0;7;84;7
-202509;2081695;01;Doenças do aparelho digestivo;0;56;281;56
-202509;2081695;01;Doenças do aparelho digestivo;1;7;110;54
-202509;2081695;01;Doenças do aparelho urinário e genital;0;107;427;39
-202509;2081695;01;Doenças do aparelho urinário e genital;1;23;77;21
-202509;2081695;01;Doenças do coração e da circulação;0;6;91;60
-202509;2081695;01;Doenças do sistema nervoso;0;12;140;104
-202509;2081695;01;Doenças dos ossos, músculos e articulações;0;46;142;11
-202509;2081695;01;Doenças dos ossos, músculos e articulações;1;15;82;0
-202509;2081695;01;Doenças respiratórias;0;13;126;1
-202509;2081695;01;Doenças respiratórias;1;6;37;4
-202509;2081695;01;Lesões, envenenamentos e outras causas externas;0;136;834;83
-202509;2081695;01;Lesões, envenenamentos e outras causas externas;1;117;842;63
-202509;2081695;01;Malformações congênitas;0;7;71;19
-202509;2081695;01;Outros capítulos;1;18;225;65
-202509;2081695;01;Sintomas e sinais não classificados;0;9;117;6
-202509;2081695;01;Tumores (neoplasias);0;84;552;127
-202509;2081695;01;Tumores (neoplasias);1;34;136;31
-202509;2081695;02;Gravidez, parto e puerpério;0;97;400;28
-202509;2081695;02;Gravidez, parto e puerpério;1;94;321;2
-202509;2081695;03;Doenças da pele;0;5;22;0
-202509;2081695;03;Doenças do aparelho digestivo;0;54;236;17
-202509;2081695;03;Doenças do aparelho digestivo;1;15;131;10
-202509;2081695;03;Doenças do aparelho urinário e genital;0;53;387;3
-202509;2081695;03;Doenças do aparelho urinário e genital;1;20;165;0
-202509;2081695;03;Doenças do coração e da circulação;0;34;318;14
-202509;2081695;03;Doenças do coração e da circulação;1;14;173;50
-202509;2081695;03;Doenças do sangue e do sistema imunológico;0;6;33;0
-202509;2081695;03;Doenças do sistema nervoso;0;8;95;0
-202509;2081695;03;Doenças do sistema nervoso;1;6;28;0
-202509;2081695;03;Doenças infecciosas e parasitárias;0;16;247;75
-202509;2081695;03;Doenças respiratórias;0;30;244;10
-202509;2081695;03;Doenças respiratórias;1;12;84;0
-202509;2081695;03;Lesões, envenenamentos e outras causas externas;0;35;253;68
-202509;2081695;03;Lesões, envenenamentos e outras causas externas;1;39;392;3
-202509;2081695;03;Outros capítulos;0;6;51;3
-202509;2081695;03;Outros capítulos;1;13;94;0
-202509;2081695;03;Sintomas e sinais não classificados;0;9;50;4
-202509;2081695;03;Tumores (neoplasias);0;73;533;14
-202509;2081695;03;Tumores (neoplasias);1;43;256;35
-202509;2081695;05;Transtornos mentais e comportamentais;0;26;320;0
-202509;2081695;07;Afecções do período perinatal;0;54;756;198
-202509;2081695;07;Afecções do período perinatal;1;33;252;39
-202509;2081695;07;Doenças do aparelho digestivo;0;12;30;0
-202509;2081695;07;Doenças do sistema nervoso;0;14;107;13
-202509;2081695;07;Doenças respiratórias;0;43;368;91
-202509;2081695;07;Lesões, envenenamentos e outras causas externas;0;9;21;2
-202509;2081695;07;Lesões, envenenamentos e outras causas externas;1;5;13;0
-202509;2081695;07;Outros capítulos;0;20;184;36
-202509;2081695;09;Doenças da pele;0;28;0;0
-202509;2081695;09;Doenças da pele;1;17;0;0
-202509;2081695;09;Lesões, envenenamentos e outras causas externas;0;17;0;0
-202509;2081695;09;Outros capítulos;0;10;0;0
-202509;2081695;09;Tumores (neoplasias);0;16;0;0
-202509;2081695;09;Tumores (neoplasias);1;6;0;0
-202509;2081695;99;Outros capítulos;0;3;0;0
-202509;2081695;99;Outros capítulos;1;9;21;0
-202509;2708566;01;Doenças do coração e da circulação;0;14;0;0
-202509;2708566;03;Outros capítulos;0;5;23;2
-202509;2708566;99;Outros capítulos;0;1;0;0
-202509;2708566;99;Outros capítulos;1;6;90;22
-202509;2708779;01;Doenças da pele;1;8;105;29
-202509;2708779;01;Doenças do aparelho digestivo;1;113;428;124
-202509;2708779;01;Doenças do aparelho urinário e genital;1;75;252;18
-202509;2708779;01;Doenças do coração e da circulação;1;20;208;63
-202509;2708779;01;Doenças dos ossos, músculos e articulações;1;9;43;8
-202509;2708779;01;Doenças respiratórias;1;7;93;55
-202509;2708779;01;Gravidez, parto e puerpério;1;9;25;2
-202509;2708779;01;Lesões, envenenamentos e outras causas externas;1;103;367;104
-202509;2708779;01;Outros capítulos;0;5;9;0
-202509;2708779;01;Outros capítulos;1;6;37;6
-202509;2708779;01;Tumores (neoplasias);0;40;197;94
-202509;2708779;01;Tumores (neoplasias);1;60;277;72
-202509;2708779;02;Contatos com serviços de saúde;1;10;20;0
-202509;2708779;02;Gravidez, parto e puerpério;1;154;435;0
-202509;2708779;03;Doenças da pele;1;17;130;3
-202509;2708779;03;Doenças do aparelho digestivo;0;5;17;7
-202509;2708779;03;Doenças do aparelho digestivo;1;88;451;100
-202509;2708779;03;Doenças do aparelho urinário e genital;1;71;391;30
-202509;2708779;03;Doenças do coração e da circulação;0;8;16;4
-202509;2708779;03;Doenças do coração e da circulação;1;153;845;334
-202509;2708779;03;Doenças do sangue e do sistema imunológico;1;33;202;20
-202509;2708779;03;Doenças do sistema nervoso;1;17;141;64
-202509;2708779;03;Doenças dos ossos, músculos e articulações;1;7;18;0
-202509;2708779;03;Doenças endócrinas e metabólicas;1;15;70;21
-202509;2708779;03;Doenças infecciosas e parasitárias;1;15;110;18
-202509;2708779;03;Doenças respiratórias;0;6;67;12
-202509;2708779;03;Doenças respiratórias;1;99;1196;334
-202509;2708779;03;Gravidez, parto e puerpério;1;28;89;0
-202509;2708779;03;Lesões, envenenamentos e outras causas externas;1;12;63;5
-202509;2708779;03;Outros capítulos;0;11;31;9
-202509;2708779;03;Sintomas e sinais não classificados;1;34;50;0
-202509;2708779;03;Tumores (neoplasias);0;29;115;15
-202509;2708779;03;Tumores (neoplasias);1;55;321;35
-202509;2708779;07;Afecções do período perinatal;1;20;220;129
-202509;2708779;09;Outros capítulos;1;6;0;0
-202509;2708779;87;Transtornos mentais e comportamentais;1;18;384;0
-202509;2708779;99;Outros capítulos;0;6;9;0
-202509;2708779;99;Outros capítulos;1;9;80;32
-202509;2765942;01;Doenças do aparelho digestivo;1;31;40;7
-202509;2765942;01;Doenças do aparelho urinário e genital;1;58;81;1
-202509;2765942;01;Doenças do coração e da circulação;0;72;259;94
-202509;2765942;01;Doenças do coração e da circulação;1;43;159;45
-202509;2765942;01;Doenças do ouvido;1;7;13;0
-202509;2765942;01;Doenças dos ossos, músculos e articulações;1;29;44;3
-202509;2765942;01;Doenças respiratórias;1;26;15;3
-202509;2765942;01;Lesões, envenenamentos e outras causas externas;1;10;25;10
-202509;2765942;01;Malformações congênitas;1;5;2;0
-202509;2765942;01;Outros capítulos;0;9;27;13
-202509;2765942;01;Outros capítulos;1;8;14;3
-202509;2765942;01;Tumores (neoplasias);1;10;11;0
-202509;2765942;02;Gravidez, parto e puerpério;1;241;682;0
-202509;2765942;03;Doenças do coração e da circulação;0;40;273;27
-202509;2765942;03;Doenças do coração e da circulação;1;34;278;21
-202509;2765942;03;Gravidez, parto e puerpério;1;39;37;0
-202509;2765942;03;Outros capítulos;1;12;44;6
-202509;2765942;03;Sintomas e sinais não classificados;1;6;10;0
-202509;2765942;07;Afecções do período perinatal;1;22;110;7
-202509;2765942;07;Doenças da pele;1;5;21;0
-202509;2765942;07;Doenças respiratórias;1;13;62;0
-202509;2765942;07;Outros capítulos;1;12;76;0
-202509;2765942;99;Outros capítulos;0;3;0;0
-202509;2765942;99;Outros capítulos;1;1;0;0
-202509;7496117;09;Doenças do aparelho urinário e genital;0;5;0;0
-202509;7496117;09;Doenças do coração e da circulação;0;7;0;0
-202509;7496117;09;Tumores (neoplasias);0;6;0;0
-202509;7496117;99;Outros capítulos;1;3;0;0
-202509;9491112;01;Contatos com serviços de saúde;0;10;6;0
-202509;9491112;01;Doenças da pele;0;7;13;1
-202509;9491112;01;Doenças do aparelho digestivo;0;118;521;108
-202509;9491112;01;Doenças do aparelho digestivo;1;19;35;0
-202509;9491112;01;Doenças do aparelho urinário e genital;0;17;9;4
-202509;9491112;01;Doenças do coração e da circulação;0;172;931;231
-202509;9491112;01;Doenças do coração e da circulação;1;32;166;25
-202509;9491112;01;Doenças do sistema nervoso;0;7;36;12
-202509;9491112;01;Doenças dos ossos, músculos e articulações;0;57;135;8
-202509;9491112;01;Doenças endócrinas e metabólicas;0;18;75;13
-202509;9491112;01;Doenças infecciosas e parasitárias;0;5;14;0
-202509;9491112;01;Doenças respiratórias;0;16;27;9
-202509;9491112;01;Lesões, envenenamentos e outras causas externas;0;127;452;58
-202509;9491112;01;Lesões, envenenamentos e outras causas externas;1;12;48;22
-202509;9491112;01;Malformações congênitas;0;13;42;30
-202509;9491112;01;Outros capítulos;1;20;100;4
-202509;9491112;01;Sintomas e sinais não classificados;0;10;58;2
-202509;9491112;01;Tumores (neoplasias);0;15;65;4
-202509;9491112;03;Doenças do aparelho digestivo;0;40;306;62
-202509;9491112;03;Doenças do aparelho urinário e genital;0;8;39;0
-202509;9491112;03;Doenças do aparelho urinário e genital;1;5;41;6
-202509;9491112;03;Doenças do coração e da circulação;0;215;1825;301
-202509;9491112;03;Doenças do coração e da circulação;1;24;173;22
-202509;9491112;03;Doenças do sistema nervoso;0;5;50;6
-202509;9491112;03;Lesões, envenenamentos e outras causas externas;0;11;61;17
-202509;9491112;03;Malformações congênitas;0;5;21;24
-202509;9491112;03;Outros capítulos;0;12;77;11
-202509;9491112;03;Outros capítulos;1;7;53;0
-202509;9491112;09;Doenças da pele;0;11;0;0
-202509;9491112;09;Doenças do aparelho digestivo;0;17;0;0
-202509;9491112;09;Doenças do aparelho digestivo;1;6;2;0
-202509;9491112;09;Doenças respiratórias;0;19;0;0
-202509;9491112;09;Outros capítulos;0;7;0;0
-202509;9491112;09;Outros capítulos;1;8;0;0
-202509;9491112;09;Tumores (neoplasias);0;7;0;0
 202510;0605484;01;Doenças do aparelho digestivo;1;43;86;0
 202510;0605484;01;Doenças do aparelho urinário e genital;1;13;26;0
 202510;0605484;01;Doenças do coração e da circulação;1;16;32;0
@@ -2313,3 +1922,400 @@ competencia;cnes;espec;capitulo;residente;internacoes;dias;dias_uti
 202607;9491112;09;Outros capítulos;1;7;0;0
 202607;9491112;09;Tumores (neoplasias);0;5;0;0
 202607;9491112;99;Outros capítulos;0;6;6;0
+202608;0605484;01;Doenças do coração e da circulação;1;11;11;0
+202608;0605484;03;Doenças do aparelho urinário e genital;1;7;43;0
+202608;0605484;03;Doenças infecciosas e parasitárias;1;5;66;0
+202608;0605484;03;Doenças respiratórias;1;12;88;0
+202608;0605484;99;Outros capítulos;1;3;0;0
+202608;2078813;01;Doenças do olho;0;87;9;0
+202608;2078813;01;Doenças do olho;1;22;6;0
+202608;2078813;01;Doenças respiratórias;0;39;22;0
+202608;2078813;99;Outros capítulos;0;7;1;0
+202608;2078813;99;Outros capítulos;1;3;0;0
+202608;2079321;01;Doenças do aparelho digestivo;1;33;63;0
+202608;2079321;01;Doenças do aparelho urinário e genital;1;26;8;0
+202608;2079321;01;Malformações congênitas;1;13;9;0
+202608;2079321;01;Outros capítulos;1;13;42;0
+202608;2079321;01;Tumores (neoplasias);0;7;21;4
+202608;2079321;03;Outros capítulos;1;10;58;9
+202608;2079321;03;Tumores (neoplasias);0;9;40;0
+202608;2079321;03;Tumores (neoplasias);1;6;37;0
+202608;2079321;07;Doenças do aparelho digestivo;1;21;105;12
+202608;2079321;07;Doenças do aparelho urinário e genital;1;6;23;0
+202608;2079321;07;Doenças do sistema nervoso;1;7;41;1
+202608;2079321;07;Doenças infecciosas e parasitárias;1;24;343;61
+202608;2079321;07;Doenças respiratórias;1;72;468;32
+202608;2079321;07;Outros capítulos;0;6;49;9
+202608;2079321;07;Outros capítulos;1;17;58;16
+202608;2079321;07;Sintomas e sinais não classificados;1;10;7;0
+202608;2079321;07;Tumores (neoplasias);0;6;79;0
+202608;2079321;99;Outros capítulos;0;7;51;0
+202608;2081695;01;Contatos com serviços de saúde;0;11;33;3
+202608;2081695;01;Contatos com serviços de saúde;1;7;3;0
+202608;2081695;01;Doenças da pele;0;5;29;0
+202608;2081695;01;Doenças do aparelho digestivo;0;62;484;143
+202608;2081695;01;Doenças do aparelho digestivo;1;9;77;6
+202608;2081695;01;Doenças do aparelho urinário e genital;0;109;404;27
+202608;2081695;01;Doenças do aparelho urinário e genital;1;12;31;0
+202608;2081695;01;Doenças do sistema nervoso;0;8;98;44
+202608;2081695;01;Doenças dos ossos, músculos e articulações;0;7;40;1
+202608;2081695;01;Doenças dos ossos, músculos e articulações;1;6;42;6
+202608;2081695;01;Doenças respiratórias;0;26;325;107
+202608;2081695;01;Doenças respiratórias;1;5;26;0
+202608;2081695;01;Lesões, envenenamentos e outras causas externas;0;164;960;88
+202608;2081695;01;Lesões, envenenamentos e outras causas externas;1;119;827;141
+202608;2081695;01;Malformações congênitas;0;7;7;0
+202608;2081695;01;Outros capítulos;0;7;133;29
+202608;2081695;01;Outros capítulos;1;10;241;81
+202608;2081695;01;Sintomas e sinais não classificados;0;6;52;0
+202608;2081695;01;Tumores (neoplasias);0;99;606;95
+202608;2081695;01;Tumores (neoplasias);1;29;182;38
+202608;2081695;02;Gravidez, parto e puerpério;0;126;389;11
+202608;2081695;02;Gravidez, parto e puerpério;1;89;293;4
+202608;2081695;03;Doenças da pele;0;7;52;0
+202608;2081695;03;Doenças do aparelho digestivo;0;66;257;10
+202608;2081695;03;Doenças do aparelho digestivo;1;7;38;0
+202608;2081695;03;Doenças do aparelho urinário e genital;0;41;330;13
+202608;2081695;03;Doenças do aparelho urinário e genital;1;15;95;0
+202608;2081695;03;Doenças do coração e da circulação;0;42;370;21
+202608;2081695;03;Doenças do coração e da circulação;1;8;102;33
+202608;2081695;03;Doenças do sangue e do sistema imunológico;0;20;149;3
+202608;2081695;03;Doenças do sangue e do sistema imunológico;1;9;102;0
+202608;2081695;03;Doenças do sistema nervoso;0;10;118;15
+202608;2081695;03;Doenças do sistema nervoso;1;7;62;26
+202608;2081695;03;Doenças dos ossos, músculos e articulações;0;5;42;0
+202608;2081695;03;Doenças infecciosas e parasitárias;0;16;306;16
+202608;2081695;03;Doenças respiratórias;0;37;299;77
+202608;2081695;03;Doenças respiratórias;1;10;171;31
+202608;2081695;03;Lesões, envenenamentos e outras causas externas;0;38;207;23
+202608;2081695;03;Lesões, envenenamentos e outras causas externas;1;36;178;2
+202608;2081695;03;Outros capítulos;1;8;120;0
+202608;2081695;03;Sintomas e sinais não classificados;0;14;61;0
+202608;2081695;03;Tumores (neoplasias);0;95;681;26
+202608;2081695;03;Tumores (neoplasias);1;58;286;3
+202608;2081695;05;Transtornos mentais e comportamentais;0;34;262;0
+202608;2081695;07;Afecções do período perinatal;0;61;974;260
+202608;2081695;07;Afecções do período perinatal;1;25;232;29
+202608;2081695;07;Doenças do aparelho digestivo;0;10;22;0
+202608;2081695;07;Doenças do aparelho urinário e genital;0;10;52;1
+202608;2081695;07;Doenças do sistema nervoso;0;6;83;19
+202608;2081695;07;Doenças infecciosas e parasitárias;0;5;28;16
+202608;2081695;07;Doenças respiratórias;0;36;291;45
+202608;2081695;07;Lesões, envenenamentos e outras causas externas;0;16;28;2
+202608;2081695;07;Outros capítulos;0;15;65;2
+202608;2081695;07;Outros capítulos;1;7;56;7
+202608;2081695;09;Contatos com serviços de saúde;0;12;1;0
+202608;2081695;09;Contatos com serviços de saúde;1;9;0;0
+202608;2081695;09;Doenças da pele;0;44;0;0
+202608;2081695;09;Doenças da pele;1;15;1;0
+202608;2081695;09;Outros capítulos;0;6;0;0
+202608;2081695;09;Outros capítulos;1;11;0;0
+202608;2081695;09;Tumores (neoplasias);0;11;0;0
+202608;2081695;99;Outros capítulos;0;5;23;0
+202608;2081695;99;Outros capítulos;1;3;0;0
+202608;2708566;01;Doenças do aparelho digestivo;0;5;40;0
+202608;2708566;01;Doenças do coração e da circulação;0;26;0;0
+202608;2708566;01;Doenças do sistema nervoso;0;10;0;0
+202608;2708566;99;Outros capítulos;0;4;0;0
+202608;2708566;99;Outros capítulos;1;3;0;0
+202608;2708779;01;Doenças da pele;1;6;74;3
+202608;2708779;01;Doenças do aparelho digestivo;1;38;190;38
+202608;2708779;01;Doenças do aparelho urinário e genital;1;26;124;23
+202608;2708779;01;Doenças do coração e da circulação;1;16;128;27
+202608;2708779;01;Doenças dos ossos, músculos e articulações;1;8;45;23
+202608;2708779;01;Doenças endócrinas e metabólicas;1;5;45;6
+202608;2708779;01;Doenças respiratórias;1;14;129;81
+202608;2708779;01;Gravidez, parto e puerpério;1;13;31;1
+202608;2708779;01;Lesões, envenenamentos e outras causas externas;1;93;301;58
+202608;2708779;01;Outros capítulos;0;6;41;20
+202608;2708779;01;Outros capítulos;1;6;18;0
+202608;2708779;01;Tumores (neoplasias);0;34;136;41
+202608;2708779;01;Tumores (neoplasias);1;47;194;54
+202608;2708779;02;Contatos com serviços de saúde;1;16;25;0
+202608;2708779;02;Gravidez, parto e puerpério;1;172;511;2
+202608;2708779;03;Doenças da pele;1;10;57;0
+202608;2708779;03;Doenças do aparelho digestivo;1;104;571;103
+202608;2708779;03;Doenças do aparelho urinário e genital;0;5;21;0
+202608;2708779;03;Doenças do aparelho urinário e genital;1;84;488;16
+202608;2708779;03;Doenças do coração e da circulação;1;162;984;287
+202608;2708779;03;Doenças do sangue e do sistema imunológico;1;37;224;33
+202608;2708779;03;Doenças do sistema nervoso;1;18;94;27
+202608;2708779;03;Doenças endócrinas e metabólicas;1;14;102;31
+202608;2708779;03;Doenças infecciosas e parasitárias;1;33;260;108
+202608;2708779;03;Doenças respiratórias;0;6;65;38
+202608;2708779;03;Doenças respiratórias;1;143;1291;417
+202608;2708779;03;Gravidez, parto e puerpério;1;30;123;0
+202608;2708779;03;Lesões, envenenamentos e outras causas externas;1;17;22;7
+202608;2708779;03;Outros capítulos;0;13;60;5
+202608;2708779;03;Outros capítulos;1;9;19;1
+202608;2708779;03;Sintomas e sinais não classificados;1;35;52;18
+202608;2708779;03;Tumores (neoplasias);0;25;85;17
+202608;2708779;03;Tumores (neoplasias);1;59;159;4
+202608;2708779;07;Afecções do período perinatal;1;25;369;233
+202608;2708779;09;Doenças do aparelho digestivo;1;8;1;0
+202608;2708779;09;Tumores (neoplasias);0;6;0;0
+202608;2708779;09;Tumores (neoplasias);1;8;0;0
+202608;2708779;87;Transtornos mentais e comportamentais;1;19;409;0
+202608;2708779;99;Outros capítulos;0;1;0;0
+202608;2708779;99;Outros capítulos;1;3;0;0
+202608;2765942;01;Doenças do aparelho digestivo;1;50;83;12
+202608;2765942;01;Doenças do aparelho urinário e genital;1;94;106;4
+202608;2765942;01;Doenças do coração e da circulação;0;62;216;48
+202608;2765942;01;Doenças do coração e da circulação;1;62;231;63
+202608;2765942;01;Doenças do ouvido;1;9;2;0
+202608;2765942;01;Doenças dos ossos, músculos e articulações;1;49;106;1
+202608;2765942;01;Doenças respiratórias;1;43;45;0
+202608;2765942;01;Lesões, envenenamentos e outras causas externas;1;9;75;45
+202608;2765942;01;Malformações congênitas;1;10;2;0
+202608;2765942;01;Outros capítulos;1;8;12;1
+202608;2765942;01;Tumores (neoplasias);1;21;31;3
+202608;2765942;02;Gravidez, parto e puerpério;1;363;1010;11
+202608;2765942;03;Contatos com serviços de saúde;1;14;10;0
+202608;2765942;03;Doenças do aparelho urinário e genital;1;10;34;24
+202608;2765942;03;Doenças do coração e da circulação;0;20;202;62
+202608;2765942;03;Doenças do coração e da circulação;1;43;378;52
+202608;2765942;03;Gravidez, parto e puerpério;1;15;14;0
+202608;2765942;03;Outros capítulos;1;7;35;9
+202608;2765942;07;Afecções do período perinatal;1;47;156;37
+202608;2765942;07;Doenças da pele;1;10;48;0
+202608;2765942;07;Doenças do ouvido;1;6;18;0
+202608;2765942;07;Doenças dos ossos, músculos e articulações;1;5;20;0
+202608;2765942;07;Doenças endócrinas e metabólicas;1;6;27;0
+202608;2765942;07;Doenças infecciosas e parasitárias;1;12;66;0
+202608;2765942;07;Doenças respiratórias;1;24;114;0
+202608;2765942;07;Outros capítulos;1;8;18;0
+202608;2765942;99;Outros capítulos;0;8;26;0
+202608;2765942;99;Outros capítulos;1;1;0;0
+202608;7496117;09;Doenças do coração e da circulação;0;11;0;0
+202608;7496117;09;Tumores (neoplasias);0;20;0;0
+202608;7496117;09;Tumores (neoplasias);1;8;0;0
+202608;7496117;99;Outros capítulos;0;2;0;0
+202608;7496117;99;Outros capítulos;1;1;0;0
+202608;9491112;01;Contatos com serviços de saúde;0;22;19;1
+202608;9491112;01;Doenças da pele;0;13;35;6
+202608;9491112;01;Doenças da pele;1;5;7;0
+202608;9491112;01;Doenças do aparelho digestivo;0;156;816;224
+202608;9491112;01;Doenças do aparelho digestivo;1;28;71;19
+202608;9491112;01;Doenças do aparelho urinário e genital;0;28;10;1
+202608;9491112;01;Doenças do aparelho urinário e genital;1;10;2;0
+202608;9491112;01;Doenças do coração e da circulação;0;58;238;38
+202608;9491112;01;Doenças do coração e da circulação;1;21;162;67
+202608;9491112;01;Doenças do sistema nervoso;0;6;52;38
+202608;9491112;01;Doenças dos ossos, músculos e articulações;0;18;25;0
+202608;9491112;01;Doenças endócrinas e metabólicas;0;20;68;0
+202608;9491112;01;Doenças infecciosas e parasitárias;0;10;53;0
+202608;9491112;01;Doenças respiratórias;0;17;56;44
+202608;9491112;01;Lesões, envenenamentos e outras causas externas;0;124;437;102
+202608;9491112;01;Lesões, envenenamentos e outras causas externas;1;16;46;3
+202608;9491112;01;Malformações congênitas;0;10;32;31
+202608;9491112;01;Outros capítulos;1;15;48;5
+202608;9491112;01;Sintomas e sinais não classificados;0;5;27;5
+202608;9491112;01;Tumores (neoplasias);0;15;39;7
+202608;9491112;03;Doenças do aparelho digestivo;0;65;358;53
+202608;9491112;03;Doenças do aparelho urinário e genital;0;11;72;21
+202608;9491112;03;Doenças do coração e da circulação;0;192;1471;189
+202608;9491112;03;Doenças do coração e da circulação;1;43;400;53
+202608;9491112;03;Doenças do sistema nervoso;0;8;161;49
+202608;9491112;03;Doenças respiratórias;0;6;82;45
+202608;9491112;03;Lesões, envenenamentos e outras causas externas;0;9;52;0
+202608;9491112;03;Outros capítulos;0;18;169;60
+202608;9491112;03;Outros capítulos;1;10;86;10
+202608;9491112;09;Doenças da pele;0;8;0;0
+202608;9491112;09;Doenças do aparelho digestivo;0;8;0;0
+202608;9491112;09;Doenças do aparelho urinário e genital;0;14;0;0
+202608;9491112;09;Doenças do coração e da circulação;0;5;0;0
+202608;9491112;09;Doenças respiratórias;0;23;0;0
+202608;9491112;09;Outros capítulos;1;9;0;0
+202608;9491112;09;Tumores (neoplasias);0;5;0;0
+202608;9491112;99;Outros capítulos;0;3;0;0
+202609;0605484;01;Outros capítulos;1;6;5;0
+202609;0605484;03;Outros capítulos;1;11;72;0
+202609;2078813;01;Doenças do olho;0;84;15;0
+202609;2078813;01;Doenças do olho;1;34;9;0
+202609;2078813;01;Doenças respiratórias;0;36;14;0
+202609;2078813;01;Outros capítulos;0;7;4;0
+202609;2078813;99;Outros capítulos;0;3;0;0
+202609;2078813;99;Outros capítulos;1;3;0;0
+202609;2079321;01;Doenças do aparelho digestivo;0;5;4;0
+202609;2079321;01;Doenças do aparelho digestivo;1;29;39;1
+202609;2079321;01;Doenças do aparelho urinário e genital;1;32;0;0
+202609;2079321;01;Malformações congênitas;1;10;32;0
+202609;2079321;01;Outros capítulos;0;5;2;0
+202609;2079321;01;Outros capítulos;1;8;21;0
+202609;2079321;01;Tumores (neoplasias);0;7;7;2
+202609;2079321;03;Outros capítulos;0;5;26;0
+202609;2079321;03;Outros capítulos;1;9;33;0
+202609;2079321;03;Tumores (neoplasias);0;17;46;0
+202609;2079321;07;Doenças do aparelho digestivo;1;29;51;0
+202609;2079321;07;Doenças do aparelho urinário e genital;1;6;27;0
+202609;2079321;07;Doenças do sangue e do sistema imunológico;1;5;11;0
+202609;2079321;07;Doenças do sistema nervoso;1;6;25;0
+202609;2079321;07;Doenças endócrinas e metabólicas;1;5;35;0
+202609;2079321;07;Doenças infecciosas e parasitárias;1;25;244;19
+202609;2079321;07;Doenças respiratórias;1;64;324;23
+202609;2079321;07;Outros capítulos;0;6;29;0
+202609;2079321;07;Outros capítulos;1;18;98;3
+202609;2081695;01;Contatos com serviços de saúde;0;8;5;1
+202609;2081695;01;Contatos com serviços de saúde;1;12;13;0
+202609;2081695;01;Doenças da pele;0;15;48;5
+202609;2081695;01;Doenças do aparelho digestivo;0;47;275;59
+202609;2081695;01;Doenças do aparelho digestivo;1;6;85;17
+202609;2081695;01;Doenças do aparelho urinário e genital;0;94;375;52
+202609;2081695;01;Doenças do aparelho urinário e genital;1;21;106;10
+202609;2081695;01;Doenças do sistema nervoso;0;10;113;38
+202609;2081695;01;Doenças dos ossos, músculos e articulações;0;21;96;0
+202609;2081695;01;Doenças dos ossos, músculos e articulações;1;6;23;0
+202609;2081695;01;Doenças respiratórias;0;16;253;50
+202609;2081695;01;Lesões, envenenamentos e outras causas externas;0;129;765;66
+202609;2081695;01;Lesões, envenenamentos e outras causas externas;1;97;719;45
+202609;2081695;01;Outros capítulos;0;12;197;47
+202609;2081695;01;Outros capítulos;1;16;99;37
+202609;2081695;01;Tumores (neoplasias);0;86;520;87
+202609;2081695;01;Tumores (neoplasias);1;27;147;41
+202609;2081695;02;Gravidez, parto e puerpério;0;128;427;7
+202609;2081695;02;Gravidez, parto e puerpério;1;75;328;0
+202609;2081695;03;Doenças do aparelho digestivo;0;62;413;13
+202609;2081695;03;Doenças do aparelho digestivo;1;8;66;0
+202609;2081695;03;Doenças do aparelho urinário e genital;0;41;297;5
+202609;2081695;03;Doenças do aparelho urinário e genital;1;20;148;8
+202609;2081695;03;Doenças do coração e da circulação;0;42;470;100
+202609;2081695;03;Doenças do coração e da circulação;1;12;81;5
+202609;2081695;03;Doenças do sistema nervoso;0;12;127;25
+202609;2081695;03;Doenças dos ossos, músculos e articulações;0;6;156;0
+202609;2081695;03;Doenças infecciosas e parasitárias;0;24;389;98
+202609;2081695;03;Doenças infecciosas e parasitárias;1;8;78;25
+202609;2081695;03;Doenças respiratórias;0;32;521;267
+202609;2081695;03;Doenças respiratórias;1;12;65;2
+202609;2081695;03;Lesões, envenenamentos e outras causas externas;0;36;291;122
+202609;2081695;03;Lesões, envenenamentos e outras causas externas;1;21;178;9
+202609;2081695;03;Outros capítulos;0;11;83;0
+202609;2081695;03;Outros capítulos;1;17;141;15
+202609;2081695;03;Sintomas e sinais não classificados;1;5;24;0
+202609;2081695;03;Tumores (neoplasias);0;84;595;26
+202609;2081695;03;Tumores (neoplasias);1;41;197;6
+202609;2081695;05;Transtornos mentais e comportamentais;0;23;261;0
+202609;2081695;05;Transtornos mentais e comportamentais;1;5;31;0
+202609;2081695;07;Afecções do período perinatal;0;62;791;146
+202609;2081695;07;Afecções do período perinatal;1;19;96;15
+202609;2081695;07;Doenças do aparelho digestivo;0;16;55;0
+202609;2081695;07;Doenças do aparelho urinário e genital;0;6;26;0
+202609;2081695;07;Doenças do sistema nervoso;0;9;103;47
+202609;2081695;07;Doenças infecciosas e parasitárias;0;8;115;40
+202609;2081695;07;Doenças respiratórias;0;29;242;54
+202609;2081695;07;Lesões, envenenamentos e outras causas externas;0;18;50;2
+202609;2081695;07;Outros capítulos;0;20;143;7
+202609;2081695;09;Contatos com serviços de saúde;0;10;0;0
+202609;2081695;09;Contatos com serviços de saúde;1;6;0;0
+202609;2081695;09;Doenças da pele;0;46;0;0
+202609;2081695;09;Doenças da pele;1;21;0;0
+202609;2081695;09;Outros capítulos;0;13;0;0
+202609;2081695;09;Outros capítulos;1;6;0;0
+202609;2081695;09;Tumores (neoplasias);0;8;0;0
+202609;2081695;09;Tumores (neoplasias);1;8;0;0
+202609;2081695;99;Outros capítulos;1;2;0;0
+202609;2708566;01;Doenças do coração e da circulação;0;20;0;0
+202609;2708566;01;Outros capítulos;0;7;41;4
+202609;2708566;99;Outros capítulos;0;1;0;0
+202609;2708566;99;Outros capítulos;1;3;0;0
+202609;2708779;01;Doenças do aparelho digestivo;1;43;232;37
+202609;2708779;01;Doenças do aparelho urinário e genital;1;30;85;2
+202609;2708779;01;Doenças do coração e da circulação;1;16;143;59
+202609;2708779;01;Doenças dos ossos, músculos e articulações;1;6;22;0
+202609;2708779;01;Doenças respiratórias;1;13;210;77
+202609;2708779;01;Gravidez, parto e puerpério;1;19;48;5
+202609;2708779;01;Lesões, envenenamentos e outras causas externas;1;100;364;46
+202609;2708779;01;Outros capítulos;0;10;24;3
+202609;2708779;01;Outros capítulos;1;9;59;17
+202609;2708779;01;Tumores (neoplasias);0;36;130;47
+202609;2708779;01;Tumores (neoplasias);1;54;270;58
+202609;2708779;02;Contatos com serviços de saúde;1;16;27;0
+202609;2708779;02;Gravidez, parto e puerpério;1;154;392;0
+202609;2708779;03;Contatos com serviços de saúde;1;8;7;0
+202609;2708779;03;Doenças da pele;1;18;82;7
+202609;2708779;03;Doenças do aparelho digestivo;1;113;535;79
+202609;2708779;03;Doenças do aparelho urinário e genital;1;102;680;78
+202609;2708779;03;Doenças do coração e da circulação;1;173;1061;428
+202609;2708779;03;Doenças do sangue e do sistema imunológico;1;16;97;14
+202609;2708779;03;Doenças do sistema nervoso;1;16;129;52
+202609;2708779;03;Doenças dos ossos, músculos e articulações;1;7;7;0
+202609;2708779;03;Doenças endócrinas e metabólicas;1;26;198;87
+202609;2708779;03;Doenças infecciosas e parasitárias;1;30;222;68
+202609;2708779;03;Doenças respiratórias;0;7;76;19
+202609;2708779;03;Doenças respiratórias;1;117;997;318
+202609;2708779;03;Gravidez, parto e puerpério;1;32;148;0
+202609;2708779;03;Lesões, envenenamentos e outras causas externas;1;20;30;6
+202609;2708779;03;Outros capítulos;0;18;121;36
+202609;2708779;03;Sintomas e sinais não classificados;1;36;69;26
+202609;2708779;03;Tumores (neoplasias);0;34;115;1
+202609;2708779;03;Tumores (neoplasias);1;44;189;12
+202609;2708779;07;Afecções do período perinatal;1;17;79;23
+202609;2708779;07;Outros capítulos;1;7;70;28
+202609;2708779;09;Outros capítulos;1;5;0;0
+202609;2708779;09;Tumores (neoplasias);0;17;1;0
+202609;2708779;09;Tumores (neoplasias);1;10;0;0
+202609;2708779;87;Transtornos mentais e comportamentais;1;22;411;0
+202609;2708779;99;Outros capítulos;0;2;0;0
+202609;2708779;99;Outros capítulos;1;2;0;0
+202609;2765942;01;Doenças do aparelho digestivo;1;39;42;2
+202609;2765942;01;Doenças do aparelho urinário e genital;1;47;57;14
+202609;2765942;01;Doenças do coração e da circulação;0;71;218;58
+202609;2765942;01;Doenças do coração e da circulação;1;55;192;53
+202609;2765942;01;Doenças do ouvido;1;6;3;0
+202609;2765942;01;Doenças dos ossos, músculos e articulações;1;27;39;0
+202609;2765942;01;Doenças respiratórias;1;24;20;4
+202609;2765942;01;Lesões, envenenamentos e outras causas externas;1;11;35;8
+202609;2765942;01;Outros capítulos;1;10;7;0
+202609;2765942;01;Tumores (neoplasias);1;15;23;2
+202609;2765942;02;Gravidez, parto e puerpério;1;197;614;7
+202609;2765942;03;Doenças do coração e da circulação;0;32;229;25
+202609;2765942;03;Doenças do coração e da circulação;1;45;338;56
+202609;2765942;03;Gravidez, parto e puerpério;1;25;24;0
+202609;2765942;03;Outros capítulos;1;9;17;5
+202609;2765942;07;Afecções do período perinatal;1;22;138;105
+202609;2765942;07;Doenças da pele;1;11;61;0
+202609;2765942;07;Doenças infecciosas e parasitárias;1;6;29;0
+202609;2765942;07;Doenças respiratórias;1;18;124;9
+202609;2765942;07;Outros capítulos;1;12;88;0
+202609;2765942;99;Outros capítulos;0;11;97;25
+202609;2765942;99;Outros capítulos;1;1;0;0
+202609;7496117;09;Doenças do coração e da circulação;0;23;0;0
+202609;7496117;99;Outros capítulos;0;3;0;0
+202609;7496117;99;Outros capítulos;1;1;0;0
+202609;9491112;01;Contatos com serviços de saúde;0;12;15;0
+202609;9491112;01;Doenças do aparelho digestivo;0;130;606;101
+202609;9491112;01;Doenças do aparelho digestivo;1;28;92;5
+202609;9491112;01;Doenças do aparelho urinário e genital;0;20;7;0
+202609;9491112;01;Doenças do coração e da circulação;0;69;306;66
+202609;9491112;01;Doenças do coração e da circulação;1;13;105;64
+202609;9491112;01;Doenças dos ossos, músculos e articulações;0;15;34;0
+202609;9491112;01;Doenças endócrinas e metabólicas;0;24;79;0
+202609;9491112;01;Doenças endócrinas e metabólicas;1;6;28;0
+202609;9491112;01;Doenças respiratórias;0;29;54;12
+202609;9491112;01;Doenças respiratórias;1;5;0;0
+202609;9491112;01;Lesões, envenenamentos e outras causas externas;0;128;434;68
+202609;9491112;01;Lesões, envenenamentos e outras causas externas;1;7;113;11
+202609;9491112;01;Malformações congênitas;0;9;6;0
+202609;9491112;01;Outros capítulos;0;9;95;17
+202609;9491112;01;Outros capítulos;1;17;29;2
+202609;9491112;01;Sintomas e sinais não classificados;0;11;76;13
+202609;9491112;01;Tumores (neoplasias);0;15;87;24
+202609;9491112;03;Doenças do aparelho digestivo;0;45;280;13
+202609;9491112;03;Doenças do aparelho urinário e genital;0;15;93;8
+202609;9491112;03;Doenças do aparelho urinário e genital;1;5;21;0
+202609;9491112;03;Doenças do coração e da circulação;0;213;1696;214
+202609;9491112;03;Doenças do coração e da circulação;1;28;220;66
+202609;9491112;03;Doenças do sistema nervoso;0;5;164;0
+202609;9491112;03;Lesões, envenenamentos e outras causas externas;0;11;91;10
+202609;9491112;03;Malformações congênitas;0;6;88;80
+202609;9491112;03;Outros capítulos;0;14;100;41
+202609;9491112;03;Outros capítulos;1;17;124;21
+202609;9491112;03;Sintomas e sinais não classificados;0;6;33;13
+202609;9491112;09;Doenças da pele;0;11;1;0
+202609;9491112;09;Doenças do aparelho digestivo;0;6;0;0
+202609;9491112;09;Doenças do aparelho digestivo;1;7;2;0
+202609;9491112;09;Doenças do aparelho urinário e genital;0;20;0;0
+202609;9491112;09;Doenças do aparelho urinário e genital;1;5;0;0
+202609;9491112;09;Doenças respiratórias;0;5;0;0
+202609;9491112;09;Outros capítulos;0;9;0;0
+202609;9491112;09;Outros capítulos;1;5;0;0
+202609;9491112;09;Tumores (neoplasias);0;7;0;0

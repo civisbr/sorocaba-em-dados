@@ -1,15 +1,5 @@
 {
   "competencias": {
-    "202508": {
-      "bytes": 19971764,
-      "coletado_em": "2026-10-11",
-      "sha256": "0b3cf56dd6b2be9071a41b079407e0a540c80043bd9b9a7ca2045fafc4033167"
-    },
-    "202509": {
-      "bytes": 19857932,
-      "coletado_em": "2026-10-11",
-      "sha256": "40e4d759d4fb685d4a6f61854661f44032bc14a54c0eea80a43eb30caa776bca"
-    },
     "202510": {
       "bytes": 20454448,
       "coletado_em": "2026-10-11",
@@ -56,14 +46,24 @@
       "sha256": "c8a3cddec6f3f491debd47d2da3ef73fa01aaa5c9104ed5e884978b16f242d21"
     },
     "202607": {
-      "bytes": 20203637,
-      "coletado_em": "2026-10-12",
-      "sha256": "ddceed3771e35c0eb38b02f1bb2cbd5c03312d1e1582d07e6aecf79ac7931081"
+      "bytes": 20297150,
+      "coletado_em": "2026-11-29",
+      "sha256": "c82ad3db965ae04fc45d364a35a5494a2ce5b92c6fd11ad6e9658573d11a1e12"
+    },
+    "202608": {
+      "bytes": 20808353,
+      "coletado_em": "2026-11-29",
+      "sha256": "f37d00c4d83a3f10b4a236db721e024e0da047b47c362ae5f5d857bcd9eeefa1"
+    },
+    "202609": {
+      "bytes": 20053090,
+      "coletado_em": "2026-11-29",
+      "sha256": "57bec24b23a8374ce88e207197ad68fb3fe7d4df2aa39984ed8854f8f91b90c5"
     }
   },
   "fonte": "SIH/SUS (AIH reduzida, RD) de SP, DATASUS; recorte: hospital em Sorocaba",
-  "primeira": "202508",
-  "sha256_csv": "6d177450625f0ce6fe48707ee8ca94c9756d90670c26a36e477b986c5e12b2d2",
-  "ultima": "202607",
-  "verificado_em": "2026-10-12"
+  "primeira": "202510",
+  "sha256_csv": "d57afc122a0672326198242e375b71d97f64b987a9c716683179c4b2a3f02ea3",
+  "ultima": "202609",
+  "verificado_em": "2026-11-29"
 }
