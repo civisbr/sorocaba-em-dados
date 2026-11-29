@@ -1,6 +1,6 @@
 # tests/test_infodengue.py
 import json
-from datetime import date
+from datetime import date, datetime, timezone
 
 import httpx
 import pytest
@@ -160,12 +160,17 @@ def test_versao_do_modelo_fora_do_formato_e_ignorada(tmp_path):
 
 def test_virada_de_ano_nao_encolhe_a_janela_de_coleta(tmp_path):
     pedidos = []
+    inicio = int(datetime(2025, 12, 21, tzinfo=timezone.utc).timestamp() * 1000)
 
     def tratar(req):
-        pedidos.append(req.url.params["ey_start"])
-        return httpx.Response(200, json=[linha(202639, ini=1790467200000)] if req.url.params["disease"] != "zika" else [])
-    f.coletar(date.today(), tmp_path, transporte=httpx.MockTransport(tratar))
-    assert set(pedidos) == {str(f.ANO_INICIAL)}
+        pedidos.append((req.url.params["ey_start"], req.url.params["ey_end"]))
+        dados = [linha(202552, ini=inicio)] if req.url.params["disease"] != "zika" else []
+        return httpx.Response(200, json=dados)
+
+    t = httpx.MockTransport(tratar)
+    f.coletar(date(2025, 12, 31), tmp_path, transporte=t)
+    f.coletar(date(2026, 1, 1), tmp_path, transporte=t)
+    assert pedidos == [(str(f.ANO_INICIAL), "2025")] * 3 + [(str(f.ANO_INICIAL), "2026")] * 3
 
 
 def test_fonte_parada_aborta_a_coleta(tmp_path):

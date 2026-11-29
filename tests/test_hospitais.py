@@ -64,6 +64,19 @@ def test_cnes_coleta_filtra_tipos_e_grava_manifesto(tmp_path):
     assert "HOSPITAL TESTE" in linhas[1]
 
 
+def test_cnes_consulta_por_codigo_quando_nome_falta_na_listagem():
+    conhecidos = {"2034778": _estab_api("2034778")}
+
+    def tratar(req):
+        assert req.url.path == "/cnes/estabelecimentos/2034786"
+        return httpx.Response(200, json={**_estab_api("2034786"), "codigo_municipio": 355220})
+
+    with httpx.Client(transport=httpx.MockTransport(tratar)) as c:
+        fetch_cnes.completar_nomes(c, [_st("2034778"), _st("2034786")], conhecidos)
+
+    assert conhecidos["2034786"]["nome_fantasia"] == "HOSPITAL TESTE SOROCABA"
+
+
 def test_cnes_competencia_antiga_aborta(tmp_path):
     with pytest.raises(ValueError, match="parada"):
         _coletar_cnes(tmp_path, comp="2601")

@@ -1,0 +1,16 @@
+{
+  "acesso_em": "2026-11-29",
+  "arquivos": {
+    "diesel-gnv.csv": {
+      "sha256_filtrado": "f052eb7e58a67b72019126aba3b25af008cce26592df62d32d3023397befc1c2",
+      "sha256_origem": "eb15518d20f851a07648b99e4e36198339bafa55dcf9c5699ad3b692605dbafb",
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/qus/ultimas-4-semanas-diesel-gnv.csv"
+    },
+    "gasolina-etanol.csv": {
+      "sha256_filtrado": "be86ceedf4f1b169867389f8463fc556287f598301fb60023de1515d982378bd",
+      "sha256_origem": "c5f5b2b6cb78b3def8273022bfe68fb6e9d7898e1f49565c6735bbaef4ea8306",
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/qus/ultimas-4-semanas-gasolina-etanol.csv"
+    }
+  },
+  "ultima_coleta": "2026-11-25"
+}

@@ -19,14 +19,13 @@ from datetime import date
 from pathlib import Path
 
 import httpx
-from defusedxml import ElementTree as ET
 
 RAIZ = Path(__file__).resolve().parent.parent
 DESTINO = RAIZ / "data" / "raw" / "representantes"
 TSE = "https://cdn.tse.jus.br/estatistica/sead/odsele/"
 CAMARA = "https://dadosabertos.camara.leg.br/api/v2/deputados?siglaUf=SP&itens=100"
-ALESP = "https://www.al.sp.gov.br/repositorioDados/deputados/deputados.xml"
-HOSTS = {"cdn.tse.jus.br", "dadosabertos.camara.leg.br", "www.al.sp.gov.br"}
+ALESP = "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/deputados.json"
+HOSTS = {"cdn.tse.jus.br", "dadosabertos.camara.leg.br", "www3.al.sp.gov.br"}
 TSE_MUNICIPIO = "71455"  # Sorocaba no TSE (não é o código do IBGE)
 ANOS_MUNICIPAL = (2024,)
 ANOS_GERAIS = (2022, 2026)
@@ -143,11 +142,17 @@ def camara(c: httpx.Client) -> list[dict]:
 
 
 def alesp(c: httpx.Client) -> list[dict]:
-    corpo = com_tentativas(lambda: baixar_curto(c, ALESP))
-    raiz = ET.fromstring(corpo)
+    dados = json.loads(com_tentativas(lambda: baixar_curto(c, ALESP)))["deputados"]
+    if not isinstance(dados, list) or not dados:
+        raise ValueError("lista de deputados da Alesp vazia ou em formato inesperado")
     saida = [
-        {"id": d.findtext("IdDeputado"), "nome": espaco(d.findtext("NomeParlamentar") or ""), "partido": d.findtext("Partido"), "situacao": d.findtext("Situacao")}
-        for d in raiz.findall("Deputado")
+        {
+            "id": str(d["idDeputado"]),
+            "nome": espaco(d["nomeDeputado"]),
+            "partido": d["siglaPartido"],
+            "situacao": d["situacaoMandatoAtual"],
+        }
+        for d in dados
     ]
     return sorted(saida, key=lambda d: int(d["id"]))
 
@@ -207,7 +212,7 @@ def coletar(acesso_em: date, destino: Path = DESTINO, forcar: bool = False) -> l
     for nome, (texto, url) in produtos.items():
         sha = hashlib.sha256(texto.encode("utf-8")).hexdigest()
         anterior = antigo.get("arquivos", {}).get(nome)
-        if anterior and anterior["sha256"] == sha:
+        if anterior and anterior["sha256"] == sha and anterior["url"] == url:
             novo["arquivos"][nome] = anterior
             continue
         (destino / nome).write_text(texto, encoding="utf-8")

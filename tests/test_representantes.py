@@ -2,6 +2,7 @@ import csv
 import json
 import re
 
+import httpx
 import pytest
 
 from scripts.build_representantes import RAIZ, construir, em_exercicio, tokens
@@ -98,6 +99,20 @@ def test_votos_somam_zonas_e_ignoram_segundo_turno_e_outros_municipios():
     eleitos, totais = votos_deputados(z, 2022)
     assert [(e["nome_urna"], e["votos"]) for e in eleitos] == [("ANA", 15)]
     assert totais == [{"ano": 2022, "cargo": "Deputado Federal", "votos_nominais_validos": 22}]
+
+
+def test_alesp_normaliza_json_oficial_e_descarta_outros_campos():
+    from scripts.fetch_representantes import ALESP, alesp
+
+    def tratar(req):
+        assert str(req.url) == ALESP
+        return httpx.Response(200, json={"deputados": [{
+            "idDeputado": 1139, "nomeDeputado": "Agente Federal  Danilo Balas",
+            "siglaPartido": "PL", "situacaoMandatoAtual": "EXE", "email": "deputado@example.com",
+        }]})
+
+    with httpx.Client(transport=httpx.MockTransport(tratar)) as c:
+        assert alesp(c) == [{"id": "1139", "nome": "Agente Federal Danilo Balas", "partido": "PL", "situacao": "EXE"}]
 
 
 def test_raw_json_so_com_chaves_esperadas():

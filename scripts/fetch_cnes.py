@@ -101,6 +101,22 @@ def _mantem(r: dict) -> bool:
     return True
 
 
+def completar_nomes(c: httpx.Client, estabelecimentos: list[dict], nomes: dict[str, dict]) -> None:
+    """Consulta por CNES os registros que faltam na listagem por município e tipo."""
+    for codigo in sorted({str(int(r["CNES"])) for r in estabelecimentos}):
+        if _texto(nomes.get(codigo, {}).get("nome_fantasia")):
+            continue
+        resposta = c.get(f"{API}/{codigo}")
+        if resposta.status_code == 404:
+            continue
+        resposta.raise_for_status()
+        dados = resposta.json()
+        if str(dados.get("codigo_cnes")) != codigo or str(dados.get("codigo_municipio")) != MUNICIPIO:
+            raise ValueError(f"cadastro retornou código ou município divergente para CNES {codigo}")
+        if _texto(dados.get("nome_fantasia")):
+            nomes[codigo] = dados
+
+
 def montar(st_rows: list[dict], lt_rows: list[dict], nomes: dict[str, dict]) -> tuple[list[dict], list[dict]]:
     estab: list[dict] = []
     for r in st_rows:
@@ -149,11 +165,13 @@ def coletar(acesso_em: date, destino: Path = DESTINO, listar: Lista = ftp_datasu
         dados, h = baixar(f"{PASTA}/{sigla}/{sigla}SP{yymm}.dbc")
         arquivos[sigla] = {"arquivo": f"{sigla}SP{yymm}.dbc", "bytes": len(dados), "sha256": h}
         linhas[sigla] = list(ler(dados, ("CODUFMUN", MUNICIPIO)))
-    tipos = {r["TP_UNID"] for r in linhas["ST"] if r["TP_UNID"] in TIPOS_MANTIDOS}
+    estabelecimentos = [r for r in linhas["ST"] if _mantem(r)]
+    tipos = {r["TP_UNID"] for r in estabelecimentos}
     with httpx.Client(timeout=30, follow_redirects=False, headers={"User-Agent": "SorocabaEmDados/1.0 (+https://github.com/civisbr/sorocaba-em-dados)", "Accept-Encoding": "identity"},
                       event_hooks={"request": [so_host_confiavel]}, transport=transporte) as c:
         nomes = nomes_api(c, tipos)
-    estab, leitos = montar(linhas["ST"], linhas["LT"], nomes)
+        completar_nomes(c, estabelecimentos, nomes)
+    estab, leitos = montar(estabelecimentos, linhas["LT"], nomes)
     hospitais = [e for e in estab if e["tipo"] in HOSPITALAR]
     if len(hospitais) < 5 or sum(r["existentes"] for r in leitos) < 500:
         raise ValueError("recorte de Sorocaba implausível (poucos hospitais ou leitos); a fonte mudou?")
