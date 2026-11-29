@@ -1,12 +1,12 @@
 {
-  "acesso_em": "2026-10-11",
+  "acesso_em": "2026-11-29",
   "bbox": "-23.62,-47.64,-23.36,-47.30",
   "contagens": {
-    "enderecos": 17759,
+    "enderecos": 23966,
     "marcos": 213,
-    "rodovias": 818,
-    "vias": 20012
+    "rodovias": 812,
+    "vias": 20049
   },
   "fonte": "OpenStreetMap via Overpass (ODbL 1.0)",
-  "sha256": "09402b0b0f92c9ea3e7f14daa8975b22162bfb0a5ffe3cef31fb690e87d6da1f"
+  "sha256": "2823dca6e07c6e39a46b2e5a9178d2da40646a93adafa02073010af2b1a71d24"
 }

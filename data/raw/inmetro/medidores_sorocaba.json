@@ -378,14 +378,14 @@
   "DataValidade": "03/12/2026",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15523125",
     "NumeroSerie": "1135",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15523125",
     "NumeroSerie": "1135",
     "Sentido": "BAIRRO/CENTRO",
@@ -430,14 +430,14 @@
   "DataValidade": "01/09/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15613908",
     "NumeroSerie": "1191",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15613908",
     "NumeroSerie": "1191",
     "Sentido": "BAIRRO/CENTRO",
@@ -482,14 +482,14 @@
   "DataValidade": "10/05/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15486421",
     "NumeroSerie": "1017",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15486421",
     "NumeroSerie": "1017",
     "Sentido": "BAIRRO/CENTRO",
@@ -534,14 +534,14 @@
   "DataValidade": "03/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "14218807",
     "NumeroSerie": "2342",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "14218807",
     "NumeroSerie": "2342",
     "Sentido": "BAIRRO / CENTRO",
@@ -648,76 +648,6 @@
    }
   ],
   "LocalVerificacao": "AV. COM. CAMILLO JÚLIO, PROX. AO N° 1256",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "16/09/2026",
-  "DataValidade": "15/09/2027",
-  "Faixas": [
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15661818",
-    "NumeroSerie": "1138",
-    "Sentido": "CENTRO - BAIRRO",
-    "VelocidadeNominal": "60"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15661818",
-    "NumeroSerie": "1138",
-    "Sentido": "CENTRO - BAIRRO",
-    "VelocidadeNominal": "60"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2026",
-    "DataLaudo": "16/09/2026",
-    "DataValidade": "15/09/2027",
-    "NumeroCertificado": "16450212",
-    "NumeroEnsaio": "4280",
-    "Resultado": "Aprovado",
-    "TipoServico": "Após Reparo"
-   },
-   {
-    "Ano": "2026",
-    "DataLaudo": "05/01/2026",
-    "DataValidade": "04/01/2027",
-    "NumeroCertificado": "16360273",
-    "NumeroEnsaio": "1",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2025",
-    "DataLaudo": "21/01/2025",
-    "DataValidade": "20/01/2026",
-    "NumeroCertificado": "16294820",
-    "NumeroEnsaio": "163",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2024",
-    "DataLaudo": "10/01/2024",
-    "DataValidade": "09/01/2025",
-    "NumeroCertificado": "16203650",
-    "NumeroEnsaio": "26",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2024",
-    "DataLaudo": "16/02/2024",
-    "DataValidade": "15/02/2025",
-    "NumeroCertificado": "16208932",
-    "NumeroEnsaio": "353",
-    "Resultado": "Aprovado",
-    "TipoServico": "Após Reparo"
-   }
-  ],
-  "LocalVerificacao": "AV. CONDE ZEPELLIN , N° 1930",
   "TipoMedidor": "Fixo",
   "UltimoResultado": "Aprovado"
  },
@@ -961,6 +891,13 @@
   "DataValidade": "05/08/2027",
   "Faixas": [
    {
+    "NumeroFaixa": "3",
+    "NumeroInmetro": "15523107",
+    "NumeroSerie": "1078",
+    "Sentido": "CENTRO/BAIRRO",
+    "VelocidadeNominal": "70"
+   },
+   {
     "NumeroFaixa": "1",
     "NumeroInmetro": "15523107",
     "NumeroSerie": "1078",
@@ -969,13 +906,6 @@
    },
    {
     "NumeroFaixa": "2",
-    "NumeroInmetro": "15523107",
-    "NumeroSerie": "1078",
-    "Sentido": "CENTRO/BAIRRO",
-    "VelocidadeNominal": "70"
-   },
-   {
-    "NumeroFaixa": "3",
     "NumeroInmetro": "15523107",
     "NumeroSerie": "1078",
     "Sentido": "CENTRO/BAIRRO",
@@ -1020,13 +950,6 @@
   "DataValidade": "05/02/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "3",
-    "NumeroInmetro": "12283803",
-    "NumeroSerie": "2291",
-    "Sentido": "BAIRRO / CENTRO",
-    "VelocidadeNominal": "0"
-   },
-   {
     "NumeroFaixa": "2",
     "NumeroInmetro": "12283802",
     "NumeroSerie": "2291",
@@ -1036,6 +959,13 @@
    {
     "NumeroFaixa": "1",
     "NumeroInmetro": "14218275",
+    "NumeroSerie": "2291",
+    "Sentido": "BAIRRO / CENTRO",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "3",
+    "NumeroInmetro": "12283803",
     "NumeroSerie": "2291",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -1149,6 +1079,13 @@
     "VelocidadeNominal": "0"
    },
    {
+    "NumeroFaixa": "4",
+    "NumeroInmetro": "15661816",
+    "NumeroSerie": "1196",
+    "Sentido": "CENTRO / BAIRRO",
+    "VelocidadeNominal": "0"
+   },
+   {
     "NumeroFaixa": "3",
     "NumeroInmetro": "15661816",
     "NumeroSerie": "1196",
@@ -1160,13 +1097,6 @@
     "NumeroInmetro": "15661816",
     "NumeroSerie": "1196",
     "Sentido": "BAIRRO / CENTRO",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "4",
-    "NumeroInmetro": "15661816",
-    "NumeroSerie": "1196",
-    "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    }
   ],
@@ -1208,6 +1138,13 @@
   "DataValidade": "07/02/2024",
   "Faixas": [
    {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "14218247",
+    "NumeroSerie": "3154",
+    "Sentido": "BAIRRO / CENTRO",
+    "VelocidadeNominal": "0"
+   },
+   {
     "NumeroFaixa": "1",
     "NumeroInmetro": "14218247",
     "NumeroSerie": "3154",
@@ -1226,13 +1163,6 @@
     "NumeroInmetro": "11578872",
     "NumeroSerie": "2326",
     "Sentido": "CENTRO / BAIRRO",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "14218247",
-    "NumeroSerie": "3154",
-    "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    }
   ],
@@ -1319,13 +1249,6 @@
   "DataValidade": "18/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11708687",
-    "NumeroSerie": "2685",
-    "Sentido": "CENTRO / BAIRRO",
-    "VelocidadeNominal": "0"
-   },
-   {
     "NumeroFaixa": "3",
     "NumeroInmetro": "14218274",
     "NumeroSerie": "2685",
@@ -1335,6 +1258,13 @@
    {
     "NumeroFaixa": "1",
     "NumeroInmetro": "14218274",
+    "NumeroSerie": "2685",
+    "Sentido": "CENTRO / BAIRRO",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11708687",
     "NumeroSerie": "2685",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
@@ -1349,6 +1279,33 @@
     "NumeroEnsaio": "2348",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2022",
+    "DataLaudo": "19/10/2022",
+    "DataValidade": "18/10/2023",
+    "NumeroCertificado": "16073485",
+    "NumeroEnsaio": "3033",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2020",
+    "DataLaudo": "22/11/2020",
+    "DataValidade": "21/11/2021",
+    "NumeroCertificado": "15910495",
+    "NumeroEnsaio": "6804",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "01/02/2016",
+    "DataValidade": "31/01/2017",
+    "NumeroCertificado": "15363153",
+    "NumeroEnsaio": "514",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    },
    {
     "Ano": "2017",
@@ -1378,24 +1335,6 @@
     "TipoServico": "Periódica"
    },
    {
-    "Ano": "2022",
-    "DataLaudo": "19/10/2022",
-    "DataValidade": "18/10/2023",
-    "NumeroCertificado": "16073485",
-    "NumeroEnsaio": "3033",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2020",
-    "DataLaudo": "22/11/2020",
-    "DataValidade": "21/11/2021",
-    "NumeroCertificado": "15910495",
-    "NumeroEnsaio": "6804",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2018",
     "DataLaudo": "05/12/2018",
     "DataValidade": "04/12/2019",
@@ -1403,15 +1342,6 @@
     "NumeroEnsaio": "3254",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "01/02/2016",
-    "DataValidade": "31/01/2017",
-    "NumeroCertificado": "15363153",
-    "NumeroEnsaio": "514",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. DOM AGUIRRE, PROX. À RUA ANA M. CARVALHO",
@@ -1422,13 +1352,6 @@
   "DataUltimaVerificacao": "19/10/2022",
   "DataValidade": "18/10/2023",
   "Faixas": [
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218272",
-    "NumeroSerie": "3074",
-    "Sentido": "CENTRO / BAIRRO",
-    "VelocidadeNominal": "0"
-   },
    {
     "NumeroFaixa": "3",
     "NumeroInmetro": "14218272",
@@ -1442,24 +1365,49 @@
     "NumeroSerie": "3074",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218272",
+    "NumeroSerie": "3074",
+    "Sentido": "CENTRO / BAIRRO",
+    "VelocidadeNominal": "0"
    }
   ],
   "Historico": [
-   {
-    "Ano": "2019",
-    "DataLaudo": "20/05/2019",
-    "DataValidade": "19/05/2020",
-    "NumeroCertificado": "15764885",
-    "NumeroEnsaio": "1314",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
    {
     "Ano": "2021",
     "DataLaudo": "27/10/2021",
     "DataValidade": "26/10/2022",
     "NumeroCertificado": "16001991",
     "NumeroEnsaio": "2338",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2022",
+    "DataLaudo": "19/10/2022",
+    "DataValidade": "18/10/2023",
+    "NumeroCertificado": "16073486",
+    "NumeroEnsaio": "3034",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2020",
+    "DataLaudo": "22/11/2020",
+    "DataValidade": "21/11/2021",
+    "NumeroCertificado": "15910493",
+    "NumeroEnsaio": "6805",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
+   },
+   {
+    "Ano": "2019",
+    "DataLaudo": "20/05/2019",
+    "DataValidade": "19/05/2020",
+    "NumeroCertificado": "15764885",
+    "NumeroEnsaio": "1314",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
    },
@@ -1473,15 +1421,6 @@
     "TipoServico": "Inicial"
    },
    {
-    "Ano": "2022",
-    "DataLaudo": "19/10/2022",
-    "DataValidade": "18/10/2023",
-    "NumeroCertificado": "16073486",
-    "NumeroEnsaio": "3034",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2017",
     "DataLaudo": "19/06/2017",
     "DataValidade": "18/06/2018",
@@ -1489,15 +1428,6 @@
     "NumeroEnsaio": "2214",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2020",
-    "DataLaudo": "22/11/2020",
-    "DataValidade": "21/11/2021",
-    "NumeroCertificado": "15910493",
-    "NumeroEnsaio": "6805",
-    "Resultado": "Aprovado",
-    "TipoServico": "Após Reparo"
    },
    {
     "Ano": "2018",
@@ -1527,14 +1457,14 @@
   "DataValidade": "05/08/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15523126",
     "NumeroSerie": "1081",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "70"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15523126",
     "NumeroSerie": "1081",
     "Sentido": "BAIRRO/CENTRO",
@@ -1586,6 +1516,13 @@
   "DataValidade": "29/11/2023",
   "Faixas": [
    {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218273",
+    "NumeroSerie": "2290",
+    "Sentido": "BAIRRO / CENTRO",
+    "VelocidadeNominal": "0"
+   },
+   {
     "NumeroFaixa": "2",
     "NumeroInmetro": "11718855",
     "NumeroSerie": "2290",
@@ -1595,13 +1532,6 @@
    {
     "NumeroFaixa": "3",
     "NumeroInmetro": "11718856",
-    "NumeroSerie": "2290",
-    "Sentido": "BAIRRO / CENTRO",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218273",
     "NumeroSerie": "2290",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -1634,6 +1564,24 @@
     "NumeroEnsaio": "307",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "11/02/2016",
+    "DataValidade": "10/02/2017",
+    "NumeroCertificado": "15387034",
+    "NumeroEnsaio": "706",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "12/02/2015",
+    "DataValidade": "11/02/2016",
+    "NumeroCertificado": "15260441",
+    "NumeroEnsaio": "560",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    },
    {
     "Ano": "2017",
@@ -1679,24 +1627,6 @@
     "NumeroEnsaio": "10",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "11/02/2016",
-    "DataValidade": "10/02/2017",
-    "NumeroCertificado": "15387034",
-    "NumeroEnsaio": "706",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "12/02/2015",
-    "DataValidade": "11/02/2016",
-    "NumeroCertificado": "15260441",
-    "NumeroEnsaio": "560",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. DOM AGUIRRE, PRÓX. A RUA COM. HÉLIO MONZONI",
@@ -1708,15 +1638,15 @@
   "DataValidade": "10/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218267",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11708608",
     "NumeroSerie": "2316",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11708608",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218267",
     "NumeroSerie": "2316",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -1749,24 +1679,6 @@
     "NumeroEnsaio": "133",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "20/01/2016",
-    "DataValidade": "19/01/2017",
-    "NumeroCertificado": "15360962",
-    "NumeroEnsaio": "299",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "28/01/2015",
-    "DataValidade": "27/01/2016",
-    "NumeroCertificado": "15258621",
-    "NumeroEnsaio": "354",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    },
    {
     "Ano": "2017",
@@ -1821,6 +1733,24 @@
     "NumeroEnsaio": "5648",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "20/01/2016",
+    "DataValidade": "19/01/2017",
+    "NumeroCertificado": "15360962",
+    "NumeroEnsaio": "299",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "28/01/2015",
+    "DataValidade": "27/01/2016",
+    "NumeroCertificado": "15258621",
+    "NumeroEnsaio": "354",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. DR.  ARMANDO PANNUNZIO, Nº 1893",
@@ -1832,14 +1762,14 @@
   "DataValidade": "09/09/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15661031",
     "NumeroSerie": "1194",
     "Sentido": "BAIRRO - CENTRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15661031",
     "NumeroSerie": "1194",
     "Sentido": "BAIRRO - CENTRO",
@@ -2295,15 +2225,15 @@
   "DataValidade": "24/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218264",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11938056",
     "NumeroSerie": "2604",
     "Sentido": null,
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11938056",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218264",
     "NumeroSerie": "2604",
     "Sentido": null,
     "VelocidadeNominal": "0"
@@ -2327,24 +2257,6 @@
     "NumeroEnsaio": "2527",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "20/07/2016",
-    "DataValidade": "19/07/2017",
-    "NumeroCertificado": "15432868",
-    "NumeroEnsaio": "3996",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "15/09/2015",
-    "DataValidade": "14/09/2016",
-    "NumeroCertificado": "15290433",
-    "NumeroEnsaio": "4435",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    },
    {
     "Ano": "2022",
@@ -2390,6 +2302,24 @@
     "NumeroEnsaio": "5327",
     "Resultado": "Aprovado",
     "TipoServico": "Após Reparo"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "20/07/2016",
+    "DataValidade": "19/07/2017",
+    "NumeroCertificado": "15432868",
+    "NumeroEnsaio": "3996",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "15/09/2015",
+    "DataValidade": "14/09/2016",
+    "NumeroCertificado": "15290433",
+    "NumeroEnsaio": "4435",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. DR. ULYSSES GUIMARÃES, Nº 574",
@@ -2401,14 +2331,14 @@
   "DataValidade": "13/07/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15661778",
     "NumeroSerie": "1141",
     "Sentido": "CENTRO - BAIRRO",
     "VelocidadeNominal": "50"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15661778",
     "NumeroSerie": "1141",
     "Sentido": "CENTRO - BAIRRO",
@@ -2575,15 +2505,15 @@
   "DataValidade": "05/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11938052",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218239",
     "NumeroSerie": "2606",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218239",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11938052",
     "NumeroSerie": "2606",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
@@ -2607,6 +2537,24 @@
     "NumeroEnsaio": "2218",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "20/07/2016",
+    "DataValidade": "19/07/2017",
+    "NumeroCertificado": "15432871",
+    "NumeroEnsaio": "4000",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "15/09/2015",
+    "DataValidade": "14/09/2016",
+    "NumeroCertificado": "15290435",
+    "NumeroEnsaio": "4433",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    },
    {
     "Ano": "2017",
@@ -2634,24 +2582,6 @@
     "NumeroEnsaio": "1178",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "20/07/2016",
-    "DataValidade": "19/07/2017",
-    "NumeroCertificado": "15432871",
-    "NumeroEnsaio": "4000",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "15/09/2015",
-    "DataValidade": "14/09/2016",
-    "NumeroCertificado": "15290435",
-    "NumeroEnsaio": "4433",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. EDWARD FRUFRU MARCIANO DA SILVA, Nº 1278",
@@ -2663,14 +2593,14 @@
   "DataValidade": "02/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "4",
+    "NumeroFaixa": "3",
     "NumeroInmetro": "14218802",
     "NumeroSerie": "2294",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "3",
+    "NumeroFaixa": "4",
     "NumeroInmetro": "14218802",
     "NumeroSerie": "2294",
     "Sentido": "BAIRRO / CENTRO",
@@ -2801,20 +2731,6 @@
   "DataValidade": "10/05/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15613909",
-    "NumeroSerie": "1136",
-    "Sentido": "CENTRO - BAIRRO",
-    "VelocidadeNominal": "60"
-   },
-   {
-    "NumeroFaixa": "4",
-    "NumeroInmetro": "15613909",
-    "NumeroSerie": "1136",
-    "Sentido": "BAIRRO - CENTRO",
-    "VelocidadeNominal": "60"
-   },
-   {
     "NumeroFaixa": "3",
     "NumeroInmetro": "15613909",
     "NumeroSerie": "1136",
@@ -2826,6 +2742,20 @@
     "NumeroInmetro": "15613909",
     "NumeroSerie": "1136",
     "Sentido": "CENTRO - BAIRRO",
+    "VelocidadeNominal": "60"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15613909",
+    "NumeroSerie": "1136",
+    "Sentido": "CENTRO - BAIRRO",
+    "VelocidadeNominal": "60"
+   },
+   {
+    "NumeroFaixa": "4",
+    "NumeroInmetro": "15613909",
+    "NumeroSerie": "1136",
+    "Sentido": "BAIRRO - CENTRO",
     "VelocidadeNominal": "60"
    }
   ],
@@ -2876,14 +2806,14 @@
   "DataValidade": "04/01/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15661817",
     "NumeroSerie": "1146",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15661817",
     "NumeroSerie": "1146",
     "Sentido": "BAIRRO/CENTRO",
@@ -3077,14 +3007,14 @@
   "DataValidade": "24/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "14218236",
     "NumeroSerie": "3117",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "14218236",
     "NumeroSerie": "3117",
     "Sentido": "CENTRO / BAIRRO",
@@ -3251,15 +3181,15 @@
   "DataValidade": "04/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "12438538",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218764",
     "NumeroSerie": "3075",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218764",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "12438538",
     "NumeroSerie": "3075",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
@@ -3303,6 +3233,15 @@
     "TipoServico": "Periódica"
    },
    {
+    "Ano": "2016",
+    "DataLaudo": "10/06/2016",
+    "DataValidade": "09/06/2017",
+    "NumeroCertificado": "15424944",
+    "NumeroEnsaio": "3110",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
     "Ano": "2017",
     "DataLaudo": "02/06/2017",
     "DataValidade": "01/06/2018",
@@ -3337,15 +3276,6 @@
     "NumeroEnsaio": "1139",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "10/06/2016",
-    "DataValidade": "09/06/2017",
-    "NumeroCertificado": "15424944",
-    "NumeroEnsaio": "3110",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. ITAVUVU, Nº 5830",
@@ -3357,15 +3287,15 @@
   "DataValidade": "07/02/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218765",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11938050",
     "NumeroSerie": "2607",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11938050",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218765",
     "NumeroSerie": "2607",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -3398,24 +3328,6 @@
     "NumeroEnsaio": "2412",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "20/07/2016",
-    "DataValidade": "19/07/2017",
-    "NumeroCertificado": "15432869",
-    "NumeroEnsaio": "4004",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "14/09/2015",
-    "DataValidade": "13/09/2016",
-    "NumeroCertificado": "15288444",
-    "NumeroEnsaio": "4383",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    },
    {
     "Ano": "2022",
@@ -3479,6 +3391,24 @@
     "NumeroEnsaio": "5222",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "20/07/2016",
+    "DataValidade": "19/07/2017",
+    "NumeroCertificado": "15432869",
+    "NumeroEnsaio": "4004",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "14/09/2015",
+    "DataValidade": "13/09/2016",
+    "NumeroCertificado": "15288444",
+    "NumeroEnsaio": "4383",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. ITAVUVU, PRÓX. À RUA HÉLIO DEL CISTIA",
@@ -3490,14 +3420,14 @@
   "DataValidade": "04/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "14218254",
     "NumeroSerie": "3156",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "14218254",
     "NumeroSerie": "3156",
     "Sentido": "BAIRRO / CENTRO",
@@ -3759,112 +3689,6 @@
   "UltimoResultado": "Aprovado"
  },
  {
-  "DataUltimaVerificacao": "26/10/2021",
-  "DataValidade": "25/10/2022",
-  "Faixas": [
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "12283800",
-    "NumeroSerie": "2338",
-    "Sentido": " BAIRRO / CENTRO",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218263",
-    "NumeroSerie": "2338",
-    "Sentido": " BAIRRO / CENTRO",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2019",
-    "DataLaudo": "18/07/2019",
-    "DataValidade": "17/07/2020",
-    "NumeroCertificado": "15782391",
-    "NumeroEnsaio": "1993",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2020",
-    "DataLaudo": "05/05/2020",
-    "DataValidade": "04/05/2021",
-    "NumeroCertificado": "15883191",
-    "NumeroEnsaio": "4687",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2021",
-    "DataLaudo": "26/10/2021",
-    "DataValidade": "25/10/2022",
-    "NumeroCertificado": "16001714",
-    "NumeroEnsaio": "2327",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2019",
-    "DataLaudo": "12/03/2019",
-    "DataValidade": "11/03/2020",
-    "NumeroCertificado": "15749768",
-    "NumeroEnsaio": "600",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2020",
-    "DataLaudo": "10/11/2020",
-    "DataValidade": "09/11/2021",
-    "NumeroCertificado": "15908733",
-    "NumeroEnsaio": "6727",
-    "Resultado": "Aprovado",
-    "TipoServico": "Após Reparo"
-   },
-   {
-    "Ano": "2018",
-    "DataLaudo": "03/12/2018",
-    "DataValidade": "02/12/2019",
-    "NumeroCertificado": "15732629",
-    "NumeroEnsaio": "3236",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "05/02/2016",
-    "DataValidade": "04/02/2017",
-    "NumeroCertificado": "15386592",
-    "NumeroEnsaio": "652",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "13/02/2015",
-    "DataValidade": "12/02/2016",
-    "NumeroCertificado": "15260464",
-    "NumeroEnsaio": "567",
-    "Resultado": "Aprovado",
-    "TipoServico": "Após Reparo"
-   },
-   {
-    "Ano": "2013",
-    "DataLaudo": "01/11/2013",
-    "DataValidade": "31/10/2014",
-    "NumeroCertificado": "15089523",
-    "NumeroEnsaio": "3512",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   }
-  ],
-  "LocalVerificacao": "AV. JOSÉ JOAQUIM DE LACERDA, OPOSTO AO Nº 422",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
   "DataUltimaVerificacao": "12/12/2025",
   "DataValidade": "",
   "Faixas": [
@@ -3912,14 +3736,14 @@
   "DataValidade": "16/12/2026",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15613784",
     "NumeroSerie": "0965",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "50"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15613784",
     "NumeroSerie": "0965",
     "Sentido": "BAIRRO/CENTRO",
@@ -4478,15 +4302,22 @@
   "DataValidade": "18/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218805",
+    "NumeroFaixa": "4",
+    "NumeroInmetro": "11718865",
     "NumeroSerie": "2334",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "4",
-    "NumeroInmetro": "11718865",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11718863",
+    "NumeroSerie": "2334",
+    "Sentido": "CENTRO / BAIRRO",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218805",
     "NumeroSerie": "2334",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -4496,13 +4327,6 @@
     "NumeroInmetro": "11718864",
     "NumeroSerie": "2334",
     "Sentido": " BAIRRO / CENTRO",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11718863",
-    "NumeroSerie": "2334",
-    "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    }
   ],
@@ -4526,20 +4350,38 @@
     "TipoServico": "Periódica"
    },
    {
-    "Ano": "2021",
-    "DataLaudo": "20/10/2021",
-    "DataValidade": "19/10/2022",
-    "NumeroCertificado": "16001357",
-    "NumeroEnsaio": "2268",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2017",
     "DataLaudo": "06/02/2017",
     "DataValidade": "05/02/2018",
     "NumeroCertificado": "15462282",
     "NumeroEnsaio": "491",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2019",
+    "DataLaudo": "18/03/2019",
+    "DataValidade": "17/03/2020",
+    "NumeroCertificado": "15751074",
+    "NumeroEnsaio": "684",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2018",
+    "DataLaudo": "08/05/2018",
+    "DataValidade": "07/05/2019",
+    "NumeroCertificado": "15630838",
+    "NumeroEnsaio": "1135",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
+   },
+   {
+    "Ano": "2021",
+    "DataLaudo": "20/10/2021",
+    "DataValidade": "19/10/2022",
+    "NumeroCertificado": "16001357",
+    "NumeroEnsaio": "2268",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
    },
@@ -4571,29 +4413,11 @@
     "TipoServico": "Periódica"
    },
    {
-    "Ano": "2019",
-    "DataLaudo": "18/03/2019",
-    "DataValidade": "17/03/2020",
-    "NumeroCertificado": "15751074",
-    "NumeroEnsaio": "684",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2020",
     "DataLaudo": "18/11/2020",
     "DataValidade": "17/11/2021",
     "NumeroCertificado": "15910513",
     "NumeroEnsaio": "6817",
-    "Resultado": "Aprovado",
-    "TipoServico": "Após Reparo"
-   },
-   {
-    "Ano": "2018",
-    "DataLaudo": "08/05/2018",
-    "DataValidade": "07/05/2019",
-    "NumeroCertificado": "15630838",
-    "NumeroEnsaio": "1135",
     "Resultado": "Aprovado",
     "TipoServico": "Após Reparo"
    }
@@ -4659,15 +4483,15 @@
   "DataValidade": "10/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218266",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11718867",
     "NumeroSerie": "2328",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11718867",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218266",
     "NumeroSerie": "2328",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
@@ -4682,24 +4506,6 @@
     "NumeroEnsaio": "2309",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "01/09/2016",
-    "DataValidade": "31/08/2017",
-    "NumeroCertificado": "15439297",
-    "NumeroEnsaio": "5149",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "13/02/2015",
-    "DataValidade": "12/02/2016",
-    "NumeroCertificado": "15260462",
-    "NumeroEnsaio": "572",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    },
    {
     "Ano": "2022",
@@ -4736,6 +4542,24 @@
     "NumeroEnsaio": "5649",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "01/09/2016",
+    "DataValidade": "31/08/2017",
+    "NumeroCertificado": "15439297",
+    "NumeroEnsaio": "5149",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "13/02/2015",
+    "DataValidade": "12/02/2016",
+    "NumeroCertificado": "15260462",
+    "NumeroEnsaio": "572",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. SANTA CRUZ , N° 290",
@@ -4747,14 +4571,14 @@
   "DataValidade": "19/08/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15661812",
     "NumeroSerie": "1188",
     "Sentido": "BAIRRO - CENTRO",
     "VelocidadeNominal": "50"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15661812",
     "NumeroSerie": "1188",
     "Sentido": "BAIRRO - CENTRO",
@@ -4799,14 +4623,14 @@
   "DataValidade": "09/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "14218238",
     "NumeroSerie": "3106",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "14218238",
     "NumeroSerie": "3106",
     "Sentido": "BAIRRO / CENTRO",
@@ -4878,14 +4702,14 @@
   "DataValidade": "04/02/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15964469",
     "NumeroSerie": "1189",
     "Sentido": "BAIRRO - CENTRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15964469",
     "NumeroSerie": "1189",
     "Sentido": "BAIRRO - CENTRO",
@@ -5027,7 +4851,7 @@
   "DataValidade": "07/06/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "3",
     "NumeroInmetro": "15486420",
     "NumeroSerie": "1134",
     "Sentido": "CENTRO/BAIRRO",
@@ -5041,7 +4865,7 @@
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "3",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15486420",
     "NumeroSerie": "1134",
     "Sentido": "CENTRO/BAIRRO",
@@ -5078,6 +4902,67 @@
    }
   ],
   "LocalVerificacao": "AV. TADAO YOSHIDA (CB), PRÓX PONTE ENG. JOSÉ N. C. DO VAL",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "20/10/2026",
+  "DataValidade": "19/10/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15455736",
+    "NumeroSerie": "0963",
+    "Sentido": "CENTRO/BAIRRO",
+    "VelocidadeNominal": "60"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15455736",
+    "NumeroSerie": "0963",
+    "Sentido": "CENTRO/BAIRRO",
+    "VelocidadeNominal": "60"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2024",
+    "DataLaudo": "03/05/2024",
+    "DataValidade": "02/05/2025",
+    "NumeroCertificado": "16227972",
+    "NumeroEnsaio": "1436",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2025",
+    "DataLaudo": "22/04/2025",
+    "DataValidade": "21/04/2026",
+    "NumeroCertificado": "16311373",
+    "NumeroEnsaio": "1333",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "08/04/2026",
+    "DataValidade": "07/04/2027",
+    "NumeroCertificado": "16381703",
+    "NumeroEnsaio": "1312",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "20/10/2026",
+    "DataValidade": "19/10/2027",
+    "NumeroCertificado": "16455473",
+    "NumeroEnsaio": "4908",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
+   }
+  ],
+  "LocalVerificacao": "AV. VICTOR ANDREW, OPOSTO AO N° 2550",
   "TipoMedidor": "Fixo",
   "UltimoResultado": "Aprovado"
  },
@@ -5183,15 +5068,15 @@
   "DataValidade": "08/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11718333",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218801",
     "NumeroSerie": "2330",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218801",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11718333",
     "NumeroSerie": "2330",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -5233,6 +5118,24 @@
     "NumeroEnsaio": "126",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "18/01/2016",
+    "DataValidade": "17/01/2017",
+    "NumeroCertificado": "15360351",
+    "NumeroEnsaio": "212",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "21/01/2015",
+    "DataValidade": "20/01/2016",
+    "NumeroCertificado": "15257648",
+    "NumeroEnsaio": "134",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    },
    {
     "Ano": "2017",
@@ -5278,24 +5181,6 @@
     "NumeroEnsaio": "3251",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "18/01/2016",
-    "DataValidade": "17/01/2017",
-    "NumeroCertificado": "15360351",
-    "NumeroEnsaio": "212",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "21/01/2015",
-    "DataValidade": "20/01/2016",
-    "NumeroCertificado": "15257648",
-    "NumeroEnsaio": "134",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "AV. VICTOR ANDREW, OPOSTO AO Nº 3861",
@@ -5431,14 +5316,14 @@
   "DataValidade": "09/09/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15613910",
     "NumeroSerie": "1148",
     "Sentido": "CENTRO/BAIRRO",
     "VelocidadeNominal": "60"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15613910",
     "NumeroSerie": "1148",
     "Sentido": "CENTRO/BAIRRO",
@@ -5488,70 +5373,18 @@
   "UltimoResultado": "Aprovado"
  },
  {
-  "DataUltimaVerificacao": "08/04/2026",
-  "DataValidade": "07/04/2027",
-  "Faixas": [
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15455736",
-    "NumeroSerie": "0963",
-    "Sentido": "CENTRO/BAIRRO",
-    "VelocidadeNominal": "60"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15455736",
-    "NumeroSerie": "0963",
-    "Sentido": "CENTRO/BAIRRO",
-    "VelocidadeNominal": "60"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2024",
-    "DataLaudo": "03/05/2024",
-    "DataValidade": "02/05/2025",
-    "NumeroCertificado": "16227972",
-    "NumeroEnsaio": "1436",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2025",
-    "DataLaudo": "22/04/2025",
-    "DataValidade": "21/04/2026",
-    "NumeroCertificado": "16311373",
-    "NumeroEnsaio": "1333",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2026",
-    "DataLaudo": "08/04/2026",
-    "DataValidade": "07/04/2027",
-    "NumeroCertificado": "16381703",
-    "NumeroEnsaio": "1312",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   }
-  ],
-  "LocalVerificacao": "AV. VICTOR ANDREWS, OPOSTO AO N° 2550",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
   "DataUltimaVerificacao": "04/02/2026",
   "DataValidade": "03/02/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15613911",
     "NumeroSerie": "1147",
     "Sentido": "BAIRRO - CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15613911",
     "NumeroSerie": "1147",
     "Sentido": "BAIRRO - CENTRO",
@@ -5592,8 +5425,8 @@
   "UltimoResultado": "Aprovado"
  },
  {
-  "DataUltimaVerificacao": "10/06/2026",
-  "DataValidade": "",
+  "DataUltimaVerificacao": "20/10/2026",
+  "DataValidade": "19/10/2027",
   "Faixas": [
    {
     "NumeroFaixa": "1",
@@ -5637,25 +5470,34 @@
     "NumeroEnsaio": "2401",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "20/10/2026",
+    "DataValidade": "19/10/2027",
+    "NumeroCertificado": "16455475",
+    "NumeroEnsaio": "4909",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
    }
   ],
   "LocalVerificacao": "AV. WASHINGTON LUIZ, N° 270",
   "TipoMedidor": "Fixo",
-  "UltimoResultado": "Reparado"
+  "UltimoResultado": "Aprovado"
  },
  {
   "DataUltimaVerificacao": "10/10/2022",
   "DataValidade": "09/10/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "14218276",
     "NumeroSerie": "2309",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "14218276",
     "NumeroSerie": "2309",
     "Sentido": "CENTRO / BAIRRO",
@@ -5664,20 +5506,38 @@
   ],
   "Historico": [
    {
-    "Ano": "2018",
-    "DataLaudo": "29/01/2018",
-    "DataValidade": "28/01/2019",
-    "NumeroCertificado": "15608544",
-    "NumeroEnsaio": "169",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2021",
     "DataLaudo": "21/10/2021",
     "DataValidade": "20/10/2022",
     "NumeroCertificado": "16001464",
     "NumeroEnsaio": "2305",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2022",
+    "DataLaudo": "10/10/2022",
+    "DataValidade": "09/10/2023",
+    "NumeroCertificado": "16072547",
+    "NumeroEnsaio": "2938",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2020",
+    "DataLaudo": "13/12/2020",
+    "DataValidade": "12/12/2021",
+    "NumeroCertificado": "15917492",
+    "NumeroEnsaio": "7027",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2018",
+    "DataLaudo": "29/01/2018",
+    "DataValidade": "28/01/2019",
+    "NumeroCertificado": "15608544",
+    "NumeroEnsaio": "169",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
    },
@@ -5718,24 +5578,6 @@
     "TipoServico": "Periódica"
    },
    {
-    "Ano": "2022",
-    "DataLaudo": "10/10/2022",
-    "DataValidade": "09/10/2023",
-    "NumeroCertificado": "16072547",
-    "NumeroEnsaio": "2938",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2020",
-    "DataLaudo": "13/12/2020",
-    "DataValidade": "12/12/2021",
-    "NumeroCertificado": "15917492",
-    "NumeroEnsaio": "7027",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2019",
     "DataLaudo": "14/01/2019",
     "DataValidade": "13/01/2020",
@@ -5761,18 +5603,18 @@
     "VelocidadeNominal": "70"
    },
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15486368",
-    "NumeroSerie": "1043",
-    "Sentido": "BAIRRO/CENTRO",
-    "VelocidadeNominal": "70"
-   },
-   {
     "NumeroFaixa": "3",
     "NumeroInmetro": "15486368",
     "NumeroSerie": "1043",
     "Sentido": "BAIRRO/CENTRO",
     "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15486368",
+    "NumeroSerie": "1043",
+    "Sentido": "BAIRRO/CENTRO",
+    "VelocidadeNominal": "70"
    }
   ],
   "Historico": [
@@ -5805,6 +5647,76 @@
    }
   ],
   "LocalVerificacao": "AVENIDA DOM AGUIRRE, N° 3303",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "16/09/2026",
+  "DataValidade": "15/09/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15661818",
+    "NumeroSerie": "1138",
+    "Sentido": "CENTRO - BAIRRO",
+    "VelocidadeNominal": "60"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15661818",
+    "NumeroSerie": "1138",
+    "Sentido": "CENTRO - BAIRRO",
+    "VelocidadeNominal": "60"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2026",
+    "DataLaudo": "16/09/2026",
+    "DataValidade": "15/09/2027",
+    "NumeroCertificado": "16450212",
+    "NumeroEnsaio": "4280",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "05/01/2026",
+    "DataValidade": "04/01/2027",
+    "NumeroCertificado": "16360273",
+    "NumeroEnsaio": "1",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2025",
+    "DataLaudo": "21/01/2025",
+    "DataValidade": "20/01/2026",
+    "NumeroCertificado": "16294820",
+    "NumeroEnsaio": "163",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2024",
+    "DataLaudo": "10/01/2024",
+    "DataValidade": "09/01/2025",
+    "NumeroCertificado": "16203650",
+    "NumeroEnsaio": "26",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2024",
+    "DataLaudo": "16/02/2024",
+    "DataValidade": "15/02/2025",
+    "NumeroCertificado": "16208932",
+    "NumeroEnsaio": "353",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
+   }
+  ],
+  "LocalVerificacao": "Av. Carlos Reinaldo Mendes, oposto ao nº 2235",
   "TipoMedidor": "Fixo",
   "UltimoResultado": "Aprovado"
  },
@@ -6149,15 +6061,15 @@
   "DataValidade": "08/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218252",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "12283755",
     "NumeroSerie": "2298",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "12283755",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218252",
     "NumeroSerie": "2298",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -6172,24 +6084,6 @@
     "NumeroEnsaio": "383",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "28/01/2016",
-    "DataValidade": "27/01/2017",
-    "NumeroCertificado": "15363008",
-    "NumeroEnsaio": "462",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "15/01/2015",
-    "DataValidade": "14/01/2016",
-    "NumeroCertificado": "15257180",
-    "NumeroEnsaio": "27",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    },
    {
     "Ano": "2017",
@@ -6253,6 +6147,24 @@
     "NumeroEnsaio": "1352",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "28/01/2016",
+    "DataValidade": "27/01/2017",
+    "NumeroCertificado": "15363008",
+    "NumeroEnsaio": "462",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "15/01/2015",
+    "DataValidade": "14/01/2016",
+    "NumeroCertificado": "15257180",
+    "NumeroEnsaio": "27",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "Av. Fernando Stecca, próximo ao nº 1555",
@@ -6264,6 +6176,13 @@
   "DataValidade": "29/11/2023",
   "Faixas": [
    {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218255",
+    "NumeroSerie": "2311",
+    "Sentido": "CENTRO / BAIRRO",
+    "VelocidadeNominal": "0"
+   },
+   {
     "NumeroFaixa": "2",
     "NumeroInmetro": "11718265",
     "NumeroSerie": "2311",
@@ -6272,13 +6191,6 @@
    },
    {
     "NumeroFaixa": "3",
-    "NumeroInmetro": "14218255",
-    "NumeroSerie": "2311",
-    "Sentido": "CENTRO / BAIRRO",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
     "NumeroInmetro": "14218255",
     "NumeroSerie": "2311",
     "Sentido": "CENTRO / BAIRRO",
@@ -6312,6 +6224,24 @@
     "NumeroEnsaio": "2805",
     "Resultado": "Aprovado",
     "TipoServico": "Após Reparo"
+   },
+   {
+    "Ano": "2016",
+    "DataLaudo": "18/01/2016",
+    "DataValidade": "17/01/2017",
+    "NumeroCertificado": "15360348",
+    "NumeroEnsaio": "209",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "14/01/2015",
+    "DataValidade": "13/01/2016",
+    "NumeroCertificado": "15256697",
+    "NumeroEnsaio": "15863",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
    },
    {
     "Ano": "2022",
@@ -6366,24 +6296,6 @@
     "NumeroEnsaio": "5324",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "18/01/2016",
-    "DataValidade": "17/01/2017",
-    "NumeroCertificado": "15360348",
-    "NumeroEnsaio": "209",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "14/01/2015",
-    "DataValidade": "13/01/2016",
-    "NumeroCertificado": "15256697",
-    "NumeroEnsaio": "15863",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "Av. Tadao Yoshida, próx. Ponte Eng. José N. C. do Val",
@@ -6517,17 +6429,17 @@
   "DataValidade": "12/02/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "1742416",
-    "NumeroSerie": "FSCII0962",
-    "Sentido": "DIREITA - OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
     "NumeroFaixa": "1",
     "NumeroInmetro": "14093484",
     "NumeroSerie": "FSCII0962",
     "Sentido": "ESQUERDA OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "1742416",
+    "NumeroSerie": "FSCII0962",
+    "Sentido": "DIREITA - OESTE",
     "VelocidadeNominal": "0"
    }
   ],
@@ -6556,42 +6468,6 @@
     "DataValidade": "24/11/2017",
     "NumeroCertificado": "15450793",
     "NumeroEnsaio": "6900",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2017",
-    "DataLaudo": "21/11/2017",
-    "DataValidade": "20/11/2018",
-    "NumeroCertificado": "15600537",
-    "NumeroEnsaio": "3857",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2020",
-    "DataLaudo": "26/10/2020",
-    "DataValidade": "25/10/2021",
-    "NumeroCertificado": "15906737",
-    "NumeroEnsaio": "6562",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2019",
-    "DataLaudo": "30/10/2019",
-    "DataValidade": "29/10/2020",
-    "NumeroCertificado": "15798908",
-    "NumeroEnsaio": "3017",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2022",
-    "DataLaudo": "22/06/2022",
-    "DataValidade": "21/06/2023",
-    "NumeroCertificado": "16057208",
-    "NumeroEnsaio": "1691",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
    },
@@ -6630,309 +6506,45 @@
     "NumeroEnsaio": "3905",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2017",
+    "DataLaudo": "21/11/2017",
+    "DataValidade": "20/11/2018",
+    "NumeroCertificado": "15600537",
+    "NumeroEnsaio": "3857",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2020",
+    "DataLaudo": "26/10/2020",
+    "DataValidade": "25/10/2021",
+    "NumeroCertificado": "15906737",
+    "NumeroEnsaio": "6562",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2019",
+    "DataLaudo": "30/10/2019",
+    "DataValidade": "29/10/2020",
+    "NumeroCertificado": "15798908",
+    "NumeroEnsaio": "3017",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2022",
+    "DataLaudo": "22/06/2022",
+    "DataValidade": "21/06/2023",
+    "NumeroCertificado": "16057208",
+    "NumeroEnsaio": "1691",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
    }
   ],
   "LocalVerificacao": "RODOVIA SP-270 KM 084+900M",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "26/09/2025",
-  "DataValidade": "25/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15726351",
-    "NumeroSerie": "0425000417",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15726351",
-    "NumeroSerie": "0425000417",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "3",
-    "NumeroInmetro": "15726351",
-    "NumeroSerie": "0425000417",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "26/09/2025",
-    "DataValidade": "25/09/2026",
-    "NumeroCertificado": "16338488",
-    "NumeroEnsaio": "3462",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SP-270 KM 094 + 017M (EXPRESSA)",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "27/09/2025",
-  "DataValidade": "26/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15924204",
-    "NumeroSerie": "0425000415",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15924204",
-    "NumeroSerie": "0425000415",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "3",
-    "NumeroInmetro": "15924204",
-    "NumeroSerie": "0425000415",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "27/09/2025",
-    "DataValidade": "26/09/2026",
-    "NumeroCertificado": "16338493",
-    "NumeroEnsaio": "3469",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SP-270 KM 094 + 097M (EXPRESSA)",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "26/09/2025",
-  "DataValidade": "25/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "3",
-    "NumeroInmetro": "15726354",
-    "NumeroSerie": "0425000421",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15726354",
-    "NumeroSerie": "0425000421",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15726354",
-    "NumeroSerie": "0425000421",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "26/09/2025",
-    "DataValidade": "25/09/2026",
-    "NumeroCertificado": "16338491",
-    "NumeroEnsaio": "3464",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SP-270 KM 101 + 370M (EXPRESSA)",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "27/09/2025",
-  "DataValidade": "26/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "3",
-    "NumeroInmetro": "15924203",
-    "NumeroSerie": "0425000419",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15924203",
-    "NumeroSerie": "0425000419",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15924203",
-    "NumeroSerie": "0425000419",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "27/09/2025",
-    "DataValidade": "26/09/2026",
-    "NumeroCertificado": "16338495",
-    "NumeroEnsaio": "3468",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SP-270 KM 101 + 460M",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "26/09/2025",
-  "DataValidade": "25/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15726352",
-    "NumeroSerie": "0425000418",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15726352",
-    "NumeroSerie": "0425000418",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "26/09/2025",
-    "DataValidade": "25/09/2026",
-    "NumeroCertificado": "16338490",
-    "NumeroEnsaio": "3463",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SPM-270 KM 094 + 017M (MARGINAL)",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "27/09/2025",
-  "DataValidade": "26/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15924205",
-    "NumeroSerie": "0425000416",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15924205",
-    "NumeroSerie": "0425000416",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "27/09/2025",
-    "DataValidade": "26/09/2026",
-    "NumeroCertificado": "16338494",
-    "NumeroEnsaio": "3470",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SPM-270 KM 094 + 097M (MARGINAL)",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "26/09/2025",
-  "DataValidade": "25/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15726353",
-    "NumeroSerie": "0425000422",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15726353",
-    "NumeroSerie": "0425000422",
-    "Sentido": "OESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "26/09/2025",
-    "DataValidade": "25/09/2026",
-    "NumeroCertificado": "16338492",
-    "NumeroEnsaio": "3465",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SPM-270 KM 101 + 370M (MARGINAL)",
-  "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
- },
- {
-  "DataUltimaVerificacao": "27/09/2025",
-  "DataValidade": "26/09/2026",
-  "Faixas": [
-   {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "15924206",
-    "NumeroSerie": "0425000420",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   },
-   {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "15924206",
-    "NumeroSerie": "0425000420",
-    "Sentido": "LESTE",
-    "VelocidadeNominal": "0"
-   }
-  ],
-  "Historico": [
-   {
-    "Ano": "2025",
-    "DataLaudo": "27/09/2025",
-    "DataValidade": "26/09/2026",
-    "NumeroCertificado": "16338496",
-    "NumeroEnsaio": "3467",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
-   }
-  ],
-  "LocalVerificacao": "RODOVIA SPM-270 KM 101 + 460M (MARGINAL)",
   "TipoMedidor": "Fixo",
   "UltimoResultado": "Aprovado"
  },
@@ -6941,14 +6553,14 @@
   "DataValidade": "05/08/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15523215",
     "NumeroSerie": "1142",
     "Sentido": "CENTRO/BAIRRO",
     "VelocidadeNominal": "50"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15523215",
     "NumeroSerie": "1142",
     "Sentido": "CENTRO/BAIRRO",
@@ -7302,14 +6914,14 @@
   "DataValidade": "07/06/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15412796",
     "NumeroSerie": "1044",
     "Sentido": "BAIRRO-CENTRO",
     "VelocidadeNominal": "50"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15412796",
     "NumeroSerie": "1044",
     "Sentido": "BAIRRO-CENTRO",
@@ -7600,14 +7212,14 @@
   "DataValidade": "28/11/2023",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "14218260",
     "NumeroSerie": "2292",
     "Sentido": "CENTRO / BAIRRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "14218260",
     "NumeroSerie": "2292",
     "Sentido": "CENTRO / BAIRRO",
@@ -7747,8 +7359,8 @@
   "UltimoResultado": "Aprovado"
  },
  {
-  "DataUltimaVerificacao": "08/04/2026",
-  "DataValidade": "07/04/2027",
+  "DataUltimaVerificacao": "20/10/2026",
+  "DataValidade": "19/10/2027",
   "Faixas": [
    {
     "NumeroFaixa": "1",
@@ -7785,6 +7397,15 @@
     "NumeroEnsaio": "1314",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "20/10/2026",
+    "DataValidade": "19/10/2027",
+    "NumeroCertificado": "16455474",
+    "NumeroEnsaio": "4910",
+    "Resultado": "Aprovado",
+    "TipoServico": "Após Reparo"
    }
   ],
   "LocalVerificacao": "RUA LITUÂNIA, OPOSTO AO Nº 870",
@@ -8136,7 +7757,7 @@
  },
  {
   "DataUltimaVerificacao": "02/09/2026",
-  "DataValidade": "01/09/2027",
+  "DataValidade": "",
   "Faixas": [
    {
     "NumeroFaixa": "1",
@@ -8177,22 +7798,22 @@
   ],
   "LocalVerificacao": "RUA QUINZE DE AGOSTO , N° 6440",
   "TipoMedidor": "Fixo",
-  "UltimoResultado": "Aprovado"
+  "UltimoResultado": "Reparado"
  },
  {
   "DataUltimaVerificacao": "06/01/2023",
   "DataValidade": "05/01/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
-    "NumeroInmetro": "11707890",
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "14218241",
     "NumeroSerie": "2340",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "14218241",
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "11707890",
     "NumeroSerie": "2340",
     "Sentido": "BAIRRO / CENTRO",
     "VelocidadeNominal": "0"
@@ -8236,6 +7857,24 @@
     "TipoServico": "Periódica"
    },
    {
+    "Ano": "2016",
+    "DataLaudo": "19/05/2016",
+    "DataValidade": "18/05/2017",
+    "NumeroCertificado": "15401100",
+    "NumeroEnsaio": "2623",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2015",
+    "DataLaudo": "04/02/2015",
+    "DataValidade": "03/02/2016",
+    "NumeroCertificado": "15259228",
+    "NumeroEnsaio": "437",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
     "Ano": "2017",
     "DataLaudo": "08/05/2017",
     "DataValidade": "07/05/2018",
@@ -8270,24 +7909,6 @@
     "NumeroEnsaio": "3239",
     "Resultado": "Aprovado",
     "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2016",
-    "DataLaudo": "19/05/2016",
-    "DataValidade": "18/05/2017",
-    "NumeroCertificado": "15401100",
-    "NumeroEnsaio": "2623",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
-    "Ano": "2015",
-    "DataLaudo": "04/02/2015",
-    "DataValidade": "03/02/2016",
-    "NumeroCertificado": "15259228",
-    "NumeroEnsaio": "437",
-    "Resultado": "Aprovado",
-    "TipoServico": "Inicial"
    }
   ],
   "LocalVerificacao": "RUA. DR. LUIZ MENDES ALMEIDA, Nº 2635",
@@ -8299,7 +7920,7 @@
   "DataValidade": "21/03/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "3",
     "NumeroInmetro": "15661775",
     "NumeroSerie": "FSCII-7161",
     "Sentido": "SUL",
@@ -8313,7 +7934,7 @@
     "VelocidadeNominal": "90"
    },
    {
-    "NumeroFaixa": "3",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15661775",
     "NumeroSerie": "FSCII-7161",
     "Sentido": "SUL",
@@ -8358,14 +7979,14 @@
   "DataValidade": "11/05/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "16073220",
     "NumeroSerie": "1542",
     "Sentido": "NORTE",
     "VelocidadeNominal": "50"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "16073220",
     "NumeroSerie": "1542",
     "Sentido": "NORTE",
@@ -8392,17 +8013,17 @@
   "DataValidade": "11/05/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
-    "NumeroInmetro": "16073219",
-    "NumeroSerie": "1840",
-    "Sentido": "NORTE",
-    "VelocidadeNominal": "50"
-   },
-   {
     "NumeroFaixa": "2",
     "NumeroInmetro": "16073219",
     "NumeroSerie": "1840",
     "Sentido": "SUL",
+    "VelocidadeNominal": "50"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "16073219",
+    "NumeroSerie": "1840",
+    "Sentido": "NORTE",
     "VelocidadeNominal": "50"
    }
   ],
@@ -8469,7 +8090,7 @@
   "DataValidade": "23/09/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "15924558",
     "NumeroSerie": "0425000414",
     "Sentido": "OESTE",
@@ -8483,7 +8104,7 @@
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15924558",
     "NumeroSerie": "0425000414",
     "Sentido": "OESTE",
@@ -8519,14 +8140,14 @@
   "DataValidade": "23/09/2027",
   "Faixas": [
    {
-    "NumeroFaixa": "3",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "15924557",
     "NumeroSerie": "0425000413",
     "Sentido": "LESTE",
     "VelocidadeNominal": "0"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "3",
     "NumeroInmetro": "15924557",
     "NumeroSerie": "0425000413",
     "Sentido": "LESTE",
@@ -8542,15 +8163,6 @@
   ],
   "Historico": [
    {
-    "Ano": "2026",
-    "DataLaudo": "24/09/2026",
-    "DataValidade": "23/09/2027",
-    "NumeroCertificado": "16452093",
-    "NumeroEnsaio": "4469",
-    "Resultado": "Aprovado",
-    "TipoServico": "Periódica"
-   },
-   {
     "Ano": "2025",
     "DataLaudo": "02/10/2025",
     "DataValidade": "01/10/2026",
@@ -8558,9 +8170,168 @@
     "NumeroEnsaio": "3612",
     "Resultado": "Aprovado",
     "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "24/09/2026",
+    "DataValidade": "23/09/2027",
+    "NumeroCertificado": "16452093",
+    "NumeroEnsaio": "4469",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
    }
   ],
   "LocalVerificacao": "SP-270 KM 082 + 650",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "28/09/2026",
+  "DataValidade": "27/09/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15924204",
+    "NumeroSerie": "0425000415",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "3",
+    "NumeroInmetro": "15924204",
+    "NumeroSerie": "0425000415",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15924204",
+    "NumeroSerie": "0425000415",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2025",
+    "DataLaudo": "27/09/2025",
+    "DataValidade": "26/09/2026",
+    "NumeroCertificado": "16338493",
+    "NumeroEnsaio": "3469",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "28/09/2026",
+    "DataValidade": "27/09/2027",
+    "NumeroCertificado": "16452339",
+    "NumeroEnsaio": "4583",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   }
+  ],
+  "LocalVerificacao": "SP-270 KM 094 + 097",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "08/10/2026",
+  "DataValidade": "07/10/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15726354",
+    "NumeroSerie": "0425000421",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15726354",
+    "NumeroSerie": "0425000421",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "3",
+    "NumeroInmetro": "15726354",
+    "NumeroSerie": "0425000421",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2025",
+    "DataLaudo": "26/09/2025",
+    "DataValidade": "25/09/2026",
+    "NumeroCertificado": "16338491",
+    "NumeroEnsaio": "3464",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "08/10/2026",
+    "DataValidade": "07/10/2027",
+    "NumeroCertificado": "16454612",
+    "NumeroEnsaio": "4738",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   }
+  ],
+  "LocalVerificacao": "SP-270 KM 101 + 370",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "08/10/2026",
+  "DataValidade": "07/10/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "3",
+    "NumeroInmetro": "15924203",
+    "NumeroSerie": "0425000419",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15924203",
+    "NumeroSerie": "0425000419",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15924203",
+    "NumeroSerie": "0425000419",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2026",
+    "DataLaudo": "08/10/2026",
+    "DataValidade": "07/10/2027",
+    "NumeroCertificado": "16454609",
+    "NumeroEnsaio": "4736",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2025",
+    "DataLaudo": "27/09/2025",
+    "DataValidade": "26/09/2026",
+    "NumeroCertificado": "16338495",
+    "NumeroEnsaio": "3468",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   }
+  ],
+  "LocalVerificacao": "SP-270 KM 101 + 460",
   "TipoMedidor": "Fixo",
   "UltimoResultado": "Aprovado"
  },
@@ -8604,6 +8375,228 @@
    }
   ],
   "LocalVerificacao": "SP-270 KM:084 Metros:900 OESTE",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "28/09/2026",
+  "DataValidade": "27/09/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "3",
+    "NumeroInmetro": "15726351",
+    "NumeroSerie": "0425000417",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15726351",
+    "NumeroSerie": "0425000417",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15726351",
+    "NumeroSerie": "0425000417",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2026",
+    "DataLaudo": "28/09/2026",
+    "DataValidade": "27/09/2027",
+    "NumeroCertificado": "16452341",
+    "NumeroEnsaio": "4587",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   },
+   {
+    "Ano": "2025",
+    "DataLaudo": "26/09/2025",
+    "DataValidade": "25/09/2026",
+    "NumeroCertificado": "16338488",
+    "NumeroEnsaio": "3462",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   }
+  ],
+  "LocalVerificacao": "SPM-270 KM 094 + 017",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "08/10/2026",
+  "DataValidade": "07/10/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15726353",
+    "NumeroSerie": "0425000422",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15726353",
+    "NumeroSerie": "0425000422",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2025",
+    "DataLaudo": "26/09/2025",
+    "DataValidade": "25/09/2026",
+    "NumeroCertificado": "16338492",
+    "NumeroEnsaio": "3465",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "08/10/2026",
+    "DataValidade": "07/10/2027",
+    "NumeroCertificado": "16454613",
+    "NumeroEnsaio": "4741",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   }
+  ],
+  "LocalVerificacao": "SPM-270 KM 101 + 370",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "08/10/2026",
+  "DataValidade": "07/10/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15924206",
+    "NumeroSerie": "0425000420",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15924206",
+    "NumeroSerie": "0425000420",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2025",
+    "DataLaudo": "27/09/2025",
+    "DataValidade": "26/09/2026",
+    "NumeroCertificado": "16338496",
+    "NumeroEnsaio": "3467",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "08/10/2026",
+    "DataValidade": "07/10/2027",
+    "NumeroCertificado": "16454611",
+    "NumeroEnsaio": "4737",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   }
+  ],
+  "LocalVerificacao": "SPM-270 KM 101 + 460",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "28/09/2026",
+  "DataValidade": "27/09/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15726352",
+    "NumeroSerie": "0425000418",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15726352",
+    "NumeroSerie": "0425000418",
+    "Sentido": "OESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2025",
+    "DataLaudo": "26/09/2025",
+    "DataValidade": "25/09/2026",
+    "NumeroCertificado": "16338490",
+    "NumeroEnsaio": "3463",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "28/09/2026",
+    "DataValidade": "27/09/2027",
+    "NumeroCertificado": "16452342",
+    "NumeroEnsaio": "4588",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   }
+  ],
+  "LocalVerificacao": "SPM-270-D KM 094 + 017",
+  "TipoMedidor": "Fixo",
+  "UltimoResultado": "Aprovado"
+ },
+ {
+  "DataUltimaVerificacao": "28/09/2026",
+  "DataValidade": "27/09/2027",
+  "Faixas": [
+   {
+    "NumeroFaixa": "1",
+    "NumeroInmetro": "15924205",
+    "NumeroSerie": "0425000416",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   },
+   {
+    "NumeroFaixa": "2",
+    "NumeroInmetro": "15924205",
+    "NumeroSerie": "0425000416",
+    "Sentido": "LESTE",
+    "VelocidadeNominal": "0"
+   }
+  ],
+  "Historico": [
+   {
+    "Ano": "2025",
+    "DataLaudo": "27/09/2025",
+    "DataValidade": "26/09/2026",
+    "NumeroCertificado": "16338494",
+    "NumeroEnsaio": "3470",
+    "Resultado": "Aprovado",
+    "TipoServico": "Inicial"
+   },
+   {
+    "Ano": "2026",
+    "DataLaudo": "28/09/2026",
+    "DataValidade": "27/09/2027",
+    "NumeroCertificado": "16452340",
+    "NumeroEnsaio": "4586",
+    "Resultado": "Aprovado",
+    "TipoServico": "Periódica"
+   }
+  ],
+  "LocalVerificacao": "SPM-270-D KM 094 + 097",
   "TipoMedidor": "Fixo",
   "UltimoResultado": "Aprovado"
  }
