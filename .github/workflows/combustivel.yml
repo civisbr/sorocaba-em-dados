@@ -11,7 +11,7 @@ concurrency: atualizacao-${{ github.workflow }}
 
 jobs:
   atualizar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # A conexão com a ANP falhou após a migração de ubuntu-latest para 26.04.
     permissions:
       contents: write
       issues: write
