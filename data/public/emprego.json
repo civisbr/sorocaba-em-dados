@@ -6,15 +6,6 @@
   },
   "dados": [
     {
-      "admissoes": 12767,
-      "competencia": "202410",
-      "desligamentos": 12282,
-      "recorte": "mensal",
-      "saldo": 485,
-      "secao": null,
-      "secao_nome": null
-    },
-    {
       "admissoes": 10837,
       "competencia": "202411",
       "desligamentos": 9760,
@@ -105,211 +96,211 @@
       "secao_nome": null
     },
     {
-      "admissoes": 12444,
+      "admissoes": 12443,
       "competencia": "202509",
       "desligamentos": 12297,
       "recorte": "mensal",
-      "saldo": 147,
+      "saldo": 146,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 12314,
+      "admissoes": 12316,
       "competencia": "202510",
-      "desligamentos": 12863,
+      "desligamentos": 12870,
       "recorte": "mensal",
-      "saldo": -549,
+      "saldo": -554,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 10140,
+      "admissoes": 10143,
       "competencia": "202511",
-      "desligamentos": 10020,
+      "desligamentos": 10025,
       "recorte": "mensal",
-      "saldo": 120,
+      "saldo": 118,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 7643,
+      "admissoes": 7644,
       "competencia": "202512",
-      "desligamentos": 10629,
+      "desligamentos": 10636,
       "recorte": "mensal",
-      "saldo": -2986,
+      "saldo": -2992,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 12034,
+      "admissoes": 12041,
       "competencia": "202601",
-      "desligamentos": 11238,
+      "desligamentos": 11242,
       "recorte": "mensal",
-      "saldo": 796,
+      "saldo": 799,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 13058,
+      "admissoes": 13062,
       "competencia": "202602",
-      "desligamentos": 11812,
+      "desligamentos": 11818,
       "recorte": "mensal",
-      "saldo": 1246,
+      "saldo": 1244,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 13812,
+      "admissoes": 13817,
       "competencia": "202603",
-      "desligamentos": 12679,
+      "desligamentos": 12684,
       "recorte": "mensal",
       "saldo": 1133,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 12553,
+      "admissoes": 12561,
       "competencia": "202604",
-      "desligamentos": 11989,
+      "desligamentos": 11992,
       "recorte": "mensal",
-      "saldo": 564,
+      "saldo": 569,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 13145,
+      "admissoes": 13181,
       "competencia": "202605",
-      "desligamentos": 11904,
+      "desligamentos": 11908,
       "recorte": "mensal",
-      "saldo": 1241,
+      "saldo": 1273,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 12157,
+      "admissoes": 12165,
       "competencia": "202606",
-      "desligamentos": 12390,
+      "desligamentos": 12394,
       "recorte": "mensal",
-      "saldo": -233,
+      "saldo": -229,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 11851,
+      "admissoes": 11869,
       "competencia": "202607",
-      "desligamentos": 12752,
+      "desligamentos": 12761,
       "recorte": "mensal",
-      "saldo": -901,
+      "saldo": -892,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 13265,
+      "admissoes": 13292,
       "competencia": "202608",
-      "desligamentos": 11932,
+      "desligamentos": 11941,
       "recorte": "mensal",
-      "saldo": 1333,
+      "saldo": 1351,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 11799,
+      "admissoes": 11952,
       "competencia": "202609",
-      "desligamentos": 11585,
+      "desligamentos": 11696,
       "recorte": "mensal",
-      "saldo": 214,
+      "saldo": 256,
       "secao": null,
       "secao_nome": null
     },
     {
-      "admissoes": 22459,
+      "admissoes": 11482,
+      "competencia": "202610",
+      "desligamentos": 11688,
+      "recorte": "mensal",
+      "saldo": -206,
+      "secao": null,
+      "secao_nome": null
+    },
+    {
+      "admissoes": 22418,
       "competencia": null,
-      "desligamentos": 20992,
+      "desligamentos": 20963,
       "recorte": "secao_12m",
-      "saldo": 1467,
+      "saldo": 1455,
       "secao": "C",
       "secao_nome": "Indústria de transformação"
     },
     {
-      "admissoes": 1055,
+      "admissoes": 1028,
       "competencia": null,
-      "desligamentos": 502,
+      "desligamentos": 511,
       "recorte": "secao_12m",
-      "saldo": 553,
+      "saldo": 517,
       "secao": "O",
       "secao_nome": "Administração pública"
     },
     {
-      "admissoes": 11451,
+      "admissoes": 11374,
       "competencia": null,
-      "desligamentos": 11053,
+      "desligamentos": 11031,
       "recorte": "secao_12m",
-      "saldo": 398,
+      "saldo": 343,
       "secao": "Q",
       "secao_nome": "Saúde e assistência social"
     },
     {
-      "admissoes": 4273,
+      "admissoes": 4328,
       "competencia": null,
-      "desligamentos": 4022,
+      "desligamentos": 4034,
       "recorte": "secao_12m",
-      "saldo": 251,
+      "saldo": 294,
       "secao": "H",
       "secao_nome": "Transporte e armazenagem"
     },
     {
-      "admissoes": 37312,
+      "admissoes": 37306,
       "competencia": null,
-      "desligamentos": 37078,
+      "desligamentos": 37016,
       "recorte": "secao_12m",
-      "saldo": 234,
+      "saldo": 290,
       "secao": "G",
       "secao_nome": "Comércio e reparação de veículos"
     },
     {
-      "admissoes": 9438,
+      "admissoes": 2702,
       "competencia": null,
-      "desligamentos": 9248,
+      "desligamentos": 2475,
       "recorte": "secao_12m",
-      "saldo": 190,
-      "secao": "I",
-      "secao_nome": "Alojamento e alimentação"
-    },
-    {
-      "admissoes": 2668,
-      "competencia": null,
-      "desligamentos": 2512,
-      "recorte": "secao_12m",
-      "saldo": 156,
+      "saldo": 227,
       "secao": "S",
       "secao_nome": "Outros serviços"
     },
     {
-      "admissoes": 4198,
+      "admissoes": 9298,
       "competencia": null,
-      "desligamentos": 4097,
+      "desligamentos": 9102,
       "recorte": "secao_12m",
-      "saldo": 101,
+      "saldo": 196,
+      "secao": "I",
+      "secao_nome": "Alojamento e alimentação"
+    },
+    {
+      "admissoes": 4180,
+      "competencia": null,
+      "desligamentos": 4112,
+      "recorte": "secao_12m",
+      "saldo": 68,
       "secao": "P",
       "secao_nome": "Educação"
     },
     {
-      "admissoes": 138,
+      "admissoes": 136,
       "competencia": null,
-      "desligamentos": 128,
+      "desligamentos": 127,
       "recorte": "secao_12m",
-      "saldo": 10,
+      "saldo": 9,
       "secao": "A",
       "secao_nome": "Agricultura, pecuária e pesca"
-    },
-    {
-      "admissoes": 203,
-      "competencia": null,
-      "desligamentos": 201,
-      "recorte": "secao_12m",
-      "saldo": 2,
-      "secao": "E",
-      "secao_nome": "Água, esgoto e resíduos"
     },
     {
       "admissoes": 4,
@@ -321,89 +312,98 @@
       "secao_nome": "Serviços domésticos"
     },
     {
-      "admissoes": 16,
+      "admissoes": 17,
       "competencia": null,
       "desligamentos": 19,
       "recorte": "secao_12m",
-      "saldo": -3,
+      "saldo": -2,
       "secao": "D",
       "secao_nome": "Eletricidade e gás"
     },
     {
+      "admissoes": 195,
+      "competencia": null,
+      "desligamentos": 198,
+      "recorte": "secao_12m",
+      "saldo": -3,
+      "secao": "E",
+      "secao_nome": "Água, esgoto e resíduos"
+    },
+    {
       "admissoes": 37,
       "competencia": null,
-      "desligamentos": 41,
+      "desligamentos": 43,
       "recorte": "secao_12m",
-      "saldo": -4,
+      "saldo": -6,
       "secao": "B",
       "secao_nome": "Indústrias extrativas"
     },
     {
-      "admissoes": 963,
+      "admissoes": 495,
       "competencia": null,
-      "desligamentos": 968,
+      "desligamentos": 506,
       "recorte": "secao_12m",
-      "saldo": -5,
-      "secao": "R",
-      "secao_nome": "Artes, cultura e esporte"
-    },
-    {
-      "admissoes": 486,
-      "competencia": null,
-      "desligamentos": 499,
-      "recorte": "secao_12m",
-      "saldo": -13,
+      "saldo": -11,
       "secao": "L",
       "secao_nome": "Atividades imobiliárias"
     },
     {
-      "admissoes": 3962,
+      "admissoes": 969,
       "competencia": null,
-      "desligamentos": 4062,
+      "desligamentos": 987,
       "recorte": "secao_12m",
-      "saldo": -100,
+      "saldo": -18,
+      "secao": "R",
+      "secao_nome": "Artes, cultura e esporte"
+    },
+    {
+      "admissoes": 4012,
+      "competencia": null,
+      "desligamentos": 4044,
+      "recorte": "secao_12m",
+      "saldo": -32,
       "secao": "M",
       "secao_nome": "Atividades profissionais e técnicas"
     },
     {
+      "admissoes": 31425,
+      "competencia": null,
+      "desligamentos": 31520,
+      "recorte": "secao_12m",
+      "saldo": -95,
+      "secao": "N",
+      "secao_nome": "Serviços administrativos"
+    },
+    {
       "admissoes": 1282,
       "competencia": null,
-      "desligamentos": 1385,
+      "desligamentos": 1403,
       "recorte": "secao_12m",
-      "saldo": -103,
+      "saldo": -121,
       "secao": "K",
       "secao_nome": "Finanças e seguros"
     },
     {
-      "admissoes": 1242,
+      "admissoes": 1233,
       "competencia": null,
-      "desligamentos": 1397,
+      "desligamentos": 1442,
       "recorte": "secao_12m",
-      "saldo": -155,
+      "saldo": -209,
       "secao": "J",
       "secao_nome": "Informação e comunicação"
     },
     {
-      "admissoes": 10895,
+      "admissoes": 10770,
       "competencia": null,
-      "desligamentos": 11345,
+      "desligamentos": 11247,
       "recorte": "secao_12m",
-      "saldo": -450,
+      "saldo": -477,
       "secao": "F",
       "secao_nome": "Construção"
-    },
-    {
-      "admissoes": 31689,
-      "competencia": null,
-      "desligamentos": 32239,
-      "recorte": "secao_12m",
-      "saldo": -550,
-      "secao": "N",
-      "secao_nome": "Serviços administrativos"
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-10",
+    "acesso_em": "2026-12-04",
     "licenca": "Dados abertos do governo federal",
     "nome": "MTE — Novo CAGED (microdados)",
     "url": "ftp://ftp.mtps.gov.br/pdet/microdados/NOVO%20CAGED/"
@@ -414,16 +414,16 @@
     "n_registros": 44,
     "notas": [
       "Saldo = admissões − desligamentos, com movimentações fora do prazo somadas e exclusões subtraídas.",
-      "Competências recentes podem mudar: declarações até 202609 já incorporadas.",
+      "Competências recentes podem mudar: declarações até 202610 já incorporadas.",
       "Faixa salarial de admissão ainda não publicada: falta tabela de salário mínimo com fonte.",
-      "Recorte por seção CNAE cobre os 12 meses até 202609.",
-      "SHA-256 dos manifestos de coleta: 1e1a9e75275e5b3fe9d109e92bd91be00a24418e1d4f679dd3bbb183e70eef33"
+      "Recorte por seção CNAE cobre os 12 meses até 202610.",
+      "SHA-256 dos manifestos de coleta: 5934a891c8ec99aefe783cba490dc2146188db3435538a3c208c6566b89514de"
     ]
   },
   "referencia": {
-    "fim": "2026-09-30",
+    "fim": "2026-10-31",
     "granularidade": "mensal",
-    "inicio": "2024-10-01"
+    "inicio": "2024-11-01"
   },
   "schema_version": "1.0"
 }
