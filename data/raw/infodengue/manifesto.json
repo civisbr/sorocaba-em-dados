@@ -1,7 +1,7 @@
 {
   "doencas": {
     "chikungunya": {
-      "coletado_em": "2026-12-02",
+      "coletado_em": "2026-12-08",
       "n_semanas": 204,
       "primeira_se": 202301,
       "sha256_csv": "2a16c0c811073531ae89ae91ce46db6d843f2770eac60401658b088dc136e01e",
@@ -9,7 +9,7 @@
       "versao_modelo": "2026-12-01"
     },
     "dengue": {
-      "coletado_em": "2026-12-02",
+      "coletado_em": "2026-12-08",
       "n_semanas": 204,
       "primeira_se": 202301,
       "sha256_csv": "fb59e356932d3589256bf14235c8fb7ad09d5fe7050b328c186d3cb0ddd274e5",
@@ -17,7 +17,7 @@
       "versao_modelo": "2026-12-01"
     },
     "zika": {
-      "coletado_em": "2026-12-02",
+      "coletado_em": "2026-12-08",
       "n_semanas": 59,
       "primeira_se": 202301,
       "sha256_csv": "d7ed73f2b80c151ca9346c84d162823c7dbb5fdd30f86f601f6aa95a5c38c4d8",
@@ -26,5 +26,5 @@
     }
   },
   "fonte": "InfoDengue (Fiocruz/FGV), alertcity, geocódigo IBGE 3552205",
-  "verificado_em": "2026-12-02"
+  "verificado_em": "2026-12-08"
 }

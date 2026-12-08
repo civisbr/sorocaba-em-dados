@@ -3068,7 +3068,7 @@
     {
       "categoria": "atual",
       "grupo": "dengue",
-      "n": 10,
+      "n": 16,
       "recorte": "situacao",
       "se": 202647
     },
@@ -6135,7 +6135,7 @@
     {
       "categoria": "atual",
       "grupo": "chikungunya",
-      "n": 10,
+      "n": 16,
       "recorte": "situacao",
       "se": 202647
     },
@@ -7027,13 +7027,13 @@
     {
       "categoria": "desatualizado",
       "grupo": "zika",
-      "n": 1025,
+      "n": 1031,
       "recorte": "situacao",
       "se": 202407
     }
   ],
   "fonte": {
-    "acesso_em": "2026-12-02",
+    "acesso_em": "2026-12-08",
     "licenca": "Dados públicos do InfoDengue (Fiocruz/FGV); citar a fonte. Termos em https://info.dengue.mat.br/ (não verificados em texto)",
     "nome": "InfoDengue (Fiocruz/FGV) — alertas municipais de arboviroses",
     "url": "https://info.dengue.mat.br/"
@@ -7048,7 +7048,7 @@
       "O nível de alerta (verde, amarelo, laranja, vermelho) é calculado pelo modelo do InfoDengue com casos, clima e transmissão; não é um aviso oficial da Prefeitura.",
       "O campo de notificações acumuladas do ano da API não é usado: não bate com a soma das semanas.",
       "Sem semanas nos últimos 56 dias, aparece como sem dado recente: zika.",
-      "SHA-256 do manifesto de coleta: 7c640882af9f936044596456d5725b08d7f243d1751050a342fcedea6df1f321"
+      "SHA-256 do manifesto de coleta: bb4c3334c007ef74f85f02f88d9a53bf5b5e3b834f832fc3db6a88afdf46fa0a"
     ]
   },
   "referencia": {
