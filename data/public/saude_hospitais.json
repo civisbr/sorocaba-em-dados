@@ -3345,7 +3345,6 @@
     "n_registros": 326,
     "notas": [
       "Cadastro de estabelecimentos e leitos do CNES, competência 10/2026. O cadastro é declarado pelos próprios estabelecimentos e pode estar defasado.",
-      "Nomes, endereços e telefones são da coleta de 29/11/2026: o cadastro aberto do Ministério da Saúde não respondeu na última atualização. Leitos e internações não são afetados.",
       "Internações do SIH/SUS de 11/2025 a 10/2026: só as pagas pelo SUS, sem as de convênios e particulares. Contam hospitais localizados em Sorocaba, inclusive pacientes de outras cidades.",
       "Não existe dado aberto de ocupação ou fila de hospital. O 'uso estimado dos leitos SUS' divide os dias de internação SUS dos últimos 12 meses pelo número de leitos SUS existentes multiplicado por 365. É uma ordem de grandeza, não a lotação do dia. Os dias de células com menos de 5 internações foram zerados por privacidade, o que subestima um pouco o valor.",
       "O uso estimado só aparece para hospitais com 20 leitos SUS ou mais.",
