@@ -56,6 +56,24 @@ jobs:
         run: gh workflow run deploy.yml
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Avisar se os nomes estão antigos
+        run: |
+          nomes_em=$(jq -er '.nomes_em // .verificado_em' data/raw/cnes/manifesto.json)
+          coleta=$(date -u -d "$nomes_em" +%s)
+          dias=$(( ($(date -u +%s) - coleta) / 86400 ))
+          echo "nomes e endereços de ${nomes_em}, há ${dias} dias"
+          if [ "$dias" -le 60 ]; then exit 0; fi
+          url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          titulo="Nomes e endereços dos hospitais sem atualização"
+          texto="O cadastro de estabelecimentos do Ministério não responde aos runners e os nomes e endereços são de ${nomes_em} (${dias} dias). Depois de 180 dias a coleta passa a falhar. Para renovar, rode scripts.fetch_cnes e scripts.build_hospitais em uma rede que a API aceite e publique o resultado. Execução: $url"
+          aberta=$(gh issue list --state open --search "\"$titulo\" in:title" --json number,title --jq "[.[] | select(.title == \"$titulo\")][0].number")
+          if [ -n "$aberta" ] && [ "$aberta" != "null" ]; then
+            gh issue comment "$aberta" --body "$texto"
+          else
+            gh issue create --title "$titulo" --body "$texto"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Abrir issue em falha
         if: failure() || cancelled()
         run: |
