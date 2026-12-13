@@ -79,11 +79,17 @@ jobs:
         run: |
           url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           titulo="Falha na atualização dos hospitais e leitos"
+          if [ "$COMMIT" = success ]; then
+            situacao="A coleta terminou e os dados estão no repositório; um passo posterior (deploy ou aviso) falhou ou foi cancelado, e o site pode não ter sido publicado."
+          else
+            situacao="O site continua servindo o JSON anterior."
+          fi
           aberta=$(gh issue list --state open --search "\"$titulo\" in:title" --json number,title --jq "[.[] | select(.title == \"$titulo\")][0].number")
           if [ -n "$aberta" ] && [ "$aberta" != "null" ]; then
-            gh issue comment "$aberta" --body "Nova falha: $url"
+            gh issue comment "$aberta" --body "Nova falha: $url. $situacao"
           else
-            gh issue create --title "$titulo" --body "Execução: $url. O site continua servindo o JSON anterior."
+            gh issue create --title "$titulo" --body "Execução: $url. $situacao"
           fi
         env:
           GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ steps.commit.outcome }}
