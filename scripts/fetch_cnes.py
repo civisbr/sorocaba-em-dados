@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+import time
 from collections.abc import Callable
 from datetime import date
 from pathlib import Path
@@ -25,6 +26,7 @@ PASTA = "CNES/200508_/Dados"
 MUNICIPIO = "355220"
 HOST_API = "apidadosabertos.saude.gov.br"
 API = f"https://{HOST_API}/cnes/estabelecimentos"
+ESPERAS_API = (5, 15, 40, 90, 180)  # segundos; a API do Ministério já recusou conexões por minutos seguidos
 MAX_DIAS_COMPETENCIA = 150
 VARIACAO_LEITOS = (0.8, 1.2)  # entre coletas; o FTP não tem TLS nem checksum
 TAM_TEXTO = 120
@@ -54,13 +56,28 @@ def _inteiro(v: str) -> int:
     return int(v) if v.strip().isdigit() else 0
 
 
+def consultar_api(c: httpx.Client, url: str, params: dict | None = None) -> httpx.Response:
+    """GET que repete falha de conexão, 429 e 5xx; os demais status voltam para quem chamou decidir."""
+    for espera in ESPERAS_API:
+        try:
+            r = c.get(url, params=params)
+            if r.status_code != 429 and r.status_code < 500:
+                return r
+            motivo = f"HTTP {r.status_code}"
+        except httpx.TransportError as e:
+            motivo = type(e).__name__
+        print(f"cadastro de estabelecimentos indisponível ({motivo}); nova tentativa em {espera}s", flush=True)
+        time.sleep(espera)
+    return c.get(url, params=params)
+
+
 def nomes_api(c: httpx.Client, tipos: set[str]) -> dict[str, dict]:
     """Nome, endereço e coordenadas do cadastro aberto do Ministério (a API só entrega 20 por página)."""
     saida: dict[str, dict] = {}
     for tipo in sorted(tipos):
         off = 0
         while True:
-            r = c.get(API, params={"codigo_municipio": MUNICIPIO, "codigo_tipo_unidade": int(tipo), "limit": 20, "offset": off})
+            r = consultar_api(c, API, {"codigo_municipio": MUNICIPIO, "codigo_tipo_unidade": int(tipo), "limit": 20, "offset": off})
             r.raise_for_status()
             lote = r.json().get("estabelecimentos")
             if not isinstance(lote, list):
@@ -106,7 +123,7 @@ def completar_nomes(c: httpx.Client, estabelecimentos: list[dict], nomes: dict[s
     for codigo in sorted({str(int(r["CNES"])) for r in estabelecimentos}):
         if _texto(nomes.get(codigo, {}).get("nome_fantasia")):
             continue
-        resposta = c.get(f"{API}/{codigo}")
+        resposta = consultar_api(c, f"{API}/{codigo}")
         if resposta.status_code == 404:
             continue
         resposta.raise_for_status()
