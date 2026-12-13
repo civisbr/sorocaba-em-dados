@@ -93,6 +93,9 @@ def construir(raw_cnes: Path, raw_sih: Path) -> Envelope:
                       "leitos_sus": sus, "uso_estimado_pct": uso, "meses": len(meses)})
     if not any(d["recorte"] == "internacao_total" for d in dados):
         raise ValueError("nenhuma internação em hospital do CNES")
+    nomes_em = mc.get("nomes_em", mc["verificado_em"])
+    nota_nomes = [] if nomes_em == mc["verificado_em"] else [
+        f"Nomes, endereços e telefones são da coleta de {date.fromisoformat(nomes_em):%d/%m/%Y}: o cadastro aberto do Ministério da Saúde não respondeu na última atualização. Leitos e internações não são afetados."]
     h = hashlib.sha256((json.dumps(mc["sha256_csv"], sort_keys=True) + ms["sha256_csv"]).encode()).hexdigest()
     return Envelope(
         painel="saude_hospitais",
@@ -103,6 +106,7 @@ def construir(raw_cnes: Path, raw_sih: Path) -> Envelope:
             flag=Flag.ESTIMATIVA, n_registros=len(dados),
             notas=[
                 f"Cadastro de estabelecimentos e leitos do CNES, competência {mc['competencia'][4:]}/{mc['competencia'][:4]}. O cadastro é declarado pelos próprios estabelecimentos e pode estar defasado.",
+                *nota_nomes,
                 f"Internações do SIH/SUS de {meses[0][4:]}/{meses[0][:4]} a {meses[-1][4:]}/{meses[-1][:4]}: só as pagas pelo SUS, sem as de convênios e particulares. Contam hospitais localizados em Sorocaba, inclusive pacientes de outras cidades.",
                 "Não existe dado aberto de ocupação ou fila de hospital. O 'uso estimado dos leitos SUS' divide os dias de internação SUS dos últimos 12 meses pelo número de leitos SUS existentes multiplicado por 365. É uma ordem de grandeza, não a lotação do dia. Os dias de células com menos de 5 internações foram zerados por privacidade, o que subestima um pouco o valor.",
                 f"O uso estimado só aparece para hospitais com {LEITOS_SUS_MINIMOS} leitos SUS ou mais.",

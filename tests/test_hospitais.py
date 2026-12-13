@@ -1,4 +1,6 @@
+import hashlib
 import json
+import ssl
 from datetime import date
 
 import httpx
@@ -35,7 +37,7 @@ def _estab_api(cnes, nome="HOSPITAL TESTE SOROCABA"):
             "numero_telefone_estabelecimento": "(15) 3000-0000", "latitude_estabelecimento_decimo_grau": -23.5, "longitude_estabelecimento_decimo_grau": -47.4}
 
 
-def _coletar_cnes(tmp_path, n_hosp=6, comp="2608", **kw):
+def _coletar_cnes(tmp_path, n_hosp=6, comp="2608", api=None, acesso_em=HOJE):
     cnes = [f"{2000000 + i:07d}" for i in range(n_hosp)]
     st = [_st(c) for c in cnes] + [_st("8016429", tipo="01", nat="1023"), _st("9999999", tipo="22", pf="1"), _st("7777777", tipo="73", sus="0", nat="2143")]
     lt = [_lt(c) for c in cnes]
@@ -50,8 +52,8 @@ def _coletar_cnes(tmp_path, n_hosp=6, comp="2608", **kw):
     def listar(pasta):
         return [f"{pasta.rsplit('/', 1)[-1]}SP{comp}.dbc", f"{pasta.rsplit('/', 1)[-1]}SP2501.dbc"]
 
-    api = _api({5: [_estab_api(c) for c in cnes]})
-    return fetch_cnes.coletar(HOJE, tmp_path, listar=listar, baixar=baixar, ler=ler, transporte=api, **kw), cnes
+    api = api or _api({5: [_estab_api(c) for c in cnes]})
+    return fetch_cnes.coletar(acesso_em, tmp_path, listar=listar, baixar=baixar, ler=ler, transporte=api), cnes
 
 
 def test_cnes_coleta_filtra_tipos_e_grava_manifesto(tmp_path):
@@ -123,6 +125,79 @@ def test_cnes_erro_de_cliente_nao_e_repetido(monkeypatch):
     with _cliente_instavel([httpx.Response(400)]) as c, pytest.raises(httpx.HTTPStatusError):
         fetch_cnes.nomes_api(c, {"05"})
     assert esperas == []
+
+
+def _api_fora_do_ar(monkeypatch, erro=None):
+    monkeypatch.setattr(fetch_cnes.time, "sleep", lambda s: None)
+
+    def tratar(req):
+        if erro:
+            return httpx.Response(erro)
+        raise httpx.ConnectError("recusada")
+    return httpx.MockTransport(tratar)
+
+
+@pytest.mark.parametrize("erro", [None, 503])
+def test_cnes_api_fora_do_ar_reaproveita_nomes_da_ultima_coleta(tmp_path, monkeypatch, erro):
+    _coletar_cnes(tmp_path)
+    antes = (tmp_path / "estabelecimentos.csv").read_text(encoding="utf-8")
+    comp, _ = _coletar_cnes(tmp_path, comp="2609", api=_api_fora_do_ar(monkeypatch, erro), acesso_em=date(2026, 11, 12))
+    man = json.loads((tmp_path / "manifesto.json").read_text(encoding="utf-8"))
+    assert comp == "202609" and man["verificado_em"] == "2026-11-12" and man["nomes_em"] == "2026-10-11"
+    assert (tmp_path / "estabelecimentos.csv").read_text(encoding="utf-8") == antes
+    _coletar_cnes(tmp_path, comp="2610", api=_api_fora_do_ar(monkeypatch, erro), acesso_em=date(2026, 12, 12))
+    assert json.loads((tmp_path / "manifesto.json").read_text(encoding="utf-8"))["nomes_em"] == "2026-10-11"
+
+
+def test_cnes_api_fora_do_ar_sem_coleta_anterior_aborta(tmp_path, monkeypatch):
+    with pytest.raises(httpx.ConnectError):
+        _coletar_cnes(tmp_path, api=_api_fora_do_ar(monkeypatch))
+
+
+def test_cnes_nomes_antigos_demais_ou_adulterados_sao_recusados(tmp_path, monkeypatch):
+    _coletar_cnes(tmp_path)
+    api = _api_fora_do_ar(monkeypatch)
+    mant = tmp_path / "manifesto.json"
+    original = mant.read_text(encoding="utf-8")
+    mant.write_text(json.dumps({**json.loads(original), "nomes_em": "2026-04-01"}), encoding="utf-8")
+    with pytest.raises(ValueError, match="nomes e endereços"):
+        _coletar_cnes(tmp_path, api=api)
+    mant.write_text(json.dumps({**json.loads(original), "nomes_em": "2099-01-01"}), encoding="utf-8")
+    with pytest.raises(ValueError, match="futuro"):
+        _coletar_cnes(tmp_path, api=api)
+    mant.write_text(original, encoding="utf-8")
+    (tmp_path / "estabelecimentos.csv").write_text("cnes;nome\n2000000;X\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="hash"):
+        _coletar_cnes(tmp_path, api=api)
+
+
+def test_cnes_erro_de_cliente_nao_usa_nomes_antigos(tmp_path, monkeypatch):
+    _coletar_cnes(tmp_path)
+    with pytest.raises(httpx.HTTPStatusError):
+        _coletar_cnes(tmp_path, api=_api_fora_do_ar(monkeypatch, 400))
+
+
+def test_cnes_certificado_invalido_nao_usa_nomes_antigos(tmp_path, monkeypatch):
+    _coletar_cnes(tmp_path)
+    monkeypatch.setattr(fetch_cnes.time, "sleep", lambda s: None)
+
+    def tratar(req):
+        raise httpx.ConnectError("certificado") from ssl.SSLCertVerificationError("inválido")
+    with pytest.raises(httpx.ConnectError):
+        _coletar_cnes(tmp_path, api=httpx.MockTransport(tratar))
+
+
+def test_cnes_nome_generico_nao_e_reaproveitado_como_nome(tmp_path):
+    _coletar_cnes(tmp_path)
+    arq = tmp_path / "estabelecimentos.csv"
+    texto = arq.read_text(encoding="utf-8").replace("HOSPITAL TESTE", "Hospital geral (CNES 2000000)", 1)
+    texto = "\n".join(l.replace("(CNES 2000000) SOROCABA", "(CNES 2000000)").replace("(CNES 2000000) PORTO FELIZ", "(CNES 2000000)") for l in texto.split("\n"))
+    arq.write_text(texto, encoding="utf-8")
+    man = json.loads((tmp_path / "manifesto.json").read_text(encoding="utf-8"))
+    man["sha256_csv"]["estabelecimentos.csv"] = hashlib.sha256(texto.encode()).hexdigest()
+    (tmp_path / "manifesto.json").write_text(json.dumps(man), encoding="utf-8")
+    nomes, _ = fetch_cnes.nomes_da_ultima_coleta(tmp_path, HOJE)
+    assert nomes["2000000"]["nome_fantasia"] == "" and nomes["2000001"]["nome_fantasia"].startswith("HOSPITAL TESTE")
 
 
 def test_cnes_competencia_antiga_aborta(tmp_path):
@@ -233,6 +308,15 @@ def test_build_calcula_uso_estimado_e_contexto(raw):
     assert ctx["resumo"]["n_hospitais"] == 6 and ctx["resumo"]["leitos"] == 600
     assert ctx["hospitais"][0]["cnes"] == "2000000"  # mais internações primeiro
     assert ctx["ref_hosp"] == "leitos em 08/2026; internações até 07/2026"
+
+
+def test_build_avisa_quando_nomes_sao_de_coleta_anterior(raw):
+    cnes, sih = raw
+    assert not any("Nomes, endereços" in n for n in build_hospitais.construir(cnes, sih).qualidade.notas)
+    man = json.loads((cnes / "manifesto.json").read_text(encoding="utf-8"))
+    man["nomes_em"] = "2026-09-12"
+    (cnes / "manifesto.json").write_text(json.dumps(man), encoding="utf-8")
+    assert any("12/09/2026" in n for n in build_hospitais.construir(cnes, sih).qualidade.notas)
 
 
 def test_build_hash_adulterado_e_recusado(raw):

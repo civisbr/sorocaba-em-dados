@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+import ssl
 import time
 from collections.abc import Callable
 from datetime import date
@@ -26,7 +27,8 @@ PASTA = "CNES/200508_/Dados"
 MUNICIPIO = "355220"
 HOST_API = "apidadosabertos.saude.gov.br"
 API = f"https://{HOST_API}/cnes/estabelecimentos"
-ESPERAS_API = (5, 15, 40, 90, 180)  # segundos; a API do Ministério já recusou conexões por minutos seguidos
+ESPERAS_API = (5, 15, 40)  # segundos
+MAX_DIAS_NOMES = 180  # a API chega a recusar os runners do GitHub por horas; até esse prazo valem os nomes da última coleta
 MAX_DIAS_COMPETENCIA = 150
 VARIACAO_LEITOS = (0.8, 1.2)  # entre coletas; o FTP não tem TLS nem checksum
 TAM_TEXTO = 120
@@ -134,6 +136,41 @@ def completar_nomes(c: httpx.Client, estabelecimentos: list[dict], nomes: dict[s
             nomes[codigo] = dados
 
 
+def _indisponivel(e: httpx.HTTPError) -> bool:
+    causa: BaseException | None = e
+    while causa:
+        if isinstance(causa, ssl.SSLCertVerificationError):  # certificado inválido pode ser interceptação, não queda
+            return False
+        causa = causa.__cause__ or causa.__context__
+    return not isinstance(e, httpx.HTTPStatusError) or e.response.status_code == 429 or e.response.status_code >= 500
+
+
+def nomes_da_ultima_coleta(destino: Path, hoje: date) -> tuple[dict[str, dict], date] | None:
+    """Nomes, endereços e coordenadas já coletados, no formato da API, com a data em que vieram dela."""
+    mant, arq = destino / "manifesto.json", destino / "estabelecimentos.csv"
+    if not mant.exists() or not arq.exists():
+        return None
+    man = json.loads(mant.read_text(encoding="utf-8"))
+    texto = arq.read_text(encoding="utf-8")
+    if hashlib.sha256(texto.encode("utf-8")).hexdigest() != man["sha256_csv"]["estabelecimentos.csv"]:
+        raise ValueError("estabelecimentos.csv não confere com o hash do manifesto")
+    nomes_em = date.fromisoformat(man.get("nomes_em") or man["verificado_em"])
+    if nomes_em > hoje:
+        raise ValueError(f"nomes_em {nomes_em} está no futuro")
+    if (hoje - nomes_em).days > MAX_DIAS_NOMES:
+        raise ValueError(f"cadastro aberto indisponível e nomes e endereços são de {nomes_em}, há mais de {MAX_DIAS_NOMES} dias")
+    nomes = {}
+    for e in csv.DictReader(io.StringIO(texto), delimiter=";"):
+        nomes[str(int(e["cnes"]))] = {
+            "nome_fantasia": "" if e["nome"].endswith(f"(CNES {e['cnes']})") else e["nome"],
+            "endereco_estabelecimento": e["logradouro"], "numero_estabelecimento": e["numero"], "bairro_estabelecimento": e["bairro"],
+            "numero_telefone_estabelecimento": e["telefone"],
+            "latitude_estabelecimento_decimo_grau": float(e["lat"]) if e["lat"] else None,
+            "longitude_estabelecimento_decimo_grau": float(e["lon"]) if e["lon"] else None,
+        }
+    return nomes, nomes_em
+
+
 def montar(st_rows: list[dict], lt_rows: list[dict], nomes: dict[str, dict]) -> tuple[list[dict], list[dict]]:
     estab: list[dict] = []
     for r in st_rows:
@@ -186,8 +223,15 @@ def coletar(acesso_em: date, destino: Path = DESTINO, listar: Lista = ftp_datasu
     tipos = {r["TP_UNID"] for r in estabelecimentos}
     with httpx.Client(timeout=30, follow_redirects=False, headers={"User-Agent": "SorocabaEmDados/1.0 (+https://github.com/civisbr/sorocaba-em-dados)", "Accept-Encoding": "identity"},
                       event_hooks={"request": [so_host_confiavel]}, transport=transporte) as c:
-        nomes = nomes_api(c, tipos)
-        completar_nomes(c, estabelecimentos, nomes)
+        try:
+            nomes, nomes_em = nomes_api(c, tipos), acesso_em
+            completar_nomes(c, estabelecimentos, nomes)
+        except (httpx.TransportError, httpx.HTTPStatusError) as e:
+            anteriores = nomes_da_ultima_coleta(destino, acesso_em) if _indisponivel(e) else None
+            if anteriores is None:
+                raise
+            nomes, nomes_em = anteriores
+            print(f"::warning::cadastro de estabelecimentos indisponível ({type(e).__name__}); nomes e endereços mantidos da coleta de {nomes_em}", flush=True)
     estab, leitos = montar(estabelecimentos, linhas["LT"], nomes)
     hospitais = [e for e in estab if e["tipo"] in HOSPITALAR]
     if len(hospitais) < 5 or sum(r["existentes"] for r in leitos) < 500:
@@ -209,7 +253,7 @@ def coletar(acesso_em: date, destino: Path = DESTINO, listar: Lista = ftp_datasu
         tmp = destino / f"{nome}.tmp"
         tmp.write_text(texto, encoding="utf-8")
         os.replace(tmp, destino / nome)
-    man = {"fonte": "CNES/DATASUS: arquivos ST e LT de SP (FTP) + cadastro aberto de estabelecimentos (nomes e endereços)", "competencia": comp, "verificado_em": acesso_em.isoformat(),
+    man = {"fonte": "CNES/DATASUS: arquivos ST e LT de SP (FTP) + cadastro aberto de estabelecimentos (nomes e endereços)", "competencia": comp, "verificado_em": acesso_em.isoformat(), "nomes_em": nomes_em.isoformat(),
            "origem": arquivos, "sha256_csv": {n: hashlib.sha256(t.encode("utf-8")).hexdigest() for n, t in textos.items()},
            "n_estabelecimentos": len(estab), "leitos_total": total_leitos, "n_hospitais": len(hospitais), "n_sem_nome": len(sem_nome)}
     tmp = destino / "manifesto.tmp"
