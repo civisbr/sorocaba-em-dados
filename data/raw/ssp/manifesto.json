@@ -97,24 +97,24 @@
         "JAN-JUN_2026",
         "JUL-DEZ_2026"
       ],
-      "bytes_xlsx": 139931418,
-      "coletado_em": "2026-11-12",
+      "bytes_xlsx": 156001199,
+      "coletado_em": "2026-12-13",
       "fora_do_ano": 0,
-      "fora_dos_grupos": 916,
-      "last_modified": "Wed, 28 Oct 2026 19:54:44 GMT",
-      "registros_sorocaba": 11360,
-      "sem_coordenada_valida": 2187,
+      "fora_dos_grupos": 1004,
+      "last_modified": "Thu, 26 Nov 2026 18:24:44 GMT",
+      "registros_sorocaba": 12522,
+      "sem_coordenada_valida": 2331,
       "sem_natureza": 0,
       "sha256_csv": {
-        "bairro": "624ec737922b02ef6732a36b46872100333cdfe78161ef419590aa5db095ebc3",
-        "conduta": "84b1c3d0b047b31c9e5543746e5467b6435d0bfd01d93917559c6a3ef1e240fa",
-        "grade": "8c4ba55e527ad2bb5593657cf3ed4f8e8db10b230c5ce7cbf7e6c0a366b3866e",
-        "hora": "9e77f414764323684930dcd7e798436ca07e212988fc133d95d7e8e4eb7d00b8",
-        "mensal": "36c06ab45919e3cd32f7a44ae45e6a9706b3d39303ad05dad1411820820b083c"
+        "bairro": "e1d15af86318671ae250c5fceb674366e6b08c51b665cc9914efd02a7cc27e5d",
+        "conduta": "df973bdf0494279d685b6b49f6f01bfc4ca0784c6c7d06b8ffe077ee7c117702",
+        "grade": "b77e0698fb430fef4a1945c67674b7b7b1b5c4ad90ab9c261778d44ed7738b96",
+        "hora": "0f3e7358cbf06dbb6582965300817d2d466be2f5384e41ef400c2fb92e985d5e",
+        "mensal": "bd299d1dfb37291b1613148a03cad55539b09c838de07d4d3f2a85a0f6f34794"
       },
-      "sha256_xlsx": "f627d84ea8d95ae9301180d92e267610176b00d58a3eed5f7b1a8cd4e65acbaf",
+      "sha256_xlsx": "2277a07fa5cbb5051e6b4c1314b547ec31eef0dd1a5b4fb1d324c89e18f44f11",
       "url": "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/spDados/SPDadosCriminais_2026.xlsx"
     }
   },
-  "verificado_em": "2026-11-12"
+  "verificado_em": "2026-12-13"
 }

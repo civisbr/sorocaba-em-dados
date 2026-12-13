@@ -1,59 +1,59 @@
 ano;grupo;hora;n
-2026;furtos;00;162
-2026;furtos;01;152
-2026;furtos;02;169
-2026;furtos;03;157
-2026;furtos;04;143
-2026;furtos;05;124
-2026;furtos;06;108
-2026;furtos;07;129
-2026;furtos;08;140
-2026;furtos;09;184
-2026;furtos;10;224
-2026;furtos;11;197
-2026;furtos;12;225
-2026;furtos;13;174
-2026;furtos;14;216
-2026;furtos;15;175
-2026;furtos;16;159
-2026;furtos;17;159
-2026;furtos;18;140
-2026;furtos;19;144
-2026;furtos;20;179
-2026;furtos;21;148
-2026;furtos;22;153
-2026;furtos;23;147
-2026;furtos;A noite;480
-2026;furtos;A tarde;689
-2026;furtos;De madrugada;1220
-2026;furtos;Pela manhã;560
-2026;furtos;Sem informação;351
-2026;roubos;00;18
+2026;furtos;00;176
+2026;furtos;01;161
+2026;furtos;02;181
+2026;furtos;03;168
+2026;furtos;04;150
+2026;furtos;05;132
+2026;furtos;06;119
+2026;furtos;07;136
+2026;furtos;08;151
+2026;furtos;09;189
+2026;furtos;10;241
+2026;furtos;11;214
+2026;furtos;12;240
+2026;furtos;13;190
+2026;furtos;14;225
+2026;furtos;15;185
+2026;furtos;16;176
+2026;furtos;17;170
+2026;furtos;18;156
+2026;furtos;19;161
+2026;furtos;20;203
+2026;furtos;21;166
+2026;furtos;22;174
+2026;furtos;23;159
+2026;furtos;A noite;543
+2026;furtos;A tarde;773
+2026;furtos;De madrugada;1365
+2026;furtos;Pela manhã;634
+2026;furtos;Sem informação;393
+2026;roubos;00;21
 2026;roubos;01;23
-2026;roubos;02;16
-2026;roubos;03;18
-2026;roubos;04;13
-2026;roubos;05;21
+2026;roubos;02;17
+2026;roubos;03;19
+2026;roubos;04;14
+2026;roubos;05;24
 2026;roubos;06;21
 2026;roubos;07;9
-2026;roubos;08;15
-2026;roubos;09;20
-2026;roubos;10;19
-2026;roubos;11;24
-2026;roubos;12;23
-2026;roubos;13;23
-2026;roubos;14;24
+2026;roubos;08;16
+2026;roubos;09;23
+2026;roubos;10;21
+2026;roubos;11;26
+2026;roubos;12;24
+2026;roubos;13;27
+2026;roubos;14;25
 2026;roubos;15;17
-2026;roubos;16;15
-2026;roubos;17;19
-2026;roubos;18;19
+2026;roubos;16;16
+2026;roubos;17;20
+2026;roubos;18;23
 2026;roubos;19;39
-2026;roubos;20;40
-2026;roubos;21;36
+2026;roubos;20;44
+2026;roubos;21;41
 2026;roubos;22;37
-2026;roubos;23;23
-2026;roubos;A noite;54
-2026;roubos;A tarde;49
-2026;roubos;De madrugada;44
-2026;roubos;Pela manhã;47
+2026;roubos;23;25
+2026;roubos;A noite;60
+2026;roubos;A tarde;58
+2026;roubos;De madrugada;47
+2026;roubos;Pela manhã;55
 2026;roubos;Sem informação;9
