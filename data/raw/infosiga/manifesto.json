@@ -308,7 +308,7 @@
     },
     "2025": {
       "celulas_descartadas": 323,
-      "coletado_em": "2026-11-16",
+      "coletado_em": "2026-12-16",
       "com_coordenada": 1667,
       "meses": [
         1,
@@ -326,92 +326,92 @@
       ],
       "origem": {
         "01": {
-          "bytes": 3425389,
+          "bytes": 3434846,
           "last_modified": "2026-05-27T21:46:53.347869",
-          "sha256": "0ee2039c1604757d499549a970ac8a41e74daec93f9455f52a41ddf6d67b9d51",
+          "sha256": "57af621e32f2642ed69ef846f984a536edd574e2788086d7678419fc23064c90",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_01-2025.csv"
         },
         "02": {
-          "bytes": 3514894,
+          "bytes": 3524007,
           "last_modified": "2026-05-27T21:46:56.875371",
-          "sha256": "9d1b35455841ce029d5ddaeb4129947f77ff10958c231152c2aa95cadffc7692",
+          "sha256": "ce94dbd73230f8a0ace2a47acd2a7c3f14b56a7e99140148d3fa49dea0b5b178",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_02-2025.csv"
         },
         "03": {
-          "bytes": 3811570,
+          "bytes": 3821188,
           "last_modified": "2026-05-27T21:46:59.837257",
-          "sha256": "59a48920350e366ace3e6157b5f2468f6932052f38b8686c0a4298a1ae7e5df2",
+          "sha256": "e8f37205f34212bb6f581cc6565ed5316591cfc5660f8bec0d5d0dea428c5afe",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_03-2025.csv"
         },
         "04": {
-          "bytes": 3927848,
+          "bytes": 3937812,
           "last_modified": "2026-05-27T21:47:02.601108",
-          "sha256": "d45337394523370d6c56601fb28e61317657f7a8b5659ce8c1dc322dbb44a4f5",
+          "sha256": "7f7b79594f64856289aa5055381961585aa9c3b5c95482930d29949bf46fbff7",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_04-2025.csv"
         },
         "05": {
-          "bytes": 4278437,
+          "bytes": 4289663,
           "last_modified": "2026-05-27T21:47:06.638298",
-          "sha256": "fb4da12dd9ccd60a7456261d551a99c46c791cc44815deaf487706b0b321a194",
+          "sha256": "414dfb97349ac38edcece2f6b72a4982664368346450b3b4aa11ebf1c1bf72b6",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_05-2025.csv"
         },
         "06": {
-          "bytes": 4084833,
+          "bytes": 4090969,
           "last_modified": "2026-05-27T21:47:09.554535",
-          "sha256": "ef99dab326008d498b7a9b418d2aae4bbc445eaad1f1bf8b2fe3cb93f9399371",
+          "sha256": "9bd42616840bc84c8f9a959264d5c029c8138bb7efa24e442da63af93af9ac09",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_06-2025.csv"
         },
         "07": {
-          "bytes": 4059909,
+          "bytes": 4065863,
           "last_modified": "2026-05-27T21:47:12.704936",
-          "sha256": "5bd1749d571209fc227abecd65c289af9a46a8e03da397f20a5d73a94bf1b8c1",
+          "sha256": "987b4419bdc1921ebd2ef620580020ad2de0fb3351fc7a64b95e6d56d557e37e",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_07-2025.csv"
         },
         "08": {
-          "bytes": 4314509,
+          "bytes": 4320658,
           "last_modified": "2026-05-27T21:47:16.115672",
-          "sha256": "54a5b0e1a3e2f330e6b9ba9bbf534088511d0781a746c352df8b09f3742fab09",
+          "sha256": "58ff88cff220f89549417a171e394ecdc49f8fbe90b7b9bda3d4c017d0d4bcc7",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_08-2025.csv"
         },
         "09": {
-          "bytes": 4287686,
+          "bytes": 4298780,
           "last_modified": "2026-05-27T21:47:19.671229",
-          "sha256": "5bd4f704ad9ae0f9a48c7f1051a58ed1853333122a8ec61a65f92f5644de9420",
+          "sha256": "f309c401668f054185e6d8060316d45555cdf0fae56985819d6e9aa9216eeb09",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_09-2025.csv"
         },
         "10": {
-          "bytes": 4186086,
+          "bytes": 4196224,
           "last_modified": "2026-05-27T21:47:22.945988",
-          "sha256": "619cb0af7c28191cb6c9954e1dcf24a5814da691870c322de315adf61cd2898e",
+          "sha256": "2310f0aea591f53284f2f38614bb085db0dd5ee1d7d718854eaadb89126f97e0",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_10-2025.csv"
         },
         "11": {
-          "bytes": 4039814,
+          "bytes": 4050178,
           "last_modified": "2026-05-27T21:47:26.060970",
-          "sha256": "96f3c503a407e63b6f47b198220780dc4b9f252b22b63e0501f8fe2ff2d77e44",
+          "sha256": "1835bdd63654832e02345134bce90126fe4731bc3fe5126e51b8b717b71d9fae",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_11-2025.csv"
         },
         "12": {
-          "bytes": 4267006,
+          "bytes": 4277873,
           "last_modified": "2026-05-27T21:47:28.921090",
-          "sha256": "aaca883ede582d382f02febbcc0589524a79510c475b07ecad3427a22ea6a5be",
+          "sha256": "b93efe67f7dba3a0efff2ec19f94bc53f8ec6e89a4b72435e46344fc011ff1be",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_12-2025.csv"
         }
       },
       "registros": 3496,
       "sha256_csv": {
         "grade": "707eead3bed14e8926fa45dd0196b85ae2d144ba24c88b2e4dd6ec96c3b694a1",
-        "hora": "9e99cc567e1616a735b38333318ab7a58dcd75795567f9c6690b69ef8a042925",
-        "mensal": "adf5fdc3321c4cfdb33359eb90a93b3a42820ca2fe0315b710a9c72ee630494b",
-        "tipo": "5de50644ecd94c84844170bfb371c8fd49285bb36cf9c4913bf1b1b04cf57a08",
-        "via": "d7df47468aedfa4a857939d0b8ece34149a6bf6204234b75ee76b39d08cf1147"
+        "hora": "0ce06dac9da67df8ffcb57ab05eac162b4d8bd68bba2baa191f6ed6dd0a47ea1",
+        "mensal": "c01b907af17e608e9936fbc5db4762589782b8683c5b462e85ce9a6115d6082b",
+        "tipo": "ab0178ce431b4648cb54e47a4c98c2b4418dfa19f33bcb73e24718817651a517",
+        "via": "7666b5fa100e84dbbcf914fc98d0653dd6a7a2106e7d5f37d1b3f40378bd260f"
       },
       "valores_invalidos": {}
     },
     "2026": {
-      "celulas_descartadas": 313,
-      "coletado_em": "2026-11-16",
-      "com_coordenada": 1345,
+      "celulas_descartadas": 302,
+      "coletado_em": "2026-12-16",
+      "com_coordenada": 1510,
       "meses": [
         1,
         2,
@@ -421,75 +421,82 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "origem": {
         "01": {
-          "bytes": 3323946,
+          "bytes": 3332898,
           "last_modified": "2026-05-27T21:47:59.444518",
-          "sha256": "138b671c1e86eb4a55ce8bf15740b64ba34c726d5f0565bd637ad8cce4809713",
+          "sha256": "4dfe182664a9ff06c2ca371d15a44092fc95db5ee252bcb0130405daba0f391b",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_01-2026.csv"
         },
         "02": {
-          "bytes": 3128107,
+          "bytes": 3137817,
           "last_modified": "2026-05-27T21:48:02.563826",
-          "sha256": "f9ad9942b2ea823d365fe030ab3791404e65b183151f1062f65095fa141eab0a",
+          "sha256": "fda603edee1f1401986c8d5eca23ec1f53af563f93fae399c8f2a9f8789c9176",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_02-2026.csv"
         },
         "03": {
-          "bytes": 3775807,
+          "bytes": 3787782,
           "last_modified": "2026-05-27T21:48:06.044416",
-          "sha256": "d75310aac0a149c22cb827491712ca91827c6021288c2549a848575db92bd68b",
+          "sha256": "3ec9462a2e8656b1f73968d450eac76800d45361e37a568f09eec199bb12196f",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_03-2026.csv"
         },
         "04": {
-          "bytes": 3439045,
+          "bytes": 3445226,
           "last_modified": "2026-05-27T21:48:09.810127",
-          "sha256": "33235bbd93db282c8c92491b6a4729e2e841e3fc7ab2df7e77b6e32bbc4fdef0",
+          "sha256": "f41843f0308017dc85b9fb9b11894637cb596d73500dac20f0642aa9a519038a",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_04-2026.csv"
         },
         "05": {
-          "bytes": 3859866,
+          "bytes": 3870120,
           "last_modified": "2026-07-23T13:48:41.923424",
-          "sha256": "7f2bd21d9f0c1805aec9fac41b17b8d168ca18efd1e3da3307f2dd96325c52cd",
+          "sha256": "e266b896ee8e79c9623c81878e2c60ebe1c57e7240e2a59178a4d092c83f60cf",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_05-2026.csv"
         },
         "06": {
-          "bytes": 3839616,
+          "bytes": 3850092,
           "last_modified": "2026-08-21T18:35:59.332811",
-          "sha256": "79707d0fceb0f3de6b18ce8a707c7dcf60417b0de7d1455e288a9031b174b0c1",
+          "sha256": "53e8330ced96d39a4a527341f6b303b034b255ac56272c9357c947f1a3d12cb2",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_06-2026.csv"
         },
         "07": {
-          "bytes": 3880770,
+          "bytes": 3885212,
           "last_modified": "2026-09-25T19:55:09.304205",
-          "sha256": "1933229e511b49f23b4e19914bd3bad723fe196e1252b6d057c4843620910266",
+          "sha256": "19e5fa1d40990aa0b0e671f7e656eda6d4a60fb3f7cff4de57bf162674dd4ebf",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_07-2026.csv"
         },
         "08": {
-          "bytes": 3966680,
+          "bytes": 3971555,
           "last_modified": "2026-10-20T13:38:21.451352",
-          "sha256": "1ef23bed5b1f87fc13941611d7c18219c0f6624c5b38b19bcd090ec6a987cdf9",
+          "sha256": "addd7cf13e6b36146ac298dafa52340027b05e08af33d7967410dcc3d017ee95",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_08-2026.csv"
         },
         "09": {
-          "bytes": 3472898,
-          "last_modified": "2026-10-20T13:38:21.451610",
-          "sha256": "9a185b8f00a6681b37e40568d3c1ef7c6a39f75dd1d6e54bef899e665c9bae73",
+          "bytes": 3519057,
+          "last_modified": "2026-11-30T17:34:01.545444",
+          "sha256": "cb85ba0be9858651b0b04e3cb2948b04ea97789428656816374c812b020a7128",
           "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_09-2026.csv"
+        },
+        "10": {
+          "bytes": 3787520,
+          "last_modified": "2026-11-30T17:34:01.545758",
+          "sha256": "e6bdd4ecce5a5a6c834ee4642454d62090e9e231dc47950edbfc79c7d0172388",
+          "url": "https://infosiga.detran.sp.gov.br/dados-abertos/sinistros_10-2026.csv"
         }
       },
-      "registros": 1765,
+      "registros": 1988,
       "sha256_csv": {
-        "grade": "81a8aed80c2c5c6512bcb1a120674e4fcdffc435387effa4707d11f0c77a84e5",
-        "hora": "c4deaa3a2645be2f1ad0577237621caf0a962859a37377631494cd1fbe3f93fb",
-        "mensal": "c972e37c930ef91588af9f482e466351777269ace63c3454d60551c89a727578",
-        "tipo": "2599b65a3b056ac9ef82e6b01a45a7e40c4d2a0602e062ebe387fb1f1452ffa1",
-        "via": "5c18c29e20e475ad7d7fda4996a7512777de57f2e838f433c88ebe066ec48ff3"
+        "grade": "c19f34af8b193dcb9e96583425ca62de8ce2e371564f30d7be897cb291036881",
+        "hora": "f90f34898f1438997f7c95779dea2bf59343ed3db74f1a18b055f0df64a43f49",
+        "mensal": "653bcd1333e2e68c88e23988eb371c29b11d3978a1cebbd2a3ef84da0d6af66c",
+        "tipo": "4bfd29972c8d1c5abf34656ee41f4d390c9aed122a1168606b2f8499084bd59d",
+        "via": "b4b901f8a94a027e214d49bd25aa1b0ef93d09ba38ac1f30c72f4b293b120ea5"
       },
       "valores_invalidos": {}
     }
   },
   "fonte": "Infosiga SP (Detran-SP), eventos de sinistro, CC BY 4.0, via dadosabertos.sp.gov.br",
-  "verificado_em": "2026-11-16"
+  "verificado_em": "2026-12-16"
 }
