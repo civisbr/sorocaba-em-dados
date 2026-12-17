@@ -108,12 +108,12 @@
       "sha256": "9ef5328f016dc029ca109eb3da43c79a5c8a7469f40a04fa8d5e36890633ccfa"
     },
     "2026": {
-      "agregadas": 49,
-      "anunciadas": 49,
+      "agregadas": 59,
+      "anunciadas": 59,
       "descartadas": {},
       "janela": [
         "2026-01-01",
-        "2026-11-17"
+        "2026-12-17"
       ],
       "meses": [
         1,
@@ -126,10 +126,11 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
-      "sha256": "9d6082a97c957a4e7fa0bfe74dbb8e178b9107ee3c914de4f8a4fee176cfd853"
+      "sha256": "34e5787ec395d6382c39d3f89433070866fd36d5771305071264eb7509565e05"
     }
   },
-  "verificado_em": "2026-11-17"
+  "verificado_em": "2026-12-17"
 }
