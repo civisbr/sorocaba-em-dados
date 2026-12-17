@@ -1942,7 +1942,7 @@
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-17",
+    "acesso_em": "2026-12-17",
     "licenca": "Dados abertos do IBGE e do INEP",
     "nome": "IBGE (população e PIB dos municípios) e INEP (IDEB municipal)",
     "url": "https://sidra.ibge.gov.br/"
@@ -1959,7 +1959,7 @@
       "PIB per capita é calculado aqui (PIB do ano ÷ população do mesmo ano, ambos do IBGE), porque o IBGE não o publica na tabela usada. Anos sem população do mesmo ano ficam de fora.",
       "PIB a preços correntes: valores nominais. A posição não depende da inflação, mas o valor em reais sim.",
       "IDEB reflete também o perfil socioeconômico dos alunos; comparar municípios é uma leitura entre outras, não um veredito sobre a rede de ensino.",
-      "SHA-256 do manifesto de coleta: 763e8de94c029723b18a46c4bfa266c0a6a765e070599b4bcfa14ae2ef97532b"
+      "SHA-256 do manifesto de coleta: e0e1922c62c2ec9c4563529231b944f458cc9ab538a598b64afb06e2d023573f"
     ]
   },
   "referencia": {
