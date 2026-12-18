@@ -1655,7 +1655,7 @@
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-18",
+    "acesso_em": "2026-12-18",
     "licenca": "Informação pública publicada pela Prefeitura (sem licença explícita); coordenadas (lat, lon, precisao): © colaboradores do OpenStreetMap, ODbL 1.0",
     "nome": "Semob Sorocaba — locais de operação dos radares",
     "url": "https://www.semobsorocaba.com.br/radares/locais-operacao"
@@ -1669,13 +1669,13 @@
       "A página declara 172 radares, mas a paginação oficial lista 160; os 12 restantes não são acessíveis pela página e ficam fora.",
       "O número de série dos equipamentos não é reproduzido aqui.",
       "A Semob não publica coordenadas. Posição com erro típico de dezenas de metros (o ponto do OSM é colaborativo e não confirmado pela Semob) para 10 dos 160 radares: endereço com número ou câmera de velocidade mapeada que casa de forma única com a via e a velocidade da lista. Para outros 120, posição só aproximada, calculada a partir do texto do local sobre as vias, endereços e marcos de km do OpenStreetMap (© colaboradores do OpenStreetMap, licença ODbL): cruzamento das duas vias, km da rodovia, número entre endereços vizinhos ou meio da via. O erro vai de dezenas de metros (cruzamento, número) a centenas ou alguns quilômetros (meio da via, km). Para os últimos 19, só o conjunto de posições possíveis na via (não se sabe qual câmera é de qual radar).",
-      "SHA-256 do manifesto de coleta: 1ab9deccb750e2371edc7d89ddf9718d38a07b0415a62d8fe10eaded2decfbf3"
+      "SHA-256 do manifesto de coleta: 61cb1240a0fc3fd651abf25a29a3f00c138b91832d246701c99067a10065065f"
     ]
   },
   "referencia": {
-    "fim": "2026-11-18",
+    "fim": "2026-12-18",
     "granularidade": "mensal",
-    "inicio": "2026-11-18"
+    "inicio": "2026-12-18"
   },
   "schema_version": "1.0"
 }
