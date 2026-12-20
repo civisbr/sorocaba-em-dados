@@ -1,15 +1,5 @@
 {
   "anos": {
-    "2022": {
-      "DN": {
-        "bytes": 25153015,
-        "sha256": "09c3eed7c97ae81a5d9e44f697964e17f505c8c7b9693d9fdc408a53d48e6a56"
-      },
-      "DO": {
-        "bytes": 28630082,
-        "sha256": "34f6f7aef94545b88748982d0891a2b014c21dd43db8fd3b656643e0d6c17540"
-      }
-    },
     "2023": {
       "DN": {
         "bytes": 24768225,
@@ -29,11 +19,21 @@
         "bytes": 29254325,
         "sha256": "fac57a15fe3d7efa3b0f2d797043a9335ef3d9dd6e824623031d71471533daf8"
       }
+    },
+    "2025": {
+      "DN": {
+        "bytes": 23492874,
+        "sha256": "f39070da54c7624254ada7db40f6f8fc20c5026dc2dae44ecac75f6428c571bd"
+      },
+      "DO": {
+        "bytes": 28452363,
+        "sha256": "f320ef634443ddfde4059f27afccd943d1fe95d22c4aae6c36a293340716af9f"
+      }
     }
   },
   "fonte": "SIM (DO) e SINASC (DN) de SP, DATASUS; recorte: residentes em Sorocaba (CODMUNRES 355220)",
-  "primeiro": 2022,
-  "sha256_csv": "842f93ee2c1cb6336f3fff62906226ff484c78a68d7cfe184a100fc63dc54b9d",
-  "ultimo": 2024,
-  "verificado_em": "2026-11-20"
+  "primeiro": 2023,
+  "sha256_csv": "96509e8df62a83e35aed6bb4f19aa794f84a8add24e158101ec311ba49000afb",
+  "ultimo": 2025,
+  "verificado_em": "2026-12-20"
 }
